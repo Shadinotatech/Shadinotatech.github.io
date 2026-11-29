@@ -210,7 +210,7 @@
   },
   {
    "n": 15,
-   "status": "todo",
+   "status": "published",
    "slug": "qr-code-on-id-card",
    "primary": "qr code on id card",
    "secondary": [
@@ -219,7 +219,8 @@
     "id card verification"
    ],
    "intent": "how-to",
-   "angle": "What to encode (and not), size for reliable scanning, placement, privacy."
+   "angle": "What to encode (and not), size for reliable scanning, placement, privacy.",
+   "published": "2026-11-29"
   },
   {
    "n": 16,

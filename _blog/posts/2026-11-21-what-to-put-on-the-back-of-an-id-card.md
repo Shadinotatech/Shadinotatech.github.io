@@ -4,7 +4,7 @@ description: What to put on the back side of an ID card: six blocks in priority 
 slug: what-to-put-on-the-back-of-an-id-card
 date: 2026-11-21
 category: Design
-updated: 2026-11-28
+updated: 2026-11-29
 keywords: back side of id card, id card back design, id card back side text, if found return id card text, id card terms and conditions, id card back side in bangla
 ---
 
@@ -218,7 +218,7 @@ The back is still public: anyone who finds the card can read it. Leave these off
 3. **Choose the orientation** to match the front, then place the zones: return band on top, details in the middle, signature at the bottom.
 4. **Set the sizes:** 7.5–8 pt for return text, 7 pt for details, 6.5 pt for the rule line, and 7.5 pt or more for Bangla.
 5. **Add the signature** as a transparent image 8–10 mm tall, over the signatory's printed name and title.
-6. **Add a QR code or barcode only if it will be scanned**, at least 15 × 15 mm, holding the card or member number only.
+6. **Add a QR code or barcode only if it will be scanned**, at least 15 × 15 mm, holding the card or member number only. Our guide to [QR codes on ID cards](/blog/qr-code-on-id-card/) shows how to size the code for its content and set up verification.
 7. **Test with the longest data** in your list: the longest guardian name, the longest section name.
 8. **Print a proof double-sided** and hold it against a light to check the back lines up with the front. Our guide to [printing ID cards on A4 paper](/blog/how-to-print-id-cards-on-a4-paper/) explains how to mirror the back sheet for long-edge and short-edge flips.
 

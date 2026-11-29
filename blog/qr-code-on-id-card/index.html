@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>QR Code on ID Card: What to Encode, Size and Placement | Shadinota Tech</title>
+<meta name="description" content="How to put a QR code on an ID card: what to encode (and never encode), exact size in mm and pixels at 300 DPI, QR vs barcode, verification and scan tests.">
+<link rel="canonical" href="https://shadinotatech.com/blog/qr-code-on-id-card/">
+<link rel="icon" href="/favicon.ico?v=2" sizes="any">
+<link rel="apple-touch-icon" href="/assets/icon-v2-180.png">
+<link rel="alternate" type="application/rss+xml" title="Shadinota Tech Blog" href="https://shadinotatech.com/blog/feed.xml">
+<meta name="theme-color" content="#09090b">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Shadinota Tech">
+<meta property="og:title" content="QR Code on ID Card: What to Encode, Size and Placement | Shadinota Tech">
+<meta property="og:description" content="How to put a QR code on an ID card: what to encode (and never encode), exact size in mm and pixels at 300 DPI, QR vs barcode, verification and scan tests.">
+<meta property="og:url" content="https://shadinotatech.com/blog/qr-code-on-id-card/">
+<meta property="og:image" content="https://shadinotatech.com/blog/qr-code-on-id-card/og.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "QR Code on ID Card: What to Encode, Size and Placement", "description": "How to put a QR code on an ID card: what to encode (and never encode), exact size in mm and pixels at 300 DPI, QR vs barcode, verification and scan tests.", "image": "https://shadinotatech.com/blog/qr-code-on-id-card/og.png", "datePublished": "2026-11-29", "dateModified": "2026-11-29", "author": {"@type": "Person", "name": "Md. Ruhul Amin", "jobTitle": "Founder of Shadinota Tech and developer of CardCraft – ID Card Maker", "url": "https://shadinotatech.com/", "worksFor": {"@type": "Organization", "name": "Shadinota Tech", "url": "https://shadinotatech.com/"}}, "publisher": {"@type": "Organization", "name": "Shadinota Tech", "logo": {"@type": "ImageObject", "url": "https://shadinotatech.com/assets/icon-v2-512.png"}}, "mainEntityOfPage": "https://shadinotatech.com/blog/qr-code-on-id-card/", "keywords": "qr code on id card, id card with qr code, barcode on id card, id card verification, qr code size on id card, qr code for staff attendance", "wordCount": 2589, "inLanguage": "en"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://shadinotatech.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://shadinotatech.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "QR Code on ID Card: What to Encode, Size and Placement", "item": "https://shadinotatech.com/blog/qr-code-on-id-card/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What information should be in a QR code on an ID card?", "acceptedAnswer": {"@type": "Answer", "text": "Only the card or member number, or a short link to a verification page you control. Anyone with a phone can read a QR code, so treat its content as public. Keep personal details such as phone numbers, addresses and dates of birth out of it."}}, {"@type": "Question", "name": "What is the minimum QR code size for an ID card?", "acceptedAnswer": {"@type": "Answer", "text": "Size it so each module is at least about 0.5 mm. For a card number that means a code of about 11 mm; for a short link about 13–15 mm, plus a 2 mm white margin. Longer content needs a bigger code, so shorten what you encode rather than shrinking the squares."}}, {"@type": "Question", "name": "Can a QR code stop fake ID cards?", "acceptedAnswer": {"@type": "Answer", "text": "Not on its own, because a QR code can be copied with the card. It helps only when it opens a live verification page on your own domain showing the holder's photo and current status, so a checker can compare the face and see whether the card has been cancelled."}}, {"@type": "Question", "name": "Should I use a QR code or a barcode on a student ID card?", "acceptedAnswer": {"@type": "Answer", "text": "Use a QR code if teachers or staff will scan with phones, or if you want parents or guards to verify cards. Use a Code 128 barcode if your library or gate already has laser scanners. In both cases, encode only the student ID number."}}, {"@type": "Question", "name": "Do QR codes on ID cards expire?", "acceptedAnswer": {"@type": "Answer", "text": "A static QR code never expires: the text or link is stored in the pattern itself. What can stop working is the link inside it. Codes made with free dynamic QR services may break when the account ends, so point verification codes at a page on your own website."}}]}</script>
+
+<style>
+:root{--bg:#09090b;--bg2:#0f0f12;--card:#131317;--line:rgba(255,255,255,.08);--line2:rgba(255,255,255,.14);--fg:#f4f4f5;--muted:#a1a1aa;--dim:#71717a;--acc:#4fe3c1;--acc2:#8b9cff}
+*{box-sizing:border-box}html{scroll-behavior:smooth;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.75 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}img{max-width:100%;height:auto}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.h{font-family:Sora,Inter,sans-serif;letter-spacing:-.03em;line-height:1.15}
+.bgfx{position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(800px 500px at 85% -10%,rgba(79,227,193,.10),transparent 60%),radial-gradient(700px 500px at -10% 30%,rgba(139,156,255,.07),transparent 60%),var(--bg)}
+header.top{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:rgba(9,9,11,.72);border-bottom:1px solid var(--line)}
+nav.main{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;font:700 18px Sora,sans-serif;letter-spacing:-.02em}.brand img{width:36px;height:36px}
+.links{display:flex;gap:4px}.links a{padding:8px 14px;border-radius:999px;font-size:14.5px;color:var(--muted)}.links a:hover,.links a.on{color:var(--fg);background:rgba(255,255,255,.06)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:46px;padding:11px 20px;border-radius:14px;font-weight:600;font-size:15px;border:1px solid var(--line2);background:rgba(255,255,255,.03);transition:.2s;color:var(--fg)}
+.btn:hover{transform:translateY(-2px);border-color:rgba(255,255,255,.3)}.btn.pri{background:var(--fg);color:#09090b;border-color:var(--fg)}
+@media(max-width:720px){.links{display:none}}
+/* article */
+.crumbs{font-size:14px;color:var(--dim);margin:40px 0 18px}.crumbs a:hover{color:var(--fg)}
+.post-head{max-width:820px}
+.cat{display:inline-block;font-size:12.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--acc);margin-bottom:14px}
+.post-head h1{font-size:clamp(32px,4.6vw,54px);margin:0 0 18px}
+.lede{font-size:clamp(18px,1.6vw,20px);color:var(--muted);margin:0 0 22px}
+.meta{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;color:var(--dim);padding-bottom:28px;border-bottom:1px solid var(--line)}
+.layout{display:grid;grid-template-columns:minmax(0,720px) 260px;gap:64px;justify-content:space-between;padding:40px 0 40px}
+.toc{position:sticky;top:96px;align-self:start;font-size:14px;border-left:1px solid var(--line);padding-left:18px}
+.toc b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);margin-bottom:10px}
+.toc a{display:block;color:var(--muted);padding:5px 0;line-height:1.4}.toc a:hover{color:var(--fg)}
+.toc a.btn{display:flex;color:#09090b;padding:8px 14px}
+.toc .side-cta{margin-top:26px;padding:18px;border:1px solid var(--line2);border-radius:16px;background:var(--card)}
+.toc .side-cta p{margin:0 0 12px;color:var(--muted);font-size:13.5px;line-height:1.5}
+@media(max-width:1000px){.layout{grid-template-columns:minmax(0,1fr)}.toc{display:none}}
+.prose h2{font-family:Sora,Inter,sans-serif;letter-spacing:-.025em;font-size:clamp(25px,2.6vw,32px);line-height:1.2;margin:56px 0 16px;scroll-margin-top:90px}
+.prose h3{font-family:Sora,Inter,sans-serif;font-size:21px;letter-spacing:-.02em;margin:34px 0 10px;scroll-margin-top:90px}
+.prose p,.prose li{color:#d4d4d8}.prose strong{color:var(--fg)}
+.prose a{color:var(--acc);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+.prose ul,.prose ol{padding-left:24px}.prose li{margin:6px 0}
+.prose blockquote{margin:28px 0;padding:18px 22px;border:1px solid rgba(79,227,193,.25);background:rgba(79,227,193,.06);border-radius:16px}
+.prose blockquote p{margin:0;color:var(--fg)}
+.prose table{width:100%;border-collapse:collapse;margin:24px 0;font-size:15px;display:block;overflow-x:auto}
+.prose th,.prose td{border-bottom:1px solid var(--line2);padding:11px 12px;text-align:left;vertical-align:top;white-space:nowrap}
+.prose td{white-space:normal}.prose th{color:var(--fg);font-weight:600;background:rgba(255,255,255,.03)}
+.prose code{font-size:.9em;background:rgba(255,255,255,.07);padding:2px 6px;border-radius:6px}
+.prose figure{margin:32px 0}.prose figure img,.prose figure svg{display:block;width:100%;border-radius:18px;border:1px solid var(--line)}
+.prose figcaption{font-size:14px;color:var(--dim);margin-top:10px;text-align:center}
+.prose hr{border:0;border-top:1px solid var(--line);margin:48px 0}
+.keytakeaways{border:1px solid var(--line2);background:var(--card);border-radius:20px;padding:22px 26px;margin:0 0 32px}
+.keytakeaways b{display:block;font-family:Sora,sans-serif;margin-bottom:6px}
+.keytakeaways>p:first-child{margin-top:0}
+.keytakeaways ul{margin:0}
+.cta{margin:48px 0;border:1px solid var(--line2);border-radius:24px;padding:30px;background:linear-gradient(135deg,#15151a,#0d0d10);display:grid;grid-template-columns:72px 1fr;gap:20px;align-items:center}
+.cta img{width:72px;height:72px;border-radius:18px}
+.cta h3{margin:0 0 6px!important;font-size:21px}.cta p{margin:0 0 16px!important;color:var(--muted)!important;font-size:15.5px}
+@media(max-width:600px){.cta{grid-template-columns:1fr}}
+.author{display:flex;gap:16px;align-items:center;border-top:1px solid var(--line);margin-top:48px;padding-top:28px;font-size:15px;color:var(--muted)}
+.author img{width:52px;height:52px}.author b{color:var(--fg);display:block}
+.related{border-top:1px solid var(--line);padding:56px 0 24px}
+.related h2{font-size:28px;margin:0 0 24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px}
+.pcard{border:1px solid var(--line);border-radius:22px;overflow:hidden;background:var(--card);transition:border-color .25s,transform .25s;display:flex;flex-direction:column}
+.pcard:hover{border-color:var(--line2);transform:translateY(-3px)}
+.pcard img{aspect-ratio:1200/630;object-fit:cover;width:100%;display:block;border-bottom:1px solid var(--line)}
+.pcard .pb{padding:20px 22px 24px;display:flex;flex-direction:column;gap:8px}
+.pcard .c{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--acc)}
+.pcard h3{margin:0;font-size:20px}.pcard p{margin:0;color:var(--muted);font-size:15px;line-height:1.6}
+.pcard .d{font-size:13px;color:var(--dim)}
+.bloghero{padding:72px 0 40px;max-width:760px}
+.bloghero h1{font-size:clamp(40px,6vw,72px);margin:12px 0 16px}.bloghero p{color:var(--muted);font-size:19px;margin:0}
+footer{border-top:1px solid var(--line);margin-top:80px;padding:32px 0 40px;font-size:14px;color:var(--dim)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between}footer a:hover{color:var(--fg)}
+</style>
+</head><body>
+<div class="bgfx" aria-hidden="true"></div>
+<header class="top"><nav class="main wrap" aria-label="Main">
+<a class="brand" href="/"><img src="/assets/logo-white-256.webp" alt="" width="36" height="36">Shadinota Tech</a>
+<div class="links"><a href="/#apps">Apps</a><a href="/cardcraft/">CardCraft</a><a href="/blog/" class="on">Blog</a><a href="/#contact">Contact</a></div>
+<a class="btn" style="min-height:40px;padding:8px 16px;font-size:14px" href="https://play.google.com/store/apps/details?id=com.shadinota.smartid&referrer=utm_source%3Dblog%26utm_medium%3Darticle" target="_blank" rel="noopener">Get CardCraft</a>
+</nav></header>
+<main class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/blog/">Blog</a> / Design</nav>
+<header class="post-head"><span class="cat">Design</span>
+<h1 class="h">QR Code on ID Card: What to Encode, Size and Placement</h1>
+<p class="lede">How to put a QR code on an ID card: what to encode (and never encode), exact size in mm and pixels at 300 DPI, QR vs barcode, verification and scan tests.</p>
+<div class="meta"><span>By Md. Ruhul Amin</span><span><time datetime="2026-11-29">29 November 2026</time></span><span>12 min read</span></div></header>
+<div class="layout">
+<article class="prose"><div class="keytakeaways">
+<p><b>Key takeaways</b></p>
+<ul>
+<li><strong>Encode as little as possible.</strong> The best QR code on an ID card holds only the card number (for attendance or library scanners) or a short link to a verification page you control. Never put a phone number, address, date of birth or a full record in it: any phone camera can read it.</li>
+<li><strong>Size it by module, not by guesswork.</strong> Make each QR "square" (module) at least about 0.5 mm, which is 6 px at 300 DPI. A card number fits in a 21 × 21 code that is only 10.7 mm wide; a short link needs about 13–15 mm.</li>
+<li><strong>Keep a 4-module white margin</strong> (about 2 mm) on every side, print black on white, and do not shrink the file after export.</li>
+<li><strong>QR or barcode?</strong> Use a 1D barcode (Code 128) if you already have laser scanners at the gate or library; use a QR code if phones will do the scanning or you want a verification link.</li>
+<li><strong>A QR code does not stop fakes by itself.</strong> It can be photocopied. It only helps when it opens a live page on your own domain that shows the holder's photo and whether the card is still valid.</li>
+</ul>
+</div>
+<p>A QR code on an ID card goes wrong in three usual ways: it is stuffed with personal details, printed too small for phones to read, or points to a free generator link that stops working next year.</p>
+<p>This guide shows what to put in a QR code on an ID card, how big to print it in mm and pixels, when a plain barcode is the better choice, and how to set up verification and bulk printing for a whole school, office or factory.</p>
+<h2 id="what-should-a-qr-code-on-an-id-card-contain">What should a QR code on an ID card contain?</h2>
+<p>A QR code is just text drawn as squares. Anyone who points a phone at it sees that text, and they can photograph the card and read it later. So the rule is simple: <strong>put only what you would be happy to print in plain text on the back.</strong></p>
+<p>These are the common choices, with the QR version (grid size) we got when encoding a realistic example at error-correction level M:</p>
+<table>
+<thead>
+<tr>
+<th>What you encode</th>
+<th>Example</th>
+<th>QR version (grid)</th>
+<th>Good for</th>
+<th>Risk</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Card or member number only</td>
+<td><code>EMP-2026-0147</code></td>
+<td>1 (21 × 21)</td>
+<td>Attendance, library, canteen, event check-in with your own app or scanner</td>
+<td>Low: the number is usually printed on the card anyway</td>
+</tr>
+<tr>
+<td>Short verification link</td>
+<td><code>https://x.example/v/7KQ2M9</code></td>
+<td>2 (25 × 25)</td>
+<td>Guards, clients or parents checking a card is genuine</td>
+<td>Low, if the token is random and the page shows little</td>
+</tr>
+<tr>
+<td>Longer link (about 40 characters)</td>
+<td><code>https://verify.example.org/s/2026-0147-K7</code></td>
+<td>3 (29 × 29)</td>
+<td>Same, when you cannot use a short domain</td>
+<td>Low, but needs a bigger code</td>
+</tr>
+<tr>
+<td>Contact card (vCard) with name, email, company, title</td>
+<td>6–7 lines of text</td>
+<td>7 (45 × 45)</td>
+<td>Sales staff, conference speakers</td>
+<td>Medium: personal data is readable by anyone</td>
+</tr>
+<tr>
+<td>Full record (address, date of birth, guardian, blood group)</td>
+<td>Many lines</td>
+<td>Larger than 45 × 45</td>
+<td>Nothing. Do not do this</td>
+<td>High: the card becomes a data leak</td>
+</tr>
+</tbody>
+</table>
+<p>A bigger grid means smaller squares at the same printed width, and small squares are what make codes fail. For most organisations the answer is one of the first two rows: the student or staff ID for attendance, or a verification link for staff who visit clients, NGO field workers and security guards.</p>
+<h2 id="how-big-should-a-qr-code-be-on-an-id-card">How big should a QR code be on an ID card?</h2>
+<p>The reliable way to size a QR code is to decide how big each module (one small square) must be, then multiply by the number of modules in the grid.</p>
+<p>On a card that is scanned with a phone at 10–20 cm, we work with <strong>a minimum module size of about 0.5 mm</strong>. That is our own working rule for home inkjet and print-shop laser output, where ink spreads a little and cheap phone cameras need clean edges; treat it as a safe floor, not a standard. A common guideline from QR generators is a scan distance of about 10 times the code's width, which gives the same answer: a 15 mm code reads comfortably at around 15 cm.</p>
+<p>At 300 DPI one pixel is 0.0847 mm, so a 0.5 mm module is 5.9 px. Round it to <strong>6 px (0.508 mm)</strong> so every module is a whole number of pixels and the edges stay sharp. That gives this table:</p>
+<table>
+<thead>
+<tr>
+<th>QR version</th>
+<th>Grid</th>
+<th>Typical content</th>
+<th>Code width at 6 px/module</th>
+<th>Width in mm</th>
+<th>With 4-module quiet zone</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>21 × 21</td>
+<td>Card number up to about 20 letters and digits</td>
+<td>126 px</td>
+<td>10.7 mm</td>
+<td>14.7 mm</td>
+</tr>
+<tr>
+<td>2</td>
+<td>25 × 25</td>
+<td>Short link (up to about 26 characters)</td>
+<td>150 px</td>
+<td>12.7 mm</td>
+<td>16.8 mm</td>
+</tr>
+<tr>
+<td>3</td>
+<td>29 × 29</td>
+<td>Link of about 40 characters</td>
+<td>174 px</td>
+<td>14.7 mm</td>
+<td>18.8 mm</td>
+</tr>
+<tr>
+<td>4</td>
+<td>33 × 33</td>
+<td>Link of about 60 characters</td>
+<td>198 px</td>
+<td>16.8 mm</td>
+<td>20.8 mm</td>
+</tr>
+<tr>
+<td>7</td>
+<td>45 × 45</td>
+<td>Small vCard</td>
+<td>270 px</td>
+<td>22.9 mm</td>
+<td>26.9 mm</td>
+</tr>
+</tbody>
+</table>
+<p>Widths are modules × 6 px ÷ 300 × 25.4; versions are what an encoder chose for our examples at level M, so your data may land one version up or down. Two things follow:</p>
+<ul>
+<li><strong>The "15 mm" rule you see in many guides works only for short content.</strong> A card number or short link fits in 15 mm with room to spare. A vCard does not: at 15 mm its modules would be 0.33 mm, which is where scanning starts to fail on worn cards.</li>
+<li><strong>On a CR80 card (85.6 × 54 mm) the realistic range is 12–18 mm</strong> for the code itself. Above about 20 mm it starts to crowd out the return text and signature on the back. See our <a href="/blog/id-card-size-cr80-mm-inches-pixels/">ID card size guide</a> for the full card dimensions and safe zone.</li>
+</ul>
+<figure>
+<svg viewBox="0 0 800 330" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Two CR80 card backs drawn to scale at 4 pixels per millimetre, each with a 16 millimetre QR code. On the left the code holds only a card number, a 21 by 21 grid with large 0.76 millimetre squares. On the right the code holds a full contact card, a 45 by 45 grid with tiny 0.36 millimetre squares that are much harder to scan.">
+<rect width="800" height="330" fill="#0f0f12"/>
+<g font-family="sans-serif">
+<g transform="translate(30,40)">
+<rect width="342" height="216" rx="13" fill="#ffffff"/>
+<rect x="12" y="12" width="318" height="192" rx="4" fill="none" stroke="#4fe3c1" stroke-dasharray="4 4"/>
+<rect x="24" y="26" width="190" height="9" rx="2" fill="#3f3f46"/>
+<rect x="24" y="46" width="160" height="7" rx="2" fill="#a1a1aa"/>
+<rect x="24" y="60" width="175" height="7" rx="2" fill="#a1a1aa"/>
+<rect x="24" y="74" width="120" height="7" rx="2" fill="#a1a1aa"/>
+<rect x="24" y="150" width="120" height="1" fill="#3f3f46"/>
+<text x="84" y="164" font-size="9" fill="#27272a" text-anchor="middle">Authorised signature</text>
+<rect x="246" y="102" width="80" height="80" fill="none" stroke="#8b9cff" stroke-dasharray="3 3"/>
+<g transform="translate(254,110)" fill="#000000"><path d="M0.00 0.00h21.33v3.05h-21.33zM24.38 0.00h3.05v3.05h-3.05zM33.52 0.00h3.05v3.05h-3.05zM42.67 0.00h21.33v3.05h-21.33zM0.00 3.05h3.05v3.05h-3.05zM18.29 3.05h3.05v3.05h-3.05zM24.38 3.05h12.19v3.05h-12.19zM42.67 3.05h3.05v3.05h-3.05zM60.95 3.05h3.05v3.05h-3.05zM0.00 6.10h3.05v3.05h-3.05zM6.10 6.10h9.14v3.05h-9.14zM18.29 6.10h3.05v3.05h-3.05zM24.38 6.10h3.05v3.05h-3.05zM30.48 6.10h9.14v3.05h-9.14zM42.67 6.10h3.05v3.05h-3.05zM48.76 6.10h9.14v3.05h-9.14zM60.95 6.10h3.05v3.05h-3.05zM0.00 9.14h3.05v3.05h-3.05zM6.10 9.14h9.14v3.05h-9.14zM18.29 9.14h3.05v3.05h-3.05zM27.43 9.14h9.14v3.05h-9.14zM42.67 9.14h3.05v3.05h-3.05zM48.76 9.14h9.14v3.05h-9.14zM60.95 9.14h3.05v3.05h-3.05zM0.00 12.19h3.05v3.05h-3.05zM6.10 12.19h9.14v3.05h-9.14zM18.29 12.19h3.05v3.05h-3.05zM24.38 12.19h3.05v3.05h-3.05zM30.48 12.19h3.05v3.05h-3.05zM36.57 12.19h3.05v3.05h-3.05zM42.67 12.19h3.05v3.05h-3.05zM48.76 12.19h9.14v3.05h-9.14zM60.95 12.19h3.05v3.05h-3.05zM0.00 15.24h3.05v3.05h-3.05zM18.29 15.24h3.05v3.05h-3.05zM33.52 15.24h6.10v3.05h-6.10zM42.67 15.24h3.05v3.05h-3.05zM60.95 15.24h3.05v3.05h-3.05zM0.00 18.29h21.33v3.05h-21.33zM24.38 18.29h3.05v3.05h-3.05zM30.48 18.29h3.05v3.05h-3.05zM36.57 18.29h3.05v3.05h-3.05zM42.67 18.29h21.33v3.05h-21.33zM33.52 21.33h6.10v3.05h-6.10zM0.00 24.38h3.05v3.05h-3.05zM9.14 24.38h24.38v3.05h-24.38zM36.57 24.38h6.10v3.05h-6.10zM48.76 24.38h3.05v3.05h-3.05zM54.86 24.38h9.14v3.05h-9.14zM3.05 27.43h3.05v3.05h-3.05zM15.24 27.43h3.05v3.05h-3.05zM24.38 27.43h3.05v3.05h-3.05zM30.48 27.43h3.05v3.05h-3.05zM36.57 27.43h9.14v3.05h-9.14zM48.76 27.43h3.05v3.05h-3.05zM60.95 27.43h3.05v3.05h-3.05zM0.00 30.48h6.10v3.05h-6.10zM9.14 30.48h6.10v3.05h-6.10zM18.29 30.48h3.05v3.05h-3.05zM27.43 30.48h3.05v3.05h-3.05zM45.71 30.48h3.05v3.05h-3.05zM54.86 30.48h6.10v3.05h-6.10zM6.10 33.52h9.14v3.05h-9.14zM27.43 33.52h9.14v3.05h-9.14zM45.71 33.52h12.19v3.05h-12.19zM6.10 36.57h9.14v3.05h-9.14zM18.29 36.57h3.05v3.05h-3.05zM24.38 36.57h3.05v3.05h-3.05zM39.62 36.57h3.05v3.05h-3.05zM48.76 36.57h3.05v3.05h-3.05zM54.86 36.57h6.10v3.05h-6.10zM24.38 39.62h30.48v3.05h-30.48zM57.90 39.62h3.05v3.05h-3.05zM0.00 42.67h21.33v3.05h-21.33zM24.38 42.67h6.10v3.05h-6.10zM36.57 42.67h3.05v3.05h-3.05zM42.67 42.67h9.14v3.05h-9.14zM54.86 42.67h9.14v3.05h-9.14zM0.00 45.71h3.05v3.05h-3.05zM18.29 45.71h3.05v3.05h-3.05zM24.38 45.71h15.24v3.05h-15.24zM45.71 45.71h3.05v3.05h-3.05zM54.86 45.71h3.05v3.05h-3.05zM0.00 48.76h3.05v3.05h-3.05zM6.10 48.76h9.14v3.05h-9.14zM18.29 48.76h3.05v3.05h-3.05zM24.38 48.76h15.24v3.05h-15.24zM42.67 48.76h3.05v3.05h-3.05zM54.86 48.76h9.14v3.05h-9.14zM0.00 51.81h3.05v3.05h-3.05zM6.10 51.81h9.14v3.05h-9.14zM18.29 51.81h3.05v3.05h-3.05zM24.38 51.81h6.10v3.05h-6.10zM33.52 51.81h6.10v3.05h-6.10zM48.76 51.81h3.05v3.05h-3.05zM54.86 51.81h3.05v3.05h-3.05zM0.00 54.86h3.05v3.05h-3.05zM6.10 54.86h9.14v3.05h-9.14zM18.29 54.86h3.05v3.05h-3.05zM39.62 54.86h15.24v3.05h-15.24zM57.90 54.86h6.10v3.05h-6.10zM0.00 57.90h3.05v3.05h-3.05zM18.29 57.90h3.05v3.05h-3.05zM27.43 57.90h6.10v3.05h-6.10zM39.62 57.90h12.19v3.05h-12.19zM57.90 57.90h3.05v3.05h-3.05zM0.00 60.95h21.33v3.05h-21.33zM24.38 60.95h3.05v3.05h-3.05zM30.48 60.95h6.10v3.05h-6.10zM39.62 60.95h3.05v3.05h-3.05zM45.71 60.95h6.10v3.05h-6.10zM54.86 60.95h6.10v3.05h-6.10z"/></g>
+<text x="286" y="196" font-size="9" fill="#4f5bd5" text-anchor="middle">16 mm + quiet zone</text>
+</g>
+<text x="201" y="284" font-size="13" fill="#e4e4e7" text-anchor="middle">Card number only: 21 × 21 grid</text>
+<text x="201" y="302" font-size="11" fill="#a1a1aa" text-anchor="middle">Squares 0.76 mm wide: scans fast, survives scratches</text>
+<g transform="translate(428,40)">
+<rect width="342" height="216" rx="13" fill="#ffffff"/>
+<rect x="12" y="12" width="318" height="192" rx="4" fill="none" stroke="#4fe3c1" stroke-dasharray="4 4"/>
+<rect x="24" y="26" width="190" height="9" rx="2" fill="#3f3f46"/>
+<rect x="24" y="46" width="160" height="7" rx="2" fill="#a1a1aa"/>
+<rect x="24" y="60" width="175" height="7" rx="2" fill="#a1a1aa"/>
+<rect x="24" y="74" width="120" height="7" rx="2" fill="#a1a1aa"/>
+<rect x="24" y="150" width="120" height="1" fill="#3f3f46"/>
+<text x="84" y="164" font-size="9" fill="#27272a" text-anchor="middle">Authorised signature</text>
+<rect x="246" y="102" width="80" height="80" fill="none" stroke="#8b9cff" stroke-dasharray="3 3"/>
+<g transform="translate(254,110)" fill="#000000"><path d="M0.00 0.00h9.96v1.42h-9.96zM11.38 0.00h1.42v1.42h-1.42zM14.22 0.00h1.42v1.42h-1.42zM22.76 0.00h1.42v1.42h-1.42zM25.60 0.00h2.84v1.42h-2.84zM34.13 0.00h1.42v1.42h-1.42zM41.24 0.00h4.27v1.42h-4.27zM46.93 0.00h1.42v1.42h-1.42zM51.20 0.00h1.42v1.42h-1.42zM54.04 0.00h9.96v1.42h-9.96zM0.00 1.42h1.42v1.42h-1.42zM8.53 1.42h1.42v1.42h-1.42zM11.38 1.42h1.42v1.42h-1.42zM14.22 1.42h2.84v1.42h-2.84zM19.91 1.42h2.84v1.42h-2.84zM25.60 1.42h5.69v1.42h-5.69zM36.98 1.42h4.27v1.42h-4.27zM44.09 1.42h2.84v1.42h-2.84zM49.78 1.42h1.42v1.42h-1.42zM54.04 1.42h1.42v1.42h-1.42zM62.58 1.42h1.42v1.42h-1.42zM0.00 2.84h1.42v1.42h-1.42zM2.84 2.84h4.27v1.42h-4.27zM8.53 2.84h1.42v1.42h-1.42zM12.80 2.84h2.84v1.42h-2.84zM19.91 2.84h1.42v1.42h-1.42zM22.76 2.84h2.84v1.42h-2.84zM28.44 2.84h4.27v1.42h-4.27zM34.13 2.84h1.42v1.42h-1.42zM41.24 2.84h1.42v1.42h-1.42zM44.09 2.84h1.42v1.42h-1.42zM49.78 2.84h1.42v1.42h-1.42zM54.04 2.84h1.42v1.42h-1.42zM56.89 2.84h4.27v1.42h-4.27zM62.58 2.84h1.42v1.42h-1.42zM0.00 4.27h1.42v1.42h-1.42zM2.84 4.27h4.27v1.42h-4.27zM8.53 4.27h1.42v1.42h-1.42zM11.38 4.27h1.42v1.42h-1.42zM14.22 4.27h1.42v1.42h-1.42zM24.18 4.27h2.84v1.42h-2.84zM28.44 4.27h1.42v1.42h-1.42zM31.29 4.27h1.42v1.42h-1.42zM36.98 4.27h1.42v1.42h-1.42zM41.24 4.27h2.84v1.42h-2.84zM49.78 4.27h2.84v1.42h-2.84zM54.04 4.27h1.42v1.42h-1.42zM56.89 4.27h4.27v1.42h-4.27zM62.58 4.27h1.42v1.42h-1.42zM0.00 5.69h1.42v1.42h-1.42zM2.84 5.69h4.27v1.42h-4.27zM8.53 5.69h1.42v1.42h-1.42zM15.64 5.69h2.84v1.42h-2.84zM19.91 5.69h1.42v1.42h-1.42zM22.76 5.69h1.42v1.42h-1.42zM25.60 5.69h17.07v1.42h-17.07zM45.51 5.69h7.11v1.42h-7.11zM54.04 5.69h1.42v1.42h-1.42zM56.89 5.69h4.27v1.42h-4.27zM62.58 5.69h1.42v1.42h-1.42zM0.00 7.11h1.42v1.42h-1.42zM8.53 7.11h1.42v1.42h-1.42zM12.80 7.11h2.84v1.42h-2.84zM18.49 7.11h4.27v1.42h-4.27zM27.02 7.11h2.84v1.42h-2.84zM34.13 7.11h2.84v1.42h-2.84zM38.40 7.11h1.42v1.42h-1.42zM41.24 7.11h2.84v1.42h-2.84zM46.93 7.11h1.42v1.42h-1.42zM54.04 7.11h1.42v1.42h-1.42zM62.58 7.11h1.42v1.42h-1.42zM0.00 8.53h9.96v1.42h-9.96zM11.38 8.53h1.42v1.42h-1.42zM14.22 8.53h1.42v1.42h-1.42zM17.07 8.53h1.42v1.42h-1.42zM19.91 8.53h1.42v1.42h-1.42zM22.76 8.53h1.42v1.42h-1.42zM25.60 8.53h1.42v1.42h-1.42zM28.44 8.53h1.42v1.42h-1.42zM31.29 8.53h1.42v1.42h-1.42zM34.13 8.53h1.42v1.42h-1.42zM36.98 8.53h1.42v1.42h-1.42zM39.82 8.53h1.42v1.42h-1.42zM42.67 8.53h1.42v1.42h-1.42zM45.51 8.53h1.42v1.42h-1.42zM48.36 8.53h1.42v1.42h-1.42zM51.20 8.53h1.42v1.42h-1.42zM54.04 8.53h9.96v1.42h-9.96zM11.38 9.96h2.84v1.42h-2.84zM15.64 9.96h1.42v1.42h-1.42zM19.91 9.96h2.84v1.42h-2.84zM27.02 9.96h2.84v1.42h-2.84zM34.13 9.96h1.42v1.42h-1.42zM38.40 9.96h2.84v1.42h-2.84zM42.67 9.96h1.42v1.42h-1.42zM0.00 11.38h1.42v1.42h-1.42zM2.84 11.38h2.84v1.42h-2.84zM7.11 11.38h4.27v1.42h-4.27zM12.80 11.38h1.42v1.42h-1.42zM15.64 11.38h2.84v1.42h-2.84zM21.33 11.38h2.84v1.42h-2.84zM27.02 11.38h11.38v1.42h-11.38zM39.82 11.38h1.42v1.42h-1.42zM46.93 11.38h2.84v1.42h-2.84zM51.20 11.38h1.42v1.42h-1.42zM54.04 11.38h1.42v1.42h-1.42zM58.31 11.38h1.42v1.42h-1.42zM61.16 11.38h2.84v1.42h-2.84zM0.00 12.80h5.69v1.42h-5.69zM11.38 12.80h1.42v1.42h-1.42zM14.22 12.80h1.42v1.42h-1.42zM17.07 12.80h1.42v1.42h-1.42zM19.91 12.80h1.42v1.42h-1.42zM24.18 12.80h2.84v1.42h-2.84zM29.87 12.80h2.84v1.42h-2.84zM34.13 12.80h1.42v1.42h-1.42zM38.40 12.80h5.69v1.42h-5.69zM49.78 12.80h2.84v1.42h-2.84zM55.47 12.80h4.27v1.42h-4.27zM5.69 14.22h1.42v1.42h-1.42zM8.53 14.22h1.42v1.42h-1.42zM11.38 14.22h1.42v1.42h-1.42zM15.64 14.22h2.84v1.42h-2.84zM22.76 14.22h4.27v1.42h-4.27zM28.44 14.22h1.42v1.42h-1.42zM31.29 14.22h2.84v1.42h-2.84zM35.56 14.22h1.42v1.42h-1.42zM38.40 14.22h5.69v1.42h-5.69zM45.51 14.22h2.84v1.42h-2.84zM49.78 14.22h1.42v1.42h-1.42zM52.62 14.22h1.42v1.42h-1.42zM55.47 14.22h8.53v1.42h-8.53zM0.00 15.64h1.42v1.42h-1.42zM4.27 15.64h1.42v1.42h-1.42zM9.96 15.64h1.42v1.42h-1.42zM14.22 15.64h1.42v1.42h-1.42zM17.07 15.64h5.69v1.42h-5.69zM28.44 15.64h4.27v1.42h-4.27zM38.40 15.64h2.84v1.42h-2.84zM42.67 15.64h2.84v1.42h-2.84zM61.16 15.64h2.84v1.42h-2.84zM1.42 17.07h1.42v1.42h-1.42zM4.27 17.07h1.42v1.42h-1.42zM7.11 17.07h2.84v1.42h-2.84zM11.38 17.07h1.42v1.42h-1.42zM18.49 17.07h1.42v1.42h-1.42zM21.33 17.07h5.69v1.42h-5.69zM28.44 17.07h2.84v1.42h-2.84zM32.71 17.07h2.84v1.42h-2.84zM36.98 17.07h1.42v1.42h-1.42zM44.09 17.07h1.42v1.42h-1.42zM46.93 17.07h2.84v1.42h-2.84zM51.20 17.07h2.84v1.42h-2.84zM58.31 17.07h1.42v1.42h-1.42zM1.42 18.49h1.42v1.42h-1.42zM4.27 18.49h2.84v1.42h-2.84zM9.96 18.49h1.42v1.42h-1.42zM14.22 18.49h1.42v1.42h-1.42zM18.49 18.49h9.96v1.42h-9.96zM34.13 18.49h4.27v1.42h-4.27zM39.82 18.49h1.42v1.42h-1.42zM45.51 18.49h2.84v1.42h-2.84zM49.78 18.49h1.42v1.42h-1.42zM52.62 18.49h2.84v1.42h-2.84zM56.89 18.49h4.27v1.42h-4.27zM0.00 19.91h1.42v1.42h-1.42zM2.84 19.91h7.11v1.42h-7.11zM12.80 19.91h2.84v1.42h-2.84zM19.91 19.91h4.27v1.42h-4.27zM27.02 19.91h2.84v1.42h-2.84zM31.29 19.91h1.42v1.42h-1.42zM35.56 19.91h2.84v1.42h-2.84zM45.51 19.91h5.69v1.42h-5.69zM54.04 19.91h1.42v1.42h-1.42zM56.89 19.91h1.42v1.42h-1.42zM59.73 19.91h2.84v1.42h-2.84zM1.42 21.33h1.42v1.42h-1.42zM7.11 21.33h1.42v1.42h-1.42zM9.96 21.33h1.42v1.42h-1.42zM14.22 21.33h1.42v1.42h-1.42zM19.91 21.33h1.42v1.42h-1.42zM22.76 21.33h5.69v1.42h-5.69zM29.87 21.33h1.42v1.42h-1.42zM32.71 21.33h1.42v1.42h-1.42zM36.98 21.33h4.27v1.42h-4.27zM42.67 21.33h1.42v1.42h-1.42zM51.20 21.33h1.42v1.42h-1.42zM56.89 21.33h5.69v1.42h-5.69zM0.00 22.76h17.07v1.42h-17.07zM18.49 22.76h2.84v1.42h-2.84zM27.02 22.76h2.84v1.42h-2.84zM38.40 22.76h1.42v1.42h-1.42zM41.24 22.76h7.11v1.42h-7.11zM49.78 22.76h1.42v1.42h-1.42zM52.62 22.76h1.42v1.42h-1.42zM55.47 22.76h1.42v1.42h-1.42zM58.31 22.76h5.69v1.42h-5.69zM1.42 24.18h2.84v1.42h-2.84zM7.11 24.18h1.42v1.42h-1.42zM9.96 24.18h4.27v1.42h-4.27zM17.07 24.18h7.11v1.42h-7.11zM27.02 24.18h1.42v1.42h-1.42zM29.87 24.18h1.42v1.42h-1.42zM34.13 24.18h1.42v1.42h-1.42zM38.40 24.18h1.42v1.42h-1.42zM41.24 24.18h1.42v1.42h-1.42zM44.09 24.18h7.11v1.42h-7.11zM55.47 24.18h2.84v1.42h-2.84zM62.58 24.18h1.42v1.42h-1.42zM0.00 25.60h1.42v1.42h-1.42zM2.84 25.60h1.42v1.42h-1.42zM5.69 25.60h12.80v1.42h-12.80zM19.91 25.60h2.84v1.42h-2.84zM25.60 25.60h1.42v1.42h-1.42zM29.87 25.60h5.69v1.42h-5.69zM39.82 25.60h5.69v1.42h-5.69zM48.36 25.60h2.84v1.42h-2.84zM54.04 25.60h1.42v1.42h-1.42zM59.73 25.60h1.42v1.42h-1.42zM2.84 27.02h2.84v1.42h-2.84zM7.11 27.02h1.42v1.42h-1.42zM11.38 27.02h2.84v1.42h-2.84zM18.49 27.02h1.42v1.42h-1.42zM24.18 27.02h1.42v1.42h-1.42zM27.02 27.02h2.84v1.42h-2.84zM34.13 27.02h1.42v1.42h-1.42zM36.98 27.02h1.42v1.42h-1.42zM41.24 27.02h2.84v1.42h-2.84zM49.78 27.02h1.42v1.42h-1.42zM52.62 27.02h1.42v1.42h-1.42zM56.89 27.02h1.42v1.42h-1.42zM62.58 27.02h1.42v1.42h-1.42zM2.84 28.44h1.42v1.42h-1.42zM5.69 28.44h7.11v1.42h-7.11zM14.22 28.44h1.42v1.42h-1.42zM17.07 28.44h1.42v1.42h-1.42zM21.33 28.44h4.27v1.42h-4.27zM28.44 28.44h7.11v1.42h-7.11zM36.98 28.44h4.27v1.42h-4.27zM42.67 28.44h1.42v1.42h-1.42zM46.93 28.44h1.42v1.42h-1.42zM49.78 28.44h8.53v1.42h-8.53zM62.58 28.44h1.42v1.42h-1.42zM0.00 29.87h2.84v1.42h-2.84zM4.27 29.87h2.84v1.42h-2.84zM11.38 29.87h1.42v1.42h-1.42zM14.22 29.87h4.27v1.42h-4.27zM19.91 29.87h2.84v1.42h-2.84zM28.44 29.87h1.42v1.42h-1.42zM34.13 29.87h2.84v1.42h-2.84zM38.40 29.87h1.42v1.42h-1.42zM41.24 29.87h2.84v1.42h-2.84zM46.93 29.87h1.42v1.42h-1.42zM49.78 29.87h2.84v1.42h-2.84zM56.89 29.87h4.27v1.42h-4.27zM62.58 29.87h1.42v1.42h-1.42zM0.00 31.29h2.84v1.42h-2.84zM4.27 31.29h2.84v1.42h-2.84zM8.53 31.29h1.42v1.42h-1.42zM11.38 31.29h5.69v1.42h-5.69zM19.91 31.29h4.27v1.42h-4.27zM25.60 31.29h4.27v1.42h-4.27zM31.29 31.29h1.42v1.42h-1.42zM34.13 31.29h1.42v1.42h-1.42zM36.98 31.29h1.42v1.42h-1.42zM41.24 31.29h1.42v1.42h-1.42zM44.09 31.29h2.84v1.42h-2.84zM48.36 31.29h1.42v1.42h-1.42zM51.20 31.29h1.42v1.42h-1.42zM54.04 31.29h1.42v1.42h-1.42zM56.89 31.29h1.42v1.42h-1.42zM61.16 31.29h2.84v1.42h-2.84zM1.42 32.71h5.69v1.42h-5.69zM11.38 32.71h2.84v1.42h-2.84zM15.64 32.71h2.84v1.42h-2.84zM19.91 32.71h1.42v1.42h-1.42zM22.76 32.71h1.42v1.42h-1.42zM25.60 32.71h4.27v1.42h-4.27zM34.13 32.71h2.84v1.42h-2.84zM39.82 32.71h2.84v1.42h-2.84zM45.51 32.71h1.42v1.42h-1.42zM48.36 32.71h1.42v1.42h-1.42zM51.20 32.71h1.42v1.42h-1.42zM56.89 32.71h2.84v1.42h-2.84zM1.42 34.13h1.42v1.42h-1.42zM4.27 34.13h8.53v1.42h-8.53zM14.22 34.13h4.27v1.42h-4.27zM19.91 34.13h5.69v1.42h-5.69zM28.44 34.13h9.96v1.42h-9.96zM41.24 34.13h4.27v1.42h-4.27zM46.93 34.13h2.84v1.42h-2.84zM51.20 34.13h7.11v1.42h-7.11zM59.73 34.13h1.42v1.42h-1.42zM0.00 35.56h1.42v1.42h-1.42zM9.96 35.56h2.84v1.42h-2.84zM14.22 35.56h1.42v1.42h-1.42zM18.49 35.56h4.27v1.42h-4.27zM24.18 35.56h1.42v1.42h-1.42zM27.02 35.56h1.42v1.42h-1.42zM29.87 35.56h4.27v1.42h-4.27zM36.98 35.56h5.69v1.42h-5.69zM44.09 35.56h4.27v1.42h-4.27zM51.20 35.56h5.69v1.42h-5.69zM58.31 35.56h2.84v1.42h-2.84zM62.58 35.56h1.42v1.42h-1.42zM1.42 36.98h1.42v1.42h-1.42zM4.27 36.98h1.42v1.42h-1.42zM8.53 36.98h2.84v1.42h-2.84zM12.80 36.98h2.84v1.42h-2.84zM17.07 36.98h2.84v1.42h-2.84zM21.33 36.98h4.27v1.42h-4.27zM27.02 36.98h1.42v1.42h-1.42zM31.29 36.98h1.42v1.42h-1.42zM35.56 36.98h4.27v1.42h-4.27zM42.67 36.98h1.42v1.42h-1.42zM45.51 36.98h1.42v1.42h-1.42zM48.36 36.98h2.84v1.42h-2.84zM55.47 36.98h5.69v1.42h-5.69zM0.00 38.40h1.42v1.42h-1.42zM4.27 38.40h1.42v1.42h-1.42zM7.11 38.40h1.42v1.42h-1.42zM9.96 38.40h1.42v1.42h-1.42zM15.64 38.40h1.42v1.42h-1.42zM24.18 38.40h1.42v1.42h-1.42zM27.02 38.40h1.42v1.42h-1.42zM29.87 38.40h2.84v1.42h-2.84zM34.13 38.40h2.84v1.42h-2.84zM39.82 38.40h4.27v1.42h-4.27zM54.04 38.40h7.11v1.42h-7.11zM1.42 39.82h1.42v1.42h-1.42zM5.69 39.82h4.27v1.42h-4.27zM12.80 39.82h2.84v1.42h-2.84zM17.07 39.82h4.27v1.42h-4.27zM22.76 39.82h1.42v1.42h-1.42zM32.71 39.82h1.42v1.42h-1.42zM44.09 39.82h2.84v1.42h-2.84zM49.78 39.82h2.84v1.42h-2.84zM58.31 39.82h1.42v1.42h-1.42zM61.16 39.82h2.84v1.42h-2.84zM0.00 41.24h1.42v1.42h-1.42zM9.96 41.24h1.42v1.42h-1.42zM12.80 41.24h2.84v1.42h-2.84zM17.07 41.24h1.42v1.42h-1.42zM19.91 41.24h1.42v1.42h-1.42zM25.60 41.24h2.84v1.42h-2.84zM31.29 41.24h1.42v1.42h-1.42zM39.82 41.24h2.84v1.42h-2.84zM44.09 41.24h1.42v1.42h-1.42zM46.93 41.24h2.84v1.42h-2.84zM52.62 41.24h5.69v1.42h-5.69zM61.16 41.24h2.84v1.42h-2.84zM1.42 42.67h4.27v1.42h-4.27zM8.53 42.67h1.42v1.42h-1.42zM11.38 42.67h4.27v1.42h-4.27zM17.07 42.67h1.42v1.42h-1.42zM19.91 42.67h2.84v1.42h-2.84zM25.60 42.67h1.42v1.42h-1.42zM28.44 42.67h1.42v1.42h-1.42zM34.13 42.67h1.42v1.42h-1.42zM36.98 42.67h1.42v1.42h-1.42zM42.67 42.67h2.84v1.42h-2.84zM46.93 42.67h1.42v1.42h-1.42zM51.20 42.67h2.84v1.42h-2.84zM58.31 42.67h4.27v1.42h-4.27zM0.00 44.09h5.69v1.42h-5.69zM12.80 44.09h1.42v1.42h-1.42zM17.07 44.09h4.27v1.42h-4.27zM22.76 44.09h1.42v1.42h-1.42zM25.60 44.09h1.42v1.42h-1.42zM28.44 44.09h2.84v1.42h-2.84zM35.56 44.09h1.42v1.42h-1.42zM39.82 44.09h2.84v1.42h-2.84zM44.09 44.09h2.84v1.42h-2.84zM48.36 44.09h1.42v1.42h-1.42zM51.20 44.09h4.27v1.42h-4.27zM56.89 44.09h1.42v1.42h-1.42zM62.58 44.09h1.42v1.42h-1.42zM5.69 45.51h5.69v1.42h-5.69zM12.80 45.51h2.84v1.42h-2.84zM17.07 45.51h2.84v1.42h-2.84zM21.33 45.51h4.27v1.42h-4.27zM27.02 45.51h1.42v1.42h-1.42zM29.87 45.51h2.84v1.42h-2.84zM34.13 45.51h1.42v1.42h-1.42zM36.98 45.51h7.11v1.42h-7.11zM48.36 45.51h1.42v1.42h-1.42zM52.62 45.51h1.42v1.42h-1.42zM55.47 45.51h1.42v1.42h-1.42zM58.31 45.51h2.84v1.42h-2.84zM62.58 45.51h1.42v1.42h-1.42zM0.00 46.93h1.42v1.42h-1.42zM9.96 46.93h1.42v1.42h-1.42zM12.80 46.93h2.84v1.42h-2.84zM17.07 46.93h1.42v1.42h-1.42zM19.91 46.93h1.42v1.42h-1.42zM24.18 46.93h1.42v1.42h-1.42zM27.02 46.93h2.84v1.42h-2.84zM31.29 46.93h1.42v1.42h-1.42zM34.13 46.93h2.84v1.42h-2.84zM39.82 46.93h4.27v1.42h-4.27zM45.51 46.93h1.42v1.42h-1.42zM51.20 46.93h4.27v1.42h-4.27zM58.31 46.93h2.84v1.42h-2.84zM5.69 48.36h1.42v1.42h-1.42zM8.53 48.36h1.42v1.42h-1.42zM12.80 48.36h2.84v1.42h-2.84zM17.07 48.36h2.84v1.42h-2.84zM21.33 48.36h1.42v1.42h-1.42zM28.44 48.36h5.69v1.42h-5.69zM35.56 48.36h2.84v1.42h-2.84zM41.24 48.36h1.42v1.42h-1.42zM48.36 48.36h1.42v1.42h-1.42zM52.62 48.36h4.27v1.42h-4.27zM59.73 48.36h4.27v1.42h-4.27zM1.42 49.78h5.69v1.42h-5.69zM15.64 49.78h1.42v1.42h-1.42zM19.91 49.78h1.42v1.42h-1.42zM22.76 49.78h1.42v1.42h-1.42zM25.60 49.78h2.84v1.42h-2.84zM32.71 49.78h1.42v1.42h-1.42zM35.56 49.78h1.42v1.42h-1.42zM42.67 49.78h1.42v1.42h-1.42zM45.51 49.78h1.42v1.42h-1.42zM48.36 49.78h1.42v1.42h-1.42zM51.20 49.78h4.27v1.42h-4.27zM56.89 49.78h2.84v1.42h-2.84zM0.00 51.20h1.42v1.42h-1.42zM4.27 51.20h2.84v1.42h-2.84zM8.53 51.20h1.42v1.42h-1.42zM11.38 51.20h7.11v1.42h-7.11zM21.33 51.20h1.42v1.42h-1.42zM25.60 51.20h11.38v1.42h-11.38zM38.40 51.20h1.42v1.42h-1.42zM42.67 51.20h2.84v1.42h-2.84zM46.93 51.20h1.42v1.42h-1.42zM51.20 51.20h7.11v1.42h-7.11zM62.58 51.20h1.42v1.42h-1.42zM11.38 52.62h12.80v1.42h-12.80zM28.44 52.62h1.42v1.42h-1.42zM34.13 52.62h4.27v1.42h-4.27zM39.82 52.62h1.42v1.42h-1.42zM45.51 52.62h2.84v1.42h-2.84zM49.78 52.62h2.84v1.42h-2.84zM56.89 52.62h1.42v1.42h-1.42zM0.00 54.04h9.96v1.42h-9.96zM11.38 54.04h2.84v1.42h-2.84zM19.91 54.04h4.27v1.42h-4.27zM25.60 54.04h4.27v1.42h-4.27zM31.29 54.04h1.42v1.42h-1.42zM34.13 54.04h1.42v1.42h-1.42zM39.82 54.04h2.84v1.42h-2.84zM45.51 54.04h1.42v1.42h-1.42zM48.36 54.04h4.27v1.42h-4.27zM54.04 54.04h1.42v1.42h-1.42zM56.89 54.04h4.27v1.42h-4.27zM0.00 55.47h1.42v1.42h-1.42zM8.53 55.47h1.42v1.42h-1.42zM11.38 55.47h5.69v1.42h-5.69zM19.91 55.47h1.42v1.42h-1.42zM24.18 55.47h5.69v1.42h-5.69zM34.13 55.47h5.69v1.42h-5.69zM41.24 55.47h1.42v1.42h-1.42zM45.51 55.47h1.42v1.42h-1.42zM49.78 55.47h2.84v1.42h-2.84zM56.89 55.47h5.69v1.42h-5.69zM0.00 56.89h1.42v1.42h-1.42zM2.84 56.89h4.27v1.42h-4.27zM8.53 56.89h1.42v1.42h-1.42zM12.80 56.89h1.42v1.42h-1.42zM17.07 56.89h1.42v1.42h-1.42zM19.91 56.89h1.42v1.42h-1.42zM22.76 56.89h1.42v1.42h-1.42zM25.60 56.89h1.42v1.42h-1.42zM28.44 56.89h7.11v1.42h-7.11zM38.40 56.89h1.42v1.42h-1.42zM41.24 56.89h5.69v1.42h-5.69zM49.78 56.89h9.96v1.42h-9.96zM61.16 56.89h1.42v1.42h-1.42zM0.00 58.31h1.42v1.42h-1.42zM2.84 58.31h4.27v1.42h-4.27zM8.53 58.31h1.42v1.42h-1.42zM11.38 58.31h1.42v1.42h-1.42zM17.07 58.31h2.84v1.42h-2.84zM21.33 58.31h2.84v1.42h-2.84zM27.02 58.31h4.27v1.42h-4.27zM34.13 58.31h2.84v1.42h-2.84zM38.40 58.31h4.27v1.42h-4.27zM48.36 58.31h1.42v1.42h-1.42zM51.20 58.31h4.27v1.42h-4.27zM62.58 58.31h1.42v1.42h-1.42zM0.00 59.73h1.42v1.42h-1.42zM2.84 59.73h4.27v1.42h-4.27zM8.53 59.73h1.42v1.42h-1.42zM11.38 59.73h2.84v1.42h-2.84zM17.07 59.73h1.42v1.42h-1.42zM21.33 59.73h1.42v1.42h-1.42zM28.44 59.73h2.84v1.42h-2.84zM34.13 59.73h7.11v1.42h-7.11zM46.93 59.73h1.42v1.42h-1.42zM49.78 59.73h2.84v1.42h-2.84zM58.31 59.73h4.27v1.42h-4.27zM0.00 61.16h1.42v1.42h-1.42zM8.53 61.16h1.42v1.42h-1.42zM12.80 61.16h2.84v1.42h-2.84zM17.07 61.16h1.42v1.42h-1.42zM25.60 61.16h4.27v1.42h-4.27zM31.29 61.16h4.27v1.42h-4.27zM42.67 61.16h4.27v1.42h-4.27zM48.36 61.16h1.42v1.42h-1.42zM52.62 61.16h4.27v1.42h-4.27zM62.58 61.16h1.42v1.42h-1.42zM0.00 62.58h9.96v1.42h-9.96zM11.38 62.58h1.42v1.42h-1.42zM19.91 62.58h1.42v1.42h-1.42zM22.76 62.58h1.42v1.42h-1.42zM25.60 62.58h1.42v1.42h-1.42zM32.71 62.58h1.42v1.42h-1.42zM38.40 62.58h2.84v1.42h-2.84zM42.67 62.58h1.42v1.42h-1.42zM46.93 62.58h4.27v1.42h-4.27zM52.62 62.58h2.84v1.42h-2.84zM58.31 62.58h2.84v1.42h-2.84z"/></g>
+<text x="286" y="196" font-size="9" fill="#4f5bd5" text-anchor="middle">16 mm + quiet zone</text>
+</g>
+<text x="599" y="284" font-size="13" fill="#e4e4e7" text-anchor="middle">Full contact card: 45 × 45 grid</text>
+<text x="599" y="302" font-size="11" fill="#a1a1aa" text-anchor="middle">Squares 0.36 mm wide: fails on worn or blurry prints</text>
+</g>
+</svg>
+<figcaption>Same card, same 16 mm code, drawn to scale. The less you encode, the bigger each square and the more reliable the scan. Dashed teal line = 3 mm safe zone; dashed blue box = 2 mm quiet zone.</figcaption>
+</figure>
+
+<h3 id="error-correction-which-level">Error correction: which level?</h3>
+<p>A QR code can rebuild itself when part of it is damaged: level L recovers about 7%, M about 15%, Q about 25% and H about 30%. Higher levels need a bigger grid for the same content.</p>
+<ul>
+<li><strong>M</strong> is the right default for cards in a holder or sleeve.</li>
+<li><strong>Q</strong> is worth it for cards that live in pockets, get scratched or are printed on laminated paper that may crease. A card number still fits in version 1 at Q.</li>
+<li><strong>H</strong> is only needed for a logo in the middle, which we do not recommend at ID card sizes.</li>
+</ul>
+<h2 id="qr-code-or-barcode-which-is-better-for-an-id-card">QR code or barcode: which is better for an ID card?</h2>
+<p>Both work. Choose by what will do the scanning.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>QR code</th>
+<th>1D barcode (Code 128)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Shape on the card</td>
+<td>Square, 12–18 mm</td>
+<td>Strip, about 25–50 mm wide and 8–10 mm tall</td>
+</tr>
+<tr>
+<td>Scanned by</td>
+<td>Any smartphone camera, 2D scanners</td>
+<td>Laser or 1D/2D USB scanners; phones need an app</td>
+</tr>
+<tr>
+<td>Holds</td>
+<td>Number, text or a link</td>
+<td>A number or short code only</td>
+</tr>
+<tr>
+<td>Verification link</td>
+<td>Yes</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Damage tolerance</td>
+<td>Built-in error correction</td>
+<td>Low: a scratch across the bars can block a read</td>
+</tr>
+<tr>
+<td>Best for</td>
+<td>Phone-based attendance, verification, events</td>
+<td>Existing library, canteen or gate systems with laser scanners</td>
+</tr>
+</tbody>
+</table>
+<p>For ID numbers the usual barcode is <strong>Code 128</strong>, which handles letters, digits and dashes. It needs 11 bar widths per character plus start, check and stop characters, and a quiet zone of 10 bar widths at each end.</p>
+<p>Worked example, with a narrow bar of 0.254 mm (3 px at 300 DPI):</p>
+<ul>
+<li><code>EMP-2026-0147</code> (13 characters, mixed) = 178 bar widths = <strong>45 mm</strong>, about 50 mm with quiet zones.</li>
+<li><code>2026010147</code> (10 digits) can use Code 128's compact numeric mode, which packs two digits per character = 90 bar widths = <strong>23 mm</strong>, about 28 mm with quiet zones.</li>
+</ul>
+<p>So if a barcode is likely, <strong>use all-digit ID numbers with an even number of digits.</strong> The barcode becomes half the length. Test the bar width with your own scanner; some older laser scanners prefer a wider bar.</p>
+<h2 id="where-should-the-qr-code-go-on-the-card">Where should the QR code go on the card?</h2>
+<p>On staff and student cards the front belongs to the photo, name and ID number, so the code usually goes on the back. Our guide on <a href="/blog/what-to-put-on-the-back-of-an-id-card/">what to put on the back of an ID card</a> shows where it fits among the return text, validity and signature.</p>
+<ul>
+<li><strong>Landscape back:</strong> right-hand side, level with or just above the signature. Text then runs down the left.</li>
+<li><strong>Portrait back:</strong> centred, above the signature block.</li>
+<li><strong>Event badges and visitor passes:</strong> front, bottom corner, because the scanner at the door sees the front. Our <a href="/blog/event-badge-design-and-sizes/">event badge guide</a> covers check-in badges in detail.</li>
+<li><strong>Keep it at least 3 mm inside the card edge</strong> and away from the slot punch. A hole through the quiet zone ruins the code.</li>
+<li><strong>Never place it over a pattern, photo or tinted band.</strong> Put a plain white square behind it if the card has a background design.</li>
+</ul>
+<h2 id="how-do-you-verify-an-id-card-with-a-qr-code">How do you verify an ID card with a QR code?</h2>
+<p>A QR code that only contains a name proves nothing, because anyone can make one. Verification works only when the code opens a page that <strong>you</strong> host and keep up to date:</p>
+<ol>
+<li><strong>Give each card a random token</strong>, for example <code>7KQ2M9</code>, stored next to the person in your list. Do not use the plain ID number in the link: if <code>/v/0147</code> works, someone can try <code>/v/0148</code> and browse your whole staff list.</li>
+<li><strong>Host the page on your own domain</strong>, such as <code>verify.yourschool.edu.bd/v/7KQ2M9</code>. Links from free "dynamic QR" services can stop working when a trial or subscription ends, and every card you printed stops with them. A static code that contains your own link never expires.</li>
+<li><strong>Show only what a checker needs:</strong> photo, name, role or class, organisation, and a large status: Valid, Expired or Cancelled. No phone numbers, no address.</li>
+<li><strong>Cancel lost cards on the page</strong>, not by reprinting everyone. When a card is reported lost, mark its token as cancelled and issue a new card with a new token.</li>
+<li><strong>Tell guards how to check:</strong> the photo on the screen must match the face in front of them and the card in their hand. A photocopied card still scans, so the photo match is the real test.</li>
+</ol>
+<h2 id="how-to-add-qr-codes-to-a-whole-batch-of-cards">How to add QR codes to a whole batch of cards</h2>
+<p>For a whole school or factory, keep everything tied to one list:</p>
+<ol>
+<li><strong>Start from a clean people list</strong> with one row per person and a unique ID column. Our guide to <a href="/blog/make-id-cards-from-excel-list/">making ID cards from an Excel list</a> explains how to set up the columns.</li>
+<li><strong>Add a QR column.</strong> Fill it with exactly what will be encoded: the ID number, or your verification link with a random token per person.</li>
+<li><strong>Generate the codes in bulk</strong> with a bulk QR generator or a spreadsheet add-on that reads the column. Export PNG files at 6 px per module (or SVG), black on white, with the quiet zone included, and name each file after the ID number (<code>EMP-2026-0147.png</code>).</li>
+<li><strong>Place the codes</strong> on the card design at a fixed size and position, so every card is identical. If your card tool cannot place a QR image, print the codes on a sheet of small labels and stick one on the back of each card before laminating.</li>
+<li><strong>Export at 300 DPI and print at 100% scale.</strong> "Fit to page" quietly shrinks every code. Our <a href="/blog/how-to-print-id-cards-on-a4-paper/">A4 printing guide</a> covers scale and cut marks.</li>
+<li><strong>Scan a sample</strong> from the first printed sheet before printing the rest.</li>
+</ol>
+<p>If you build the cards in <a href="/cardcraft/">CardCraft</a>, you can keep the people list in the app and export it to Excel or CSV, which is a handy starting point for the QR column, then import the updated list back when names or classes change.</p>
+<h2 id="qr-code-print-and-scan-checklist">QR code print and scan checklist</h2>
+<p>Run through this before you print a full batch:</p>
+<ul>
+<li>The code contains only a card number or your own verification link.</li>
+<li>No phone number, address, date of birth, guardian details or national ID number is encoded.</li>
+<li>Verification links use a random token, not a plain serial number.</li>
+<li>Each module is at least 0.5 mm (6 px at 300 DPI) and the code is 12–18 mm wide on a CR80 card.</li>
+<li>A white quiet zone of 4 modules (about 2 mm) surrounds the code on all sides.</li>
+<li>Black on white, no logo in the middle, no gradient or pattern behind it.</li>
+<li>The code sits at least 3 mm inside the edge and clear of the slot punch.</li>
+<li>Printed at 100% scale, not "fit to page".</li>
+<li>Three printed samples scan on an older Android phone at 15 cm, in normal room light, through the card holder.</li>
+<li>The verification page loads on mobile data and shows Valid, Expired or Cancelled clearly.</li>
+</ul>
+<aside class="cta" aria-label="CardCraft app">
+<img src="/assets/cc-icon.webp" alt="CardCraft icon" width="72" height="72" loading="lazy">
+<div><h3 class="h">Make these ID cards on your phone</h3>
+<p>CardCraft has 185 templates, Excel/CSV import, bulk photos and print-ready A4 sheets with cut marks at 300 DPI. Free to start, works offline.</p>
+<a class="btn pri" href="https://play.google.com/store/apps/details?id=com.shadinota.smartid&referrer=utm_source%3Dblog%26utm_medium%3Darticle" target="_blank" rel="noopener">Get CardCraft on Google Play</a></div></aside>
+
+<h2 id="frequently-asked-questions">Frequently asked questions</h2>
+<h3 id="what-information-should-be-in-a-qr-code-on-an-id-card">What information should be in a QR code on an ID card?</h3>
+<p>Only the card or member number, or a short link to a verification page you control. Anyone with a phone can read a QR code, so treat its content as public. Keep personal details such as phone numbers, addresses and dates of birth out of it.</p>
+<h3 id="what-is-the-minimum-qr-code-size-for-an-id-card">What is the minimum QR code size for an ID card?</h3>
+<p>Size it so each module is at least about 0.5 mm. For a card number that means a code of about 11 mm; for a short link about 13–15 mm, plus a 2 mm white margin. Longer content needs a bigger code, so shorten what you encode rather than shrinking the squares.</p>
+<h3 id="can-a-qr-code-stop-fake-id-cards">Can a QR code stop fake ID cards?</h3>
+<p>Not on its own, because a QR code can be copied with the card. It helps only when it opens a live verification page on your own domain showing the holder's photo and current status, so a checker can compare the face and see whether the card has been cancelled.</p>
+<h3 id="should-i-use-a-qr-code-or-a-barcode-on-a-student-id-card">Should I use a QR code or a barcode on a student ID card?</h3>
+<p>Use a QR code if teachers or staff will scan with phones, or if you want parents or guards to verify cards. Use a Code 128 barcode if your library or gate already has laser scanners. In both cases, encode only the student ID number.</p>
+<h3 id="do-qr-codes-on-id-cards-expire">Do QR codes on ID cards expire?</h3>
+<p>A static QR code never expires: the text or link is stored in the pattern itself. What can stop working is the link inside it. Codes made with free dynamic QR services may break when the account ends, so point verification codes at a page on your own website.</p>
+
+<div class="author"><img src="/assets/logo-white-256.webp" alt="" width="52" height="52"><div><b>Md. Ruhul Amin</b>Founder of Shadinota Tech and developer of CardCraft – ID Card Maker. He builds tools in Khulna, Bangladesh, that help schools, offices and print shops make and print ID cards every day.</div></div>
+</article>
+<aside class="toc" aria-label="On this page"><b>On this page</b><a href="#what-should-a-qr-code-on-an-id-card-contain">What should a QR code on an ID card contain?</a><a href="#how-big-should-a-qr-code-be-on-an-id-card">How big should a QR code be on an ID card?</a><a href="#qr-code-or-barcode-which-is-better-for-an-id-card">QR code or barcode: which is better for an ID card?</a><a href="#where-should-the-qr-code-go-on-the-card">Where should the QR code go on the card?</a><a href="#how-do-you-verify-an-id-card-with-a-qr-code">How do you verify an ID card with a QR code?</a><a href="#how-to-add-qr-codes-to-a-whole-batch-of-cards">How to add QR codes to a whole batch of cards</a><a href="#qr-code-print-and-scan-checklist">QR code print and scan checklist</a><a href="#frequently-asked-questions">Frequently asked questions</a>
+<div class="side-cta"><p>Make and print ID cards from your phone.</p><a class="btn pri" style="width:100%;min-height:40px;font-size:14px" href="https://play.google.com/store/apps/details?id=com.shadinota.smartid&referrer=utm_source%3Dblog%26utm_medium%3Darticle" target="_blank" rel="noopener">Get CardCraft</a></div></aside>
+</div>
+<section class="related"><h2 class="h">Keep reading</h2><div class="grid"><a class="pcard" href="/blog/transparent-signature-for-id-card/">
+<img src="/blog/transparent-signature-for-id-card/og.png" alt="" loading="lazy" width="1200" height="630">
+<div class="pb"><span class="c">Design</span><h3 class="h">Transparent Signature for ID Card: Make, Size and Place It</h3>
+<p>How to make a transparent signature for an ID card from a phone photo: pen and paper, removing the white, exact size in mm and pixels, placement and fixes.</p><span class="d">28 November 2026 · 13 min read</span></div></a><a class="pcard" href="/blog/portrait-vs-landscape-id-card/">
+<img src="/blog/portrait-vs-landscape-id-card/og.png" alt="" loading="lazy" width="1200" height="630">
+<div class="pb"><span class="c">Design</span><h3 class="h">Portrait vs Landscape ID Card: Which Orientation to Choose</h3>
+<p>Portrait vs landscape ID card compared with real CR80 measurements: lanyards, holders, slot punch position, photo size, A4 cards per sheet and a decision table.</p><span class="d">27 November 2026 · 12 min read</span></div></a><a class="pcard" href="/blog/id-card-design-ideas/">
+<img src="/blog/id-card-design-ideas/og.png" alt="" loading="lazy" width="1200" height="630">
+<div class="pb"><span class="c">Design</span><h3 class="h">ID Card Design Ideas: 8 Layouts and Colour Pairs That Work</h3>
+<p>Practical ID card design ideas: 8 layouts with exact mm sizes, colour combinations with tested contrast ratios, background rules and a print-ready checklist.</p><span class="d">26 November 2026 · 13 min read</span></div></a></div></section>
+</main>
+<footer><div class="wrap"><span>© 2026 Shadinota Tech, Khulna, Bangladesh</span>
+<span><a href="/">Home</a> · <a href="/blog/">Blog</a> · <a href="/cardcraft/">CardCraft</a> · <a href="/privacy.html">Privacy</a> · <a href="/blog/feed.xml">RSS</a></span></div></footer>
+</body></html>

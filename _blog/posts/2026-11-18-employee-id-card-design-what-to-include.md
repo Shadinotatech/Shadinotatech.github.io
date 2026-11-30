@@ -4,7 +4,7 @@ description: Employee ID card design made simple: which fields go on the front a
 slug: employee-id-card-design-what-to-include
 date: 2026-11-18
 category: Design
-updated: 2026-11-26
+updated: 2026-11-30
 keywords: employee id card design, what to include on employee id card, staff id card format, office id card, employee id card back side, employee badge privacy
 ---
 
@@ -167,7 +167,7 @@ Practice in Bangladesh differs from many Western guides in a few ways:
 
 - **Blood group is expected.** Most offices, factories and schools print it, usually on the back. Print it only after the employee confirms it, ideally from a test report, because a wrong blood group is worse than none.
 - **Bangla and English together.** Many factories print the name in both scripts, especially for workers who read Bangla more easily. Keep the English spelling identical to payroll and bank records, and use a proper Bangla font so conjuncts render correctly.
-- **Section and line matter.** In RMG factories, "Sewing, Line 7" or "Finishing" on the front tells a supervisor at once whether someone is in the right place.
+- **Section and line matter.** In RMG factories, "Sewing, Line 7" or "Finishing" on the front tells a supervisor at once whether someone is in the right place. Our [factory worker ID card guide](/blog/factory-worker-id-card/) has a to-scale garments layout and a workflow for new joiners and exits.
 - **Printing is usually on A4.** Most small and mid-size organisations print cards on A4 sheets at a local print shop, then laminate and cut them, rather than buying a card printer.
 
 If you make your cards on a phone, CardCraft's Employee ID card type already has these fields set up, including department and blood group, and suggests designations and departments as you type. Its dashboard also shows which cards are missing a photo and which expire in the next 30 days, which is the part of a renewal cycle most offices forget. Our full guide to [making ID cards on your phone](/blog/how-to-make-id-cards-on-your-phone/) walks through the whole workflow.

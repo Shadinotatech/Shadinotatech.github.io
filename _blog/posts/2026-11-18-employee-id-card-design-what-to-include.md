@@ -4,7 +4,7 @@ description: Employee ID card design made simple: which fields go on the front a
 slug: employee-id-card-design-what-to-include
 date: 2026-11-18
 category: Design
-updated: 2026-11-30
+updated: 2026-12-01
 keywords: employee id card design, what to include on employee id card, staff id card format, office id card, employee id card back side, employee badge privacy
 ---
 
@@ -107,7 +107,7 @@ Every ID card gets lost eventually. Design as if the next person to hold it is a
 | Religion, caste or marital status | Sensitive and not needed to identify someone | Leave it off entirely |
 | Medical conditions beyond blood group | Health data needs consent and care | Keep detailed emergency information with HR |
 
-Some roles need extra care with names. Staff who deal with the public, such as nurses, counter staff or security guards, can be targeted after an argument. Several hospital systems let staff choose to leave their last name off the badge; [Penn State Health](https://pennstatehealthnews.org/topics/reminder-photo-identification-badge-policy-allows-last-name-omission-to-enhance-employee-and-student-safety/) is one published example. If you allow this, the full name stays in your records and the employee ID number still links the card to the person.
+Some roles need extra care with names. Staff who deal with the public, such as nurses, counter staff or security guards, can be targeted after an argument. Several hospital systems let staff choose to leave their last name off the badge; [Penn State Health](https://pennstatehealthnews.org/topics/reminder-photo-identification-badge-policy-allows-last-name-omission-to-enhance-employee-and-student-safety/) is one published example. If you allow this, the full name stays in your records and the employee ID number still links the card to the person. Hospitals have extra needs, such as a large role strip and colour coding by staff group; our [hospital ID card guide](/blog/hospital-staff-id-card/) covers them.
 
 > **Tip:** If you add a QR code, encode the employee ID number or a link to a verification page that you control, not the person's full personal record. A QR code is just text that anyone with a phone can read.
 

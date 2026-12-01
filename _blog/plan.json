@@ -238,7 +238,7 @@
   },
   {
    "n": 17,
-   "status": "todo",
+   "status": "published",
    "slug": "hospital-staff-id-card",
    "primary": "hospital id card",
    "secondary": [
@@ -247,7 +247,8 @@
     "medical staff id card"
    ],
    "intent": "how-to",
-   "angle": "Role colors, large role labels, infection-control friendly holders, privacy."
+   "angle": "Role colors, large role labels, infection-control friendly holders, privacy.",
+   "published": "2026-12-01"
   },
   {
    "n": 18,

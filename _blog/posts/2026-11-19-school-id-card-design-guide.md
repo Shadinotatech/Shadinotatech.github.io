@@ -4,6 +4,7 @@ description: School ID card design for schools and madrasas: exact student field
 slug: school-id-card-design-guide
 date: 2026-11-19
 category: Design
+updated: 2026-12-02
 keywords: school id card design, student id card format, student id card template, madrasa id card, school id card back side, student id card fields
 ---
 
@@ -203,7 +204,7 @@ Yes, for school-age children it is the most useful field on the back, because wh
 
 ### How often should student ID cards be renewed?
 
-Most schools issue new cards every academic year, because class, section and roll change after promotion. Showing the session year in a coloured band makes expired cards easy to spot. Colleges sometimes issue one card for a two-year HSC cycle and change only a sticker or the back.
+Most schools issue new cards every academic year, because class, section and roll change after promotion. Showing the session year in a coloured band makes expired cards easy to spot. Colleges sometimes issue one card for a two-year HSC cycle and change only a sticker or the back. For universities, where students stay four years or more, see our [university ID card guide](/blog/university-id-card-design/) for validity dates and student ID numbering.
 
 ### Why do children need breakaway lanyards?
 

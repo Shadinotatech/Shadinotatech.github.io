@@ -252,7 +252,7 @@
   },
   {
    "n": 18,
-   "status": "todo",
+   "status": "published",
    "slug": "university-id-card-design",
    "primary": "university id card",
    "secondary": [
@@ -261,7 +261,8 @@
     "student id card university"
    ],
    "intent": "how-to",
-   "angle": "Session/batch, department, validity per academic year, library/exam uses."
+   "angle": "Session/batch, department, validity per academic year, library/exam uses.",
+   "published": "2026-12-02"
   },
   {
    "n": 19,

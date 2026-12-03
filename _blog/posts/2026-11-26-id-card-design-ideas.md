@@ -3,7 +3,7 @@ title: ID Card Design Ideas: 8 Layouts and Colour Pairs That Work
 description: Practical ID card design ideas: 8 layouts with exact mm sizes, colour combinations with tested contrast ratios, background rules and a print-ready checklist.
 slug: id-card-design-ideas
 date: 2026-11-26
-updated: 2026-11-27
+updated: 2026-12-03
 category: Design
 keywords: id card design ideas, id card color combination, modern id card design, id card background, id card layout, id card colour scheme
 ---
@@ -117,7 +117,7 @@ A curved or diagonal shape fills one or two corners instead of a straight band. 
 
 A pattern, gradient or illustration fills the whole card, and a white panel inset by **4–5 mm** on each side holds the photo and text. You get the "colourful" look people search for, and the text stays readable because it never sits on the artwork.
 
-This works well for events, clubs, coaching centres and creative businesses. On inkjet printers, check one test sheet first: a full-bleed background uses a lot of ink and can show banding.
+This works well for events, clubs, coaching centres and creative businesses (our [coaching center ID card guide](/blog/coaching-center-id-card/) shows how to keep batch and validity readable on this style). On inkjet printers, check one test sheet first: a full-bleed background uses a lot of ink and can show banding.
 
 ### 5. Photo-left landscape
 

@@ -266,16 +266,18 @@
   },
   {
    "n": 19,
-   "status": "todo",
+   "status": "published",
    "slug": "coaching-center-id-card",
    "primary": "coaching center id card",
    "secondary": [
-    "tuition id card",
     "coaching student id card",
-    "batch id card"
+    "tuition id card",
+    "batch id card",
+    "coaching institute id card"
    ],
    "intent": "how-to",
-   "angle": "Batch/course fields, cheap fast printing, fee-paid validity tricks."
+   "angle": "Batch/course fields, cheap fast printing, fee-paid validity tricks.",
+   "published": "2026-12-03"
   },
   {
    "n": 20,

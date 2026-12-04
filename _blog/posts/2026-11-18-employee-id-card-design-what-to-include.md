@@ -4,7 +4,7 @@ description: Employee ID card design made simple: which fields go on the front a
 slug: employee-id-card-design-what-to-include
 date: 2026-11-18
 category: Design
-updated: 2026-12-01
+updated: 2026-12-04
 keywords: employee id card design, what to include on employee id card, staff id card format, office id card, employee id card back side, employee badge privacy
 ---
 
@@ -143,7 +143,7 @@ The right format depends less on your industry than on how many people you card,
 | ID number | Simple serial (001, 002) | Year joined + serial | Site or department code + year + serial |
 | Who checks | Everyone knows everyone | Reception | Guards at gates, often at shift change |
 
-For factories, the employee ID number and the name should be readable from a metre away, because guards check hundreds of cards in a few minutes. A bold 8 pt ID number and a coloured band for each staff category (worker, staff, management, contractor) speed this up a lot.
+For factories, the employee ID number and the name should be readable from a metre away, because guards check hundreds of cards in a few minutes. A bold 8 pt ID number and a coloured band for each staff category (worker, staff, management, contractor) speed this up a lot. To choose the number itself, see our guide to the [employee ID number format](/blog/id-card-number-format/), with examples, digit counts and an Excel check digit.
 
 ## Colour-coding departments and access levels
 

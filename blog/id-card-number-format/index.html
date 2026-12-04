@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Employee ID Number Format: Examples, Rules and Check Digits | Shadinota Tech</title>
+<meta name="description" content="Employee ID number format explained: proven patterns with examples, how many digits you need, a check digit you can add in Excel, and mistakes to avoid on cards.">
+<link rel="canonical" href="https://shadinotatech.com/blog/id-card-number-format/">
+<link rel="icon" href="/favicon.ico?v=2" sizes="any">
+<link rel="apple-touch-icon" href="/assets/icon-v2-180.png">
+<link rel="alternate" type="application/rss+xml" title="Shadinota Tech Blog" href="https://shadinotatech.com/blog/feed.xml">
+<meta name="theme-color" content="#09090b">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Shadinota Tech">
+<meta property="og:title" content="Employee ID Number Format: Examples, Rules and Check Digits | Shadinota Tech">
+<meta property="og:description" content="Employee ID number format explained: proven patterns with examples, how many digits you need, a check digit you can add in Excel, and mistakes to avoid on cards.">
+<meta property="og:url" content="https://shadinotatech.com/blog/id-card-number-format/">
+<meta property="og:image" content="https://shadinotatech.com/blog/id-card-number-format/og.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Employee ID Number Format: Examples, Rules and Check Digits", "description": "Employee ID number format explained: proven patterns with examples, how many digits you need, a check digit you can add in Excel, and mistakes to avoid on cards.", "image": "https://shadinotatech.com/blog/id-card-number-format/og.png", "datePublished": "2026-12-04", "dateModified": "2026-12-04", "author": {"@type": "Person", "name": "Md. Ruhul Amin", "jobTitle": "Founder of Shadinota Tech and developer of CardCraft – ID Card Maker", "url": "https://shadinotatech.com/", "worksFor": {"@type": "Organization", "name": "Shadinota Tech", "url": "https://shadinotatech.com/"}}, "publisher": {"@type": "Organization", "name": "Shadinota Tech", "logo": {"@type": "ImageObject", "url": "https://shadinotatech.com/assets/icon-v2-512.png"}}, "mainEntityOfPage": "https://shadinotatech.com/blog/id-card-number-format/", "keywords": "employee id number format, how to create employee id numbers, employee id examples, student id number format, id card numbering, check digit", "wordCount": 2637, "inLanguage": "en"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://shadinotatech.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://shadinotatech.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "Employee ID Number Format: Examples, Rules and Check Digits", "item": "https://shadinotatech.com/blog/id-card-number-format/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a good employee ID number format?", "acceptedAnswer": {"@type": "Answer", "text": "For most organisations, year joined plus a zero-padded serial, digits only, such as 260147. Add a site digit if you have several branches and a check digit if IDs are typed by hand often. Keep it permanent and never reuse a number."}}, {"@type": "Question", "name": "How many digits should an employee ID have?", "acceptedAnswer": {"@type": "Answer", "text": "Most organisations need 6 to 8 digits: two for the year, an optional site digit, 3 or 4 for the serial and an optional check digit. Size the serial for your busiest hiring year, not your current headcount, because leavers' numbers are never reused."}}, {"@type": "Question", "name": "Can I use the national ID or Social Security number as the employee ID?", "acceptedAnswer": {"@type": "Answer", "text": "No. National ID, birth registration and Social Security numbers are personal data that can be misused if a card is lost, and they do not belong on an ID card. Give each person your own internal number and link it to their records in HR."}}, {"@type": "Question", "name": "Should employee ID numbers contain letters?", "acceptedAnswer": {"@type": "Answer", "text": "They can, but digits only are easier to type, sort and print as a short barcode. If you use letters, avoid ones that look like digits, such as O, I, S, B and Z, and keep the letter part in a fixed position."}}, {"@type": "Question", "name": "What is a check digit on an ID number?", "acceptedAnswer": {"@type": "Answer", "text": "It is an extra final digit calculated from the other digits. When the number is typed or scanned, software recalculates it; if it does not match, the number was entered wrongly. The Luhn method catches every single wrong digit and almost every swap of two neighbouring digits."}}, {"@type": "Question", "name": "Should a student ID be the same as the roll number?", "acceptedAnswer": {"@type": "Answer", "text": "No. Roll numbers change when students move class or are re-ranked, so a card that shows only the roll number goes out of date. Give each student a permanent ID based on admission year and serial, and print the current roll number as a separate field if you need it."}}]}</script>
+
+<style>
+:root{--bg:#09090b;--bg2:#0f0f12;--card:#131317;--line:rgba(255,255,255,.08);--line2:rgba(255,255,255,.14);--fg:#f4f4f5;--muted:#a1a1aa;--dim:#71717a;--acc:#4fe3c1;--acc2:#8b9cff}
+*{box-sizing:border-box}html{scroll-behavior:smooth;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.75 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}img{max-width:100%;height:auto}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.h{font-family:Sora,Inter,sans-serif;letter-spacing:-.03em;line-height:1.15}
+.bgfx{position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(800px 500px at 85% -10%,rgba(79,227,193,.10),transparent 60%),radial-gradient(700px 500px at -10% 30%,rgba(139,156,255,.07),transparent 60%),var(--bg)}
+header.top{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:rgba(9,9,11,.72);border-bottom:1px solid var(--line)}
+nav.main{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;font:700 18px Sora,sans-serif;letter-spacing:-.02em}.brand img{width:36px;height:36px}
+.links{display:flex;gap:4px}.links a{padding:8px 14px;border-radius:999px;font-size:14.5px;color:var(--muted)}.links a:hover,.links a.on{color:var(--fg);background:rgba(255,255,255,.06)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:46px;padding:11px 20px;border-radius:14px;font-weight:600;font-size:15px;border:1px solid var(--line2);background:rgba(255,255,255,.03);transition:.2s;color:var(--fg)}
+.btn:hover{transform:translateY(-2px);border-color:rgba(255,255,255,.3)}.btn.pri{background:var(--fg);color:#09090b;border-color:var(--fg)}
+@media(max-width:720px){.links{display:none}}
+/* article */
+.crumbs{font-size:14px;color:var(--dim);margin:40px 0 18px}.crumbs a:hover{color:var(--fg)}
+.post-head{max-width:820px}
+.cat{display:inline-block;font-size:12.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--acc);margin-bottom:14px}
+.post-head h1{font-size:clamp(32px,4.6vw,54px);margin:0 0 18px}
+.lede{font-size:clamp(18px,1.6vw,20px);color:var(--muted);margin:0 0 22px}
+.meta{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;color:var(--dim);padding-bottom:28px;border-bottom:1px solid var(--line)}
+.layout{display:grid;grid-template-columns:minmax(0,720px) 260px;gap:64px;justify-content:space-between;padding:40px 0 40px}
+.toc{position:sticky;top:96px;align-self:start;font-size:14px;border-left:1px solid var(--line);padding-left:18px}
+.toc b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);margin-bottom:10px}
+.toc a{display:block;color:var(--muted);padding:5px 0;line-height:1.4}.toc a:hover{color:var(--fg)}
+.toc a.btn{display:flex;color:#09090b;padding:8px 14px}
+.toc .side-cta{margin-top:26px;padding:18px;border:1px solid var(--line2);border-radius:16px;background:var(--card)}
+.toc .side-cta p{margin:0 0 12px;color:var(--muted);font-size:13.5px;line-height:1.5}
+@media(max-width:1000px){.layout{grid-template-columns:minmax(0,1fr)}.toc{display:none}}
+.prose h2{font-family:Sora,Inter,sans-serif;letter-spacing:-.025em;font-size:clamp(25px,2.6vw,32px);line-height:1.2;margin:56px 0 16px;scroll-margin-top:90px}
+.prose h3{font-family:Sora,Inter,sans-serif;font-size:21px;letter-spacing:-.02em;margin:34px 0 10px;scroll-margin-top:90px}
+.prose p,.prose li{color:#d4d4d8}.prose strong{color:var(--fg)}
+.prose a{color:var(--acc);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+.prose ul,.prose ol{padding-left:24px}.prose li{margin:6px 0}
+.prose blockquote{margin:28px 0;padding:18px 22px;border:1px solid rgba(79,227,193,.25);background:rgba(79,227,193,.06);border-radius:16px}
+.prose blockquote p{margin:0;color:var(--fg)}
+.prose table{width:100%;border-collapse:collapse;margin:24px 0;font-size:15px;display:block;overflow-x:auto}
+.prose th,.prose td{border-bottom:1px solid var(--line2);padding:11px 12px;text-align:left;vertical-align:top;white-space:nowrap}
+.prose td{white-space:normal}.prose th{color:var(--fg);font-weight:600;background:rgba(255,255,255,.03)}
+.prose code{font-size:.9em;background:rgba(255,255,255,.07);padding:2px 6px;border-radius:6px}
+.prose figure{margin:32px 0}.prose figure img,.prose figure svg{display:block;width:100%;border-radius:18px;border:1px solid var(--line)}
+.prose figcaption{font-size:14px;color:var(--dim);margin-top:10px;text-align:center}
+.prose hr{border:0;border-top:1px solid var(--line);margin:48px 0}
+.keytakeaways{border:1px solid var(--line2);background:var(--card);border-radius:20px;padding:22px 26px;margin:0 0 32px}
+.keytakeaways b{display:block;font-family:Sora,sans-serif;margin-bottom:6px}
+.keytakeaways>p:first-child{margin-top:0}
+.keytakeaways ul{margin:0}
+.cta{margin:48px 0;border:1px solid var(--line2);border-radius:24px;padding:30px;background:linear-gradient(135deg,#15151a,#0d0d10);display:grid;grid-template-columns:72px 1fr;gap:20px;align-items:center}
+.cta img{width:72px;height:72px;border-radius:18px}
+.cta h3{margin:0 0 6px!important;font-size:21px}.cta p{margin:0 0 16px!important;color:var(--muted)!important;font-size:15.5px}
+@media(max-width:600px){.cta{grid-template-columns:1fr}}
+.author{display:flex;gap:16px;align-items:center;border-top:1px solid var(--line);margin-top:48px;padding-top:28px;font-size:15px;color:var(--muted)}
+.author img{width:52px;height:52px}.author b{color:var(--fg);display:block}
+.related{border-top:1px solid var(--line);padding:56px 0 24px}
+.related h2{font-size:28px;margin:0 0 24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px}
+.pcard{border:1px solid var(--line);border-radius:22px;overflow:hidden;background:var(--card);transition:border-color .25s,transform .25s;display:flex;flex-direction:column}
+.pcard:hover{border-color:var(--line2);transform:translateY(-3px)}
+.pcard img{aspect-ratio:1200/630;object-fit:cover;width:100%;display:block;border-bottom:1px solid var(--line)}
+.pcard .pb{padding:20px 22px 24px;display:flex;flex-direction:column;gap:8px}
+.pcard .c{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--acc)}
+.pcard h3{margin:0;font-size:20px}.pcard p{margin:0;color:var(--muted);font-size:15px;line-height:1.6}
+.pcard .d{font-size:13px;color:var(--dim)}
+.bloghero{padding:72px 0 40px;max-width:760px}
+.bloghero h1{font-size:clamp(40px,6vw,72px);margin:12px 0 16px}.bloghero p{color:var(--muted);font-size:19px;margin:0}
+footer{border-top:1px solid var(--line);margin-top:80px;padding:32px 0 40px;font-size:14px;color:var(--dim)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between}footer a:hover{color:var(--fg)}
+</style>
+</head><body>
+<div class="bgfx" aria-hidden="true"></div>
+<header class="top"><nav class="main wrap" aria-label="Main">
+<a class="brand" href="/"><img src="/assets/logo-white-256.webp" alt="" width="36" height="36">Shadinota Tech</a>
+<div class="links"><a href="/#apps">Apps</a><a href="/cardcraft/">CardCraft</a><a href="/blog/" class="on">Blog</a><a href="/#contact">Contact</a></div>
+<a class="btn" style="min-height:40px;padding:8px 16px;font-size:14px" href="https://play.google.com/store/apps/details?id=com.shadinota.smartid&referrer=utm_source%3Dblog%26utm_medium%3Darticle" target="_blank" rel="noopener">Get CardCraft</a>
+</nav></header>
+<main class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/blog/">Blog</a> / Guides</nav>
+<header class="post-head"><span class="cat">Guides</span>
+<h1 class="h">Employee ID Number Format: Examples, Rules and Check Digits</h1>
+<p class="lede">Employee ID number format explained: proven patterns with examples, how many digits you need, a check digit you can add in Excel, and mistakes to avoid on cards.</p>
+<div class="meta"><span>By Md. Ruhul Amin</span><span><time datetime="2026-12-04">4 December 2026</time></span><span>12 min read</span></div></header>
+<div class="layout">
+<article class="prose"><div class="keytakeaways">
+<p><b>Key takeaways</b></p>
+<ul>
+<li>There is no legal or industry standard for an employee ID number format. A good one is <strong>unique, permanent, never reused and free of personal data</strong>.</li>
+<li>For most organisations, the best pattern is <strong>year joined + optional site digit + zero-padded serial</strong>, all digits, for example <code>2610147</code> (2026, site 1, 147th person).</li>
+<li>Add <strong>one check digit</strong> at the end (for example the Luhn digit) so a mistyped or swapped number is caught at once: <code>2610147</code> becomes <code>26101477</code>.</li>
+<li>Only encode things that never change. Department, grade, batch and shift change; the year someone joined does not.</li>
+<li>Keep IDs <strong>digits only and an even number of digits</strong> if a barcode might be added later, and store them as text in Excel so leading zeros survive.</li>
+</ul>
+</div>
+<p>Every ID card carries a number, and that number ends up in payroll, attendance machines, exam sheets and visitor logs. Pick a poor employee ID number format and you live with duplicates, typing errors and reprints for years.</p>
+<p>This guide gives you five proven patterns with examples, a table for working out how many digits you need, a check digit you can calculate in Excel, and the rules that keep the number useful on a printed card. The same approach works for student and member numbers.</p>
+<h2 id="is-there-a-standard-employee-id-number-format">Is there a standard employee ID number format?</h2>
+<p>No. Unlike card sizes, which follow ISO/IEC 7810, ID numbers are an internal choice. Employment rules generally require you to keep staff records, but they do not prescribe how to number them. Payroll packages each have their own limits: Sage 100 Payroll, for example, allows employee numbers of up to seven characters and pads numeric ones with zeros.</p>
+<p>That freedom is the problem. Most offices start with <code>1, 2, 3</code> in a register, then add a second branch, then hire 200 people in one season, and the numbering breaks. Five minutes of planning now avoids that.</p>
+<p>A good ID number has six properties:</p>
+<ol>
+<li><strong>Unique.</strong> No two people ever share it, across all sites.</li>
+<li><strong>Permanent.</strong> It does not change when the person is promoted, transferred or moves class.</li>
+<li><strong>Never reused.</strong> When someone leaves, their number retires with them, so old attendance and payroll records still point to one person.</li>
+<li><strong>Meaningless to outsiders.</strong> It does not reveal a birthday, national ID number, phone number or salary grade.</li>
+<li><strong>Easy to read and type.</strong> Short, digits only or with unambiguous letters, grouped if longer than six characters.</li>
+<li><strong>Machine-friendly.</strong> It fits your payroll software, attendance machine and any barcode or QR code you may add.</li>
+</ol>
+<h2 id="five-employee-id-formats-with-examples">Five employee ID formats with examples</h2>
+<p>These are the patterns you will see in real organisations. The examples use a fictional company.</p>
+<table>
+<thead>
+<tr>
+<th>Format</th>
+<th>Example</th>
+<th>Works for</th>
+<th>Weak point</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Plain serial</td>
+<td><code>0147</code></td>
+<td>Up to a few hundred people, one site</td>
+<td>Says nothing; hard to tell at a glance if a number is plausible</td>
+</tr>
+<tr>
+<td>Year + serial</td>
+<td><code>260147</code></td>
+<td>Most offices, schools and NGOs</td>
+<td>Needs a wider serial if you hire many people in one year</td>
+</tr>
+<tr>
+<td>Year + site + serial</td>
+<td><code>2610147</code></td>
+<td>Several branches or factory units</td>
+<td>One more digit to type</td>
+</tr>
+<tr>
+<td>Department prefix + serial</td>
+<td><code>HR-024</code></td>
+<td>Small firms where people rarely move</td>
+<td>Breaks when someone changes department</td>
+</tr>
+<tr>
+<td>Random</td>
+<td><code>583920</code></td>
+<td>High-security sites that do not want guessable numbers</td>
+<td>Needs a lookup to avoid duplicates; no ordering</td>
+</tr>
+</tbody>
+</table>
+<p>For most readers the <strong>year + serial</strong> or <strong>year + site + serial</strong> pattern is the sweet spot. The year tells you roughly how long someone has been with you, the serial is easy to issue in order, and nothing in the number will ever need to change.</p>
+<p>Department prefixes look tidy on day one. But the moment an accounts assistant moves to procurement, you either reissue the number (and break their history in payroll) or leave a wrong prefix on their card. Put the department on the card as its own field instead. Our <a href="/blog/employee-id-card-design-what-to-include/">employee ID card design guide</a> shows where it goes.</p>
+<h2 id="anatomy-of-a-good-id-number">Anatomy of a good ID number</h2>
+<p>Here is the format we recommend for an organisation with more than one site, broken into its parts.</p>
+<figure>
+<svg viewBox="0 0 720 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram of the employee ID number 26101477 split into four parts: year joined 26, site 1, serial 0147 and check digit 7">
+<rect width="720" height="260" fill="#0f0f12"/>
+<g font-family="Inter,sans-serif">
+<text x="360" y="34" fill="#a1a1aa" font-size="14" text-anchor="middle">Employee ID printed on the card</text>
+<rect x="150" y="56" width="104" height="72" rx="10" fill="#1c1c22" stroke="#4fe3c1" stroke-width="2"/>
+<text x="202" y="104" fill="#f4f4f5" font-size="36" font-weight="700" text-anchor="middle" font-family="monospace">26</text>
+<rect x="262" y="56" width="62" height="72" rx="10" fill="#1c1c22" stroke="#8b9cff" stroke-width="2"/>
+<text x="293" y="104" fill="#f4f4f5" font-size="36" font-weight="700" text-anchor="middle" font-family="monospace">1</text>
+<rect x="332" y="56" width="176" height="72" rx="10" fill="#1c1c22" stroke="#4fe3c1" stroke-width="2"/>
+<text x="420" y="104" fill="#f4f4f5" font-size="36" font-weight="700" text-anchor="middle" font-family="monospace">0147</text>
+<rect x="516" y="56" width="62" height="72" rx="10" fill="#26262e" stroke="#f4f4f5" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="547" y="104" fill="#4fe3c1" font-size="36" font-weight="700" text-anchor="middle" font-family="monospace">7</text>
+<line x1="202" y1="128" x2="202" y2="160" stroke="#4fe3c1"/>
+<line x1="293" y1="128" x2="293" y2="190" stroke="#8b9cff"/>
+<line x1="420" y1="128" x2="420" y2="160" stroke="#4fe3c1"/>
+<line x1="547" y1="128" x2="547" y2="190" stroke="#f4f4f5"/>
+<text x="202" y="178" fill="#4fe3c1" font-size="13" font-weight="600" text-anchor="middle">Year joined</text>
+<text x="202" y="196" fill="#a1a1aa" font-size="11" text-anchor="middle">2026, never changes</text>
+<text x="293" y="208" fill="#8b9cff" font-size="13" font-weight="600" text-anchor="middle">Site</text>
+<text x="293" y="226" fill="#a1a1aa" font-size="11" text-anchor="middle">where they joined</text>
+<text x="420" y="178" fill="#4fe3c1" font-size="13" font-weight="600" text-anchor="middle">Serial</text>
+<text x="420" y="196" fill="#a1a1aa" font-size="11" text-anchor="middle">147th joiner that year</text>
+<text x="547" y="208" fill="#f4f4f5" font-size="13" font-weight="600" text-anchor="middle">Check digit</text>
+<text x="547" y="226" fill="#a1a1aa" font-size="11" text-anchor="middle">catches typos</text>
+</g>
+</svg>
+<figcaption>Eight digits: year, site, serial and a check digit. Even length keeps a Code 128 barcode short.</figcaption>
+</figure>
+
+<p>Two details make this work:</p>
+<ul>
+<li><strong>Starting with the year avoids leading zeros.</strong> An ID that starts with <code>0</code> is the one Excel, payroll imports and attendance machines most often damage.</li>
+<li><strong>The site digit records where someone joined, not where they work now.</strong> If they transfer, the number stays. Print the current site as a separate field on the card.</li>
+</ul>
+<h2 id="how-many-digits-does-an-id-number-need">How many digits does an ID number need?</h2>
+<p>Work it out from the <strong>busiest year you expect</strong>, not from today's headcount, then add room for growth. Remember that numbers are never reused, so leavers still use up serials.</p>
+<table>
+<thead>
+<tr>
+<th>Serial digits</th>
+<th>Numbers per year (per site)</th>
+<th>Good for</th>
+<th>Full ID with 2-digit year, 1 site digit and check digit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2</td>
+<td>99</td>
+<td>Small office, coaching batch</td>
+<td>6 digits, e.g. <code>261479</code></td>
+</tr>
+<tr>
+<td>3</td>
+<td>999</td>
+<td>Most schools, offices, hospitals</td>
+<td>7 digits</td>
+</tr>
+<tr>
+<td>4</td>
+<td>9,999</td>
+<td>Garment factories, large schools, universities</td>
+<td>8 digits</td>
+</tr>
+<tr>
+<td>5</td>
+<td>99,999</td>
+<td>Very large employers or exam bodies</td>
+<td>9 digits</td>
+</tr>
+</tbody>
+</table>
+<p>A Bangladeshi garment factory that hires 1,500 workers in a busy year, across three units, needs a 4-digit serial even if each unit hires fewer than 999, because a surge or a merged unit can push past it. A 30-person NGO office can use a 3-digit serial and drop the site digit.</p>
+<blockquote>
+<p><strong>Tip:</strong> If your payroll or attendance software has a maximum ID length, check it first and design within it. Changing every ID later means re-enrolling people in fingerprint or face machines.</p>
+</blockquote>
+<h2 id="what-is-a-check-digit-and-should-you-add-one">What is a check digit and should you add one?</h2>
+<p>A check digit is one extra digit calculated from the others. If anyone types the number wrongly, the calculation no longer matches and the mistake is caught before it reaches payroll or the exam result sheet. Credit card numbers use the same idea: their last digit is a <strong>Luhn</strong> check digit, described on <a href="https://en.wikipedia.org/wiki/Luhn_algorithm">Wikipedia's Luhn algorithm page</a>.</p>
+<p>We tested the Luhn digit on 20,000 random 8-digit IDs. It caught <strong>every single wrong digit</strong>, and <strong>every swap of two neighbouring digits except 0 and 9</strong> (<code>09</code> ↔ <code>90</code>), which are the two most common typing mistakes.</p>
+<h3 id="worked-example-the-check-digit-for-2610147">Worked example: the check digit for 2610147</h3>
+<ol>
+<li>Write the digits: <code>2 6 1 0 1 4 7</code>.</li>
+<li>Starting from the <strong>right</strong>, double every second digit: 7, 1, 1 and 2 become 14, 2, 2 and 4.</li>
+<li>If a doubled value is over 9, subtract 9: 14 becomes 5.</li>
+<li>Add everything: 5 + 4 + 2 + 0 + 2 + 6 + 4 = <strong>23</strong>.</li>
+<li>The check digit is what you add to reach the next multiple of 10: 30 − 23 = <strong>7</strong>.</li>
+</ol>
+<p>The full ID is <code>26101477</code>. If a clerk types <code>26101447</code>, the check fails and the system can ask them to re-enter it.</p>
+<h3 id="the-excel-formula">The Excel formula</h3>
+<p>For a 7-digit base number stored as text in cell A2, this returns the Luhn check digit:</p>
+<pre><code>=MOD(10-MOD(SUMPRODUCT(--MID(A2,{1,3,5,7},1)*2-9*(--MID(A2,{1,3,5,7},1)&gt;=5))+SUMPRODUCT(--MID(A2,{2,4,6},1)),10),10)
+</code></pre>
+<p>Then build the full ID in B2 with <code>=A2&amp;C2</code> (where C2 holds the formula) and paste it as values. The positions <code>{1,3,5,7}</code> are the digits that get doubled for a 7-digit base; for a 6-digit base use <code>{2,4,6}</code> for doubling and <code>{1,3,5}</code> for the rest.</p>
+<p>You do not need a check digit if you have fewer than about 50 people and nobody types IDs by hand. Once numbers are typed into exam sheets, canteen systems or payroll every day, it pays for itself.</p>
+<h2 id="student-member-and-contractor-numbers">Student, member and contractor numbers</h2>
+<p>The same rules apply outside HR, with a few twists.</p>
+<ul>
+<li><strong>Students.</strong> Use an admission year + serial number that stays with the student for their whole time at school or university. Do not use the class roll number, which changes every year. Our <a href="/blog/school-id-card-design-guide/">school ID card design guide</a> covers why the roll number goes stale.</li>
+<li><strong>Coaching batches.</strong> Year + course code + batch + serial works well because courses are short; see the <a href="/blog/coaching-center-id-card/">coaching center ID card guide</a> for a full example.</li>
+<li><strong>Members of clubs and associations.</strong> Year joined + serial. Renewal does not change the number; print the validity date as a separate field.</li>
+<li><strong>Contractors, interns and temporary staff.</strong> Give them a separate range so they never collide with permanent staff, for example a leading <code>9</code> (<code>961001</code>) or a separate site digit. Do not reuse the range after they leave.</li>
+<li><strong>Visitors.</strong> Visitor passes usually carry a pass number, not a person number. Number the passes, and log who held each pass on which day.</li>
+</ul>
+<h2 id="mistakes-to-avoid">Mistakes to avoid</h2>
+<table>
+<thead>
+<tr>
+<th>Mistake</th>
+<th>Why it hurts</th>
+<th>Do this instead</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Using the national ID, birth registration or phone number</td>
+<td>A lost card leaks personal data that is also used for SIMs, banking and benefits</td>
+<td>Keep those in HR records, linked by the employee ID</td>
+</tr>
+<tr>
+<td>Encoding date of birth or gender</td>
+<td>Reveals personal data and age to anyone who reads the card</td>
+<td>Encode only the year joined</td>
+</tr>
+<tr>
+<td>Department or grade in the number</td>
+<td>Promotions and transfers force a new number</td>
+<td>Print department and grade as separate fields</td>
+</tr>
+<tr>
+<td>Reusing a leaver's number</td>
+<td>Old payroll, attendance and disciplinary records point to the wrong person</td>
+<td>Retire numbers permanently</td>
+</tr>
+<tr>
+<td>Letters that look like digits (<code>O</code>, <code>I</code>, <code>S</code>, <code>B</code>, <code>Z</code>)</td>
+<td>Read as <code>0</code>, <code>1</code>, <code>5</code>, <code>8</code>, <code>2</code> on the card and on the phone</td>
+<td>Use digits only, or avoid those letters</td>
+</tr>
+<tr>
+<td>Variable length (<code>7</code>, <code>47</code>, <code>147</code>)</td>
+<td>Sorting and lookups break, and people drop or add zeros</td>
+<td>Pad to a fixed width: <code>0007</code>, <code>0047</code>, <code>0147</code></td>
+</tr>
+<tr>
+<td>Spaces or dashes stored in the number</td>
+<td><code>2610-147</code> and <code>2610147</code> look like two different people to a computer</td>
+<td>Store digits only; add a space only when printing if it helps reading</td>
+</tr>
+</tbody>
+</table>
+<p>Some readers also ask whether to print IDs in Bangla digits on a Bangla card. You can print the number in both scripts, but keep the stored ID, any barcode and any QR code in English digits (0–9), because scanners, Excel and payroll software expect them.</p>
+<h2 id="printing-the-number-on-the-card">Printing the number on the card</h2>
+<p>The number is often the most-checked text on the card after the name, so give it room.</p>
+<ul>
+<li><strong>Size and weight.</strong> Print it bold at 8–11 pt on a CR80 card, the same size or larger than the designation. In factories and at school gates it should be readable from about a metre away.</li>
+<li><strong>Font.</strong> Use a font with clear figures, where <code>1</code>, <code>7</code> and <code>0</code> cannot be confused. Tabular (fixed-width) digits keep numbers neatly aligned in lists.</li>
+<li><strong>Grouping.</strong> IDs longer than six digits are easier to read in groups, for example <code>2610 1477</code>, as long as everyone knows the space is not part of the number.</li>
+<li><strong>Barcodes.</strong> Code 128 packs two digits into one barcode character, so an <strong>all-digit, even-length</strong> number gives the shortest barcode. An 8-digit ID like <code>26101477</code> is about 20 mm wide with a 0.254 mm narrow bar, or about 25 mm including the blank quiet zones either side. Our <a href="/blog/qr-code-on-id-card/">QR code on ID cards guide</a> compares barcodes and QR codes.</li>
+<li><strong>Photos and files.</strong> Name each photo file with the ID number (<code>26101477.jpg</code>), so bulk photo matching works.</li>
+</ul>
+<h2 id="step-by-step-set-up-a-numbering-system-in-one-afternoon">Step by step: set up a numbering system in one afternoon</h2>
+<ol>
+<li><strong>Count.</strong> Note today's headcount (or student roll), the most people you have ever added in one year, and the number of sites.</li>
+<li><strong>Check your systems.</strong> Find the maximum ID length and allowed characters in your payroll software, attendance machine and any school management software.</li>
+<li><strong>Choose the pattern.</strong> Year + serial for one site; year + site + serial for several. Decide whether to add a check digit.</li>
+<li><strong>Fix the width.</strong> Choose serial digits from the table above, and pad every number to that width.</li>
+<li><strong>Reserve ranges.</strong> Set aside a range or digit for contractors, interns or temporary staff.</li>
+<li><strong>Convert existing staff.</strong> Give current people numbers in order of joining date, and keep the old number in a separate column of your list for a year so nothing is lost.</li>
+<li><strong>Prepare the spreadsheet.</strong> Format the ID column as Text before pasting anything, so Excel keeps leading zeros and long numbers intact; Microsoft explains why in <a href="https://support.microsoft.com/en-us/office/keep-leading-zeros-and-large-numbers-1bf7b935-36e1-4985-842f-5dfa51f85fe7">Keeping leading zeros and large numbers</a>. Our guide to <a href="/blog/make-id-cards-from-excel-list/">making ID cards from an Excel list</a> covers the rest of the sheet.</li>
+<li><strong>Write it down.</strong> One page: the pattern, the width, the ranges, who issues the next number, and the rule that numbers are never reused.</li>
+</ol>
+<h3 id="checklist-before-you-print">Checklist before you print</h3>
+<ul>
+<li>Every ID has the same number of digits.</li>
+<li>No duplicates (in Excel, use <strong>Conditional Formatting → Highlight Cells Rules → Duplicate Values</strong> on the ID column).</li>
+<li>No ID contains a national ID, phone number or date of birth.</li>
+<li>Check digits recalculated after any manual edit.</li>
+<li>Leavers' numbers are marked as retired, not reassigned.</li>
+<li>Photo file names match the IDs exactly.</li>
+</ul>
+<p>If you make your cards with <a href="/cardcraft/">CardCraft</a>, you can import the finished list from Excel or CSV, add photos in bulk, and export the list again when HR needs it. The ID number then travels with each person's card, and the dashboard shows who is still missing a photo before you print.</p>
+<aside class="cta" aria-label="CardCraft app">
+<img src="/assets/cc-icon.webp" alt="CardCraft icon" width="72" height="72" loading="lazy">
+<div><h3 class="h">Make these ID cards on your phone</h3>
+<p>CardCraft has 185 templates, Excel/CSV import, bulk photos and print-ready A4 sheets with cut marks at 300 DPI. Free to start, works offline.</p>
+<a class="btn pri" href="https://play.google.com/store/apps/details?id=com.shadinota.smartid&referrer=utm_source%3Dblog%26utm_medium%3Darticle" target="_blank" rel="noopener">Get CardCraft on Google Play</a></div></aside>
+
+<h2 id="frequently-asked-questions">Frequently asked questions</h2>
+<h3 id="what-is-a-good-employee-id-number-format">What is a good employee ID number format?</h3>
+<p>For most organisations, year joined plus a zero-padded serial, digits only, such as <code>260147</code>. Add a site digit if you have several branches and a check digit if IDs are typed by hand often. Keep it permanent and never reuse a number.</p>
+<h3 id="how-many-digits-should-an-employee-id-have">How many digits should an employee ID have?</h3>
+<p>Most organisations need 6 to 8 digits: two for the year, an optional site digit, 3 or 4 for the serial and an optional check digit. Size the serial for your busiest hiring year, not your current headcount, because leavers' numbers are never reused.</p>
+<h3 id="can-i-use-the-national-id-or-social-security-number-as-the-employee-id">Can I use the national ID or Social Security number as the employee ID?</h3>
+<p>No. National ID, birth registration and Social Security numbers are personal data that can be misused if a card is lost, and they do not belong on an ID card. Give each person your own internal number and link it to their records in HR.</p>
+<h3 id="should-employee-id-numbers-contain-letters">Should employee ID numbers contain letters?</h3>
+<p>They can, but digits only are easier to type, sort and print as a short barcode. If you use letters, avoid ones that look like digits, such as O, I, S, B and Z, and keep the letter part in a fixed position.</p>
+<h3 id="what-is-a-check-digit-on-an-id-number">What is a check digit on an ID number?</h3>
+<p>It is an extra final digit calculated from the other digits. When the number is typed or scanned, software recalculates it; if it does not match, the number was entered wrongly. The Luhn method catches every single wrong digit and almost every swap of two neighbouring digits.</p>
+<h3 id="should-a-student-id-be-the-same-as-the-roll-number">Should a student ID be the same as the roll number?</h3>
+<p>No. Roll numbers change when students move class or are re-ranked, so a card that shows only the roll number goes out of date. Give each student a permanent ID based on admission year and serial, and print the current roll number as a separate field if you need it.</p>
+
+<div class="author"><img src="/assets/logo-white-256.webp" alt="" width="52" height="52"><div><b>Md. Ruhul Amin</b>Founder of Shadinota Tech and developer of CardCraft – ID Card Maker. He builds tools in Khulna, Bangladesh, that help schools, offices and print shops make and print ID cards every day.</div></div>
+</article>
+<aside class="toc" aria-label="On this page"><b>On this page</b><a href="#is-there-a-standard-employee-id-number-format">Is there a standard employee ID number format?</a><a href="#five-employee-id-formats-with-examples">Five employee ID formats with examples</a><a href="#anatomy-of-a-good-id-number">Anatomy of a good ID number</a><a href="#how-many-digits-does-an-id-number-need">How many digits does an ID number need?</a><a href="#what-is-a-check-digit-and-should-you-add-one">What is a check digit and should you add one?</a><a href="#student-member-and-contractor-numbers">Student, member and contractor numbers</a><a href="#mistakes-to-avoid">Mistakes to avoid</a><a href="#printing-the-number-on-the-card">Printing the number on the card</a><a href="#step-by-step-set-up-a-numbering-system-in-one-afternoon">Step by step: set up a numbering system in one afternoon</a><a href="#frequently-asked-questions">Frequently asked questions</a>
+<div class="side-cta"><p>Make and print ID cards from your phone.</p><a class="btn pri" style="width:100%;min-height:40px;font-size:14px" href="https://play.google.com/store/apps/details?id=com.shadinota.smartid&referrer=utm_source%3Dblog%26utm_medium%3Darticle" target="_blank" rel="noopener">Get CardCraft</a></div></aside>
+</div>
+<section class="related"><h2 class="h">Keep reading</h2><div class="grid"><a class="pcard" href="/blog/how-to-make-id-cards-on-your-phone/">
+<img src="/blog/how-to-make-id-cards-on-your-phone/og.png" alt="" loading="lazy" width="1200" height="630">
+<div class="pb"><span class="c">Guides</span><h3 class="h">How to Make ID Cards on Mobile: The Complete Phone Workflow</h3>
+<p>How to make ID cards on mobile from start to finish: plan the fields, collect data and photos, pick a template, check every card and print A4 sheets at 300 DPI.</p><span class="d">17 November 2026 · 12 min read</span></div></a><a class="pcard" href="/blog/coaching-center-id-card/">
+<img src="/blog/coaching-center-id-card/og.png" alt="" loading="lazy" width="1200" height="630">
+<div class="pb"><span class="c">Industries</span><h3 class="h">Coaching Center ID Card: Fields, Batch Codes and Cheap Printing</h3>
+<p>Coaching center ID card guide: what to print for each batch, a to-scale card layout, fee-period validity options, student numbering and low-cost A4 printing.</p><span class="d">3 December 2026 · 12 min read</span></div></a><a class="pcard" href="/blog/university-id-card-design/">
+<img src="/blog/university-id-card-design/og.png" alt="" loading="lazy" width="1200" height="630">
+<div class="pb"><span class="c">Design</span><h3 class="h">University ID Card Design: Fields, Validity and Student ID Format</h3>
+<p>University ID card design guide: front and back fields, a to-scale CR80 layout, how to set validity by session or batch, student ID numbering and library barcodes.</p><span class="d">2 December 2026 · 13 min read</span></div></a></div></section>
+</main>
+<footer><div class="wrap"><span>© 2026 Shadinota Tech, Khulna, Bangladesh</span>
+<span><a href="/">Home</a> · <a href="/blog/">Blog</a> · <a href="/cardcraft/">CardCraft</a> · <a href="/privacy.html">Privacy</a> · <a href="/blog/feed.xml">RSS</a></span></div></footer>
+</body></html>

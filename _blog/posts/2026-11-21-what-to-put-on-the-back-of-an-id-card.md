@@ -4,7 +4,7 @@ description: What to put on the back side of an ID card: six blocks in priority 
 slug: what-to-put-on-the-back-of-an-id-card
 date: 2026-11-21
 category: Design
-updated: 2026-11-29
+updated: 2026-12-05
 keywords: back side of id card, id card back design, id card back side text, if found return id card text, id card terms and conditions, id card back side in bangla
 ---
 
@@ -227,7 +227,7 @@ The back is still public: anyone who finds the card can read it. Leave these off
 - Return text is the first thing you read on the back.
 - The organisation's address and phone are correct and answered during working hours.
 - The validity date or session is present and correct for this batch.
-- Blood group was confirmed by the holder or guardian, not guessed.
+- Blood group was confirmed by the holder or guardian, not guessed. Our guide to [printing blood group on ID cards](/blog/blood-group-on-id-card/) covers the correct formats and how to collect verified values.
 - No home address, personal mobile, national ID or date of birth is printed.
 - All text sits at least 3 mm inside the card edge, and nothing is smaller than 6 pt.
 - The signature is real size, transparent and above a printed name and title.

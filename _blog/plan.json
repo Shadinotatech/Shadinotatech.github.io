@@ -295,7 +295,7 @@
   },
   {
    "n": 21,
-   "status": "todo",
+   "status": "published",
    "slug": "blood-group-on-id-card",
    "primary": "blood group on id card",
    "secondary": [
@@ -303,7 +303,8 @@
     "medical info id card"
    ],
    "intent": "how-to",
-   "angle": "Why it's common in Bangladesh/South Asia, accuracy, consent, placement."
+   "angle": "Why it's common in Bangladesh/South Asia, accuracy, consent, placement.",
+   "published": "2026-12-05"
   },
   {
    "n": 22,

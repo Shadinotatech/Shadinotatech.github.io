@@ -3,6 +3,7 @@ title: Employee ID Number Format: Examples, Rules and Check Digits
 description: Employee ID number format explained: proven patterns with examples, how many digits you need, a check digit you can add in Excel, and mistakes to avoid on cards.
 slug: id-card-number-format
 date: 2026-12-04
+updated: 2026-12-06
 category: Guides
 keywords: employee id number format, how to create employee id numbers, employee id examples, student id number format, id card numbering, check digit
 ---
@@ -140,7 +141,7 @@ The same rules apply outside HR, with a few twists.
 
 - **Students.** Use an admission year + serial number that stays with the student for their whole time at school or university. Do not use the class roll number, which changes every year. Our [school ID card design guide](/blog/school-id-card-design-guide/) covers why the roll number goes stale.
 - **Coaching batches.** Year + course code + batch + serial works well because courses are short; see the [coaching center ID card guide](/blog/coaching-center-id-card/) for a full example.
-- **Members of clubs and associations.** Year joined + serial. Renewal does not change the number; print the validity date as a separate field.
+- **Members of clubs and associations.** Year joined + serial. Renewal does not change the number; print the validity date as a separate field. Our [membership card design guide](/blog/membership-card-design/) shows how to lay out the number, tier and validity date, and how to handle yearly renewals.
 - **Contractors, interns and temporary staff.** Give them a separate range so they never collide with permanent staff, for example a leading `9` (`961001`) or a separate site digit. Do not reuse the range after they leave.
 - **Visitors.** Visitor passes usually carry a pass number, not a person number. Number the passes, and log who held each pass on which day.
 

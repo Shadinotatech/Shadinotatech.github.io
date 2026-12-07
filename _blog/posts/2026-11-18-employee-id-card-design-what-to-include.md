@@ -4,7 +4,7 @@ description: Employee ID card design made simple: which fields go on the front a
 slug: employee-id-card-design-what-to-include
 date: 2026-11-18
 category: Design
-updated: 2026-12-04
+updated: 2026-12-07
 keywords: employee id card design, what to include on employee id card, staff id card format, office id card, employee id card back side, employee badge privacy
 ---
 
@@ -122,6 +122,8 @@ People read an ID card in a fixed order: photo, name, role, organisation. Your d
 | Department, ID number, site | 6.5–8 pt | ID number bold |
 | Back-side text | 6.5–7.5 pt | Regular |
 | Minimum for anything | 6 pt | Avoid thin weights at this size |
+
+For what these sizes mean in millimetres and reading distance, the best fonts, contrast ratios and Bangla text, see our full guide to [ID card font size and readability](/blog/id-card-font-size-and-readability/).
 
 A few rules make the difference between a card that reads at arm's length and one that does not:
 

@@ -323,7 +323,8 @@
   },
   {
    "n": 23,
-   "status": "todo",
+   "status": "published",
+   "published": "2026-12-07",
    "slug": "id-card-font-size-and-readability",
    "primary": "id card font size",
    "secondary": [
@@ -331,7 +332,8 @@
     "id card typography"
    ],
    "intent": "how-to",
-   "angle": "Minimum sizes in pt/mm at CR80, font choices, contrast, long names, Bangla script."
+   "angle": "Minimum sizes in pt/mm at CR80, font choices, contrast, long names, Bangla script.",
+   "keyword_research": "2026-12-07: Keyword Planner/Ahrefs/Trends not measured (built-in browser unreachable from cloud run); SERP checked via web search: InstantCard, customlanyard.net and business-card guides (MOO, Vistaprint) plus scraped 'font for id card' pages; none give mm conversions, reading distance, contrast ratios or Bangla sizing."
   },
   {
    "n": 24,

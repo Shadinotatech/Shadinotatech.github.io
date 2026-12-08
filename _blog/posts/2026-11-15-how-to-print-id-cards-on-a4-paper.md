@@ -3,7 +3,7 @@ title: How to Print ID Cards on A4 Paper (Layouts, Settings and Cutting)
 description: Exactly how many CR80 ID cards fit on an A4 sheet, the margins and gaps that work, the print settings that keep cards true to size, and how to line up the backs for double-sided printing.
 slug: how-to-print-id-cards-on-a4-paper
 date: 2026-11-15
-updated: 2026-11-22
+updated: 2026-12-08
 category: Printing
 keywords: how to print id cards on a4 paper, how many id cards on a4 sheet, print id card at home, id card a4 layout, double sided id card printing
 ---
@@ -140,7 +140,7 @@ A perfect print can still look home-made if the cut is wavy. A few habits make a
 - **Use the cut marks.** Print with crop marks (short lines outside each card). Line your ruler or trimmer up with the marks, not with the edge of the coloured design.
 - **Use a rotary or guillotine paper trimmer** rather than scissors. A metal ruler and a sharp craft knife also work well; change the blade often.
 - **Cut long lines first.** Cut the sheet into strips (rows), then cut each strip into cards. Fewer moves means fewer mistakes.
-- **Laminate before the final cut** if you are using pouches. Cut through the laminated sheet, leaving a 1–2 mm sealed edge around each card so it does not peel.
+- **Leave a sealed edge** if you laminate with pouches. Cutting straight through paper and film leaves an open edge that can peel; for long-life cards, cut the paper slightly smaller first so 2–3 mm of plastic seals around it. Our guide on [how to cut ID cards neatly](/blog/how-to-cut-id-cards-neatly/) gives the exact sizes, the cut order and the tools.
 - **Round the corners.** A cheap corner rounder (R3 or about 3 mm) makes cards look professional and stops sharp corners from catching.
 
 ## A quick checklist before you print a whole batch

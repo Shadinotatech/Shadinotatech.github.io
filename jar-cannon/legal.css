@@ -1,0 +1,12 @@
+/* The legal pages (privacy policy, account deletion): the same files are shown inside the game and put on the website. */
+:root { --bg: #0b1420; --ink: #e9f3ee; --dim: #a9c4bd; --acc: #ffd76a; --line: rgba(255, 215, 106, 0.25); }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.65 system-ui, "Segoe UI", "Hind Siliguri", "Nirmala UI", sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 20px 16px 48px; }
+h1 { font-size: 23px; margin: 0 0 4px; color: var(--acc); }
+h2 { font-size: 17px; margin: 26px 0 6px; color: var(--acc); border-bottom: 1px solid var(--line); padding-bottom: 4px; }
+p, li { color: var(--ink); } .dim { color: var(--dim); }
+.lang { margin: 0 0 14px; font-size: 14px; color: var(--dim); }
+a { color: #7fe9d2; }
+ul, ol { padding-left: 20px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+td, th { border: 1px solid var(--line); padding: 6px 8px; text-align: left; vertical-align: top; }

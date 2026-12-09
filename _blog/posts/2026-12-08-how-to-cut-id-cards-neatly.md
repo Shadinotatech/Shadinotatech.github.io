@@ -3,6 +3,7 @@ title: How to Cut ID Cards Neatly: Tools, Cut Order and Round Corners
 description: How to cut ID cards neatly: the right tools for each budget, the cut order for an A4 sheet, when to laminate, the sealed edge that stops peeling, and R3 corners.
 slug: how-to-cut-id-cards-neatly
 date: 2026-12-08
+updated: 2026-12-09
 category: Printing
 keywords: how to cut id cards, id card corner cutter, paper trimmer for id cards, rounded corner id card, laminate before or after cutting, id card die cutter
 ---
@@ -169,6 +170,8 @@ Punch the slot last, after rounding. A standard slot punch makes an oval slot of
 - **Landscape cards:** centre it on the top long edge, or on a short edge if the card hangs sideways.
 - Keep the slot about **3–4 mm from the edge**. Closer than that and the strip of plastic above it tears.
 - Leave the top 10 mm of the design free of text where the slot goes. Plan this in the design, not at the punch.
+
+Once the cards are cut and punched, check them in a real holder before handing them out. Our [ID card holder size and lanyard guide](/blog/id-card-holder-and-lanyard-guide/) explains which pocket size fits a CR80 card and when to use a breakaway lanyard or a badge reel.
 
 ## The complete cutting checklist
 

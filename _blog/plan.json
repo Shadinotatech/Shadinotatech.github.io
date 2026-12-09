@@ -352,7 +352,7 @@
     },
     {
       "n": 25,
-      "status": "todo",
+      "status": "published",
       "slug": "id-card-holder-and-lanyard-guide",
       "primary": "id card holder size",
       "secondary": [
@@ -361,7 +361,8 @@
         "badge reel"
       ],
       "intent": "buying guide",
-      "angle": "Holder sizes for CR80/badges, hole punch placement, lanyard safety (breakaway for schools)."
+      "angle": "Holder sizes for CR80/badges, hole punch placement, lanyard safety (breakaway for schools).",
+      "published": "2026-12-09"
     },
     {
       "n": 26,

@@ -3,6 +3,7 @@ title: PVC ID Card Printing at Home: 4 Methods, Costs and Steps
 description: PVC ID card printing without a card printer: inkjet PVC cards, A4 PVC sheet sets and laminated paper compared, with Bangladesh prices, cost per card and steps.
 slug: pvc-id-card-printing-at-home
 date: 2026-11-22
+updated: 2026-12-10
 category: Printing
 keywords: pvc id card printing, pvc id card printing at home, inkjet pvc card, a4 pvc sheet id card, pvc id card price in bangladesh, dragon sheet id card
 ---
@@ -117,7 +118,7 @@ It costs the least, works on any printer, and with a thick pouch the card is sti
 
 A dye-sublimation card printer prints directly onto plain PVC blanks with a ribbon, card by card, and many add a clear protective overlay. They are fast and consistent, and they can print both sides automatically on duplex models.
 
-The catch is cost. The printer is the most expensive option here, and each ribbon has a fixed number of prints, so the running cost depends on the ribbon you buy (we have not measured local ribbon prices). If you print a few hundred cards once a year for a school, the printer will sit idle for eleven months. We will cover the break-even math between a card printer, A4 printing and a print shop in a separate guide.
+The catch is cost. The printer is the most expensive option here, and each ribbon has a fixed number of prints, so the running cost depends on the ribbon you buy (we have not measured local ribbon prices). If you print a few hundred cards once a year for a school, the printer will sit idle for eleven months. For the full break-even math between a card printer, A4 printing and a print shop, see our [ID card printer price and cost per card guide](/blog/id-card-printer-vs-a4-printing-cost/).
 
 ## Which method should you choose?
 

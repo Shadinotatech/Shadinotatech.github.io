@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="canonical" href="https://shadinotatech.com/jar-cannon/">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jar Cannon – Bubble Shooter &amp; Colour Sort Puzzle for Android | Shadinota Tech</title>
+<meta name="description" content="Aim the golden lotus cannon, pop glowing bubbles and catch their colours in glass jars. A calm night-garden puzzle with boosters, a garden shop, seasons and a monthly league. English and Bangla.">
+<link rel="icon" href="img/icon.webp">
+<meta property="og:title" content="Jar Cannon – a night-garden bubble puzzle">
+<meta property="og:description" content="Pop glowing bubbles, fill the jars, sort the colours.">
+<meta property="og:image" content="https://shadinotatech.com/jar-cannon/img/feature.webp">
+<meta property="og:url" content="https://shadinotatech.com/jar-cannon/">
+<meta name="theme-color" content="#0b2a2e">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Cinzel+Decorative:wght@700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+html{scroll-behavior:smooth}
+body{margin:0;background:#06181c;color:#eef3ee;font-family:Inter,system-ui,sans-serif}
+a{color:#f2c66d}a:hover{color:#ffe0a0}
+img{max-width:100%}
+.h{font-family:'Plus Jakarta Sans',Inter,sans-serif}
+.gold{background:linear-gradient(180deg,#ffe7a3,#e2a83f 55%,#b4761f);-webkit-background-clip:text;background-clip:text;color:transparent}
+.phone{background:#020a0c;border-radius:40px;padding:10px;box-shadow:0 30px 70px rgba(0,0,0,.55),0 0 0 1.5px #b88a3a}
+.phone img{display:block;width:100%;border-radius:31px}
+.card{background:linear-gradient(180deg,rgba(18,58,62,.9),rgba(10,36,40,.92));border:1px solid rgba(233,193,106,.35);border-radius:26px}
+.pill{display:inline-block;background:rgba(233,193,106,.12);border:1px solid rgba(233,193,106,.35);border-radius:999px;padding:7px 13px;font-size:13px;color:#f6e3b5}
+.eyebrow{margin:0 0 12px;color:#e9c16a;font-weight:600;font-size:14px;letter-spacing:.5px;text-transform:uppercase}
+.sec-h{margin:0;font-size:clamp(32px,4vw,52px);line-height:1.08;letter-spacing:-1px}
+.dim{color:#a9c2bd}
+.play-btn{display:inline-flex;align-items:center;gap:12px;background:#020a0c;color:#fff;padding:12px 22px;border-radius:16px;min-height:56px;box-sizing:border-box;box-shadow:0 0 0 1.5px #b88a3a}
+details{border:1px solid rgba(233,193,106,.3);border-radius:18px;padding:18px 22px;background:rgba(14,46,50,.6)}
+summary{cursor:pointer;font-weight:600;font-size:17px}
+details p{margin:12px 0 0;color:#a9c2bd;line-height:1.6}
+@media (max-width:900px){.side{width:190px!important;top:150px!important}.side-l{left:0!important}.side-r{right:0!important}.chip-l{left:2%!important}.chip-r{right:2%!important}}
+@media (max-width:640px){.navlinks{display:none!important}.stage{height:600px!important}.side{width:130px!important;top:230px!important}.side-l{left:-14px!important}.side-r{right:-14px!important}.chip-l{top:-10px!important;left:0!important}.chip-r{top:500px!important;right:0!important}.stage>.hero-phone{width:250px!important;margin-left:-125px!important}.cta-btn{position:static!important;display:flex;justify-content:center;padding:16px 0;background:#0a2427}}
+</style>
+</head>
+<body>
+<div style="overflow:hidden">
+
+<!-- ============ HERO ============ -->
+<section style="position:relative;background:radial-gradient(900px 560px at 50% -60px,rgba(233,193,106,.22) 0%,rgba(233,193,106,0) 70%),linear-gradient(180deg,#0b2a2e 0%,#08201f 60%,#06181c 100%);padding:0 24px">
+  <nav aria-label="Main" style="max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:22px 0">
+    <a href="#top" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff">
+      <img src="img/icon.webp" alt="" style="width:38px;height:38px;border-radius:10px;display:block">
+      <span class="h" style="font-weight:800;font-size:20px">Jar Cannon</span>
+    </a>
+    <div class="navlinks" style="display:flex;gap:6px;flex-wrap:wrap;background:rgba(255,255,255,.06);border:1px solid rgba(233,193,106,.3);border-radius:999px;padding:5px">
+      <a href="#features" style="padding:9px 16px;border-radius:999px;text-decoration:none;color:#eef3ee;font-size:14px;font-weight:500">Features</a>
+      <a href="#shop" style="padding:9px 16px;border-radius:999px;text-decoration:none;color:#eef3ee;font-size:14px;font-weight:500">Garden Shop</a>
+      <a href="#how" style="padding:9px 16px;border-radius:999px;text-decoration:none;color:#eef3ee;font-size:14px;font-weight:500">How to play</a>
+      <a href="#free" style="padding:9px 16px;border-radius:999px;text-decoration:none;color:#eef3ee;font-size:14px;font-weight:500">Free to play</a>
+      <a href="#faq" style="padding:9px 16px;border-radius:999px;text-decoration:none;color:#eef3ee;font-size:14px;font-weight:500">FAQ</a>
+    </div>
+    <!-- When the game is live on Google Play: make this a link to https://play.google.com/store/apps/details?id=com.shadinotatech.jarcannon -->
+    <span style="display:inline-flex;align-items:center;background:#e9c16a;color:#1b1406;padding:12px 20px;border-radius:999px;font-size:14px;font-weight:700;min-height:44px;box-sizing:border-box">Coming soon</span>
+  </nav>
+
+  <div id="top" style="max-width:1200px;margin:0 auto;text-align:center;padding:48px 0 0;display:flex;flex-direction:column;align-items:center;gap:22px">
+    <span class="pill">New game from Shadinota Tech · coming to Google Play</span>
+    <h1 class="h" style="margin:0;font-weight:800;font-size:clamp(40px,6vw,76px);line-height:1.04;letter-spacing:-2px;max-width:900px">Pop the bubbles, <span class="gold">fill the jars</span></h1>
+    <p class="dim" style="margin:0;font-size:clamp(17px,1.6vw,20px);line-height:1.55;max-width:660px">A calm puzzle in a night garden. Aim the golden lotus cannon, pop glowing glass bubbles and catch their colours in the jars below. Fill a jar with one colour, pour to sort the rest, and clear the level before your shots run out.</p>
+    <div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:6px">
+      <span class="play-btn">
+        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.5v17l9.5-8.5z" fill="#4ad3ff"></path><path d="M4 3.5l12.2 6.9-2.7 2.1z" fill="#3ddc84"></path><path d="M4 20.5l12.2-6.9-2.7-1.1z" fill="#ff5a5f"></path><path d="M16.2 10.4L20 12.5l-3.8 2.1-2.7-2.1z" fill="#ffc83d"></path></svg>
+        <span style="display:flex;flex-direction:column;text-align:left;line-height:1.1"><span style="font-size:11px;opacity:.75">Coming soon on</span><span style="font-size:17px;font-weight:700">Google Play</span></span>
+      </span>
+      <a href="#shop" style="display:inline-flex;align-items:center;background:rgba(255,255,255,.06);color:#fff;text-decoration:none;padding:12px 22px;border-radius:16px;min-height:56px;box-sizing:border-box;border:1px solid rgba(233,193,106,.4);font-weight:600;font-size:15px">See the Garden Shop</a>
+    </div>
+    <p class="dim" style="margin:0;font-size:13px">Android 7 and newer · Plays offline · English and Bangla</p>
+  </div>
+
+  <div class="stage" style="position:relative;max-width:1100px;margin:48px auto 0;height:720px">
+    <div class="phone side side-l" style="position:absolute;left:7%;top:130px;width:230px;transform:rotate(-8deg)"><img src="img/menu.webp" alt="Jar Cannon home screen" loading="lazy"></div>
+    <div class="phone side side-r" style="position:absolute;right:7%;top:160px;width:230px;transform:rotate(7deg)"><img src="img/win.webp" alt="A level complete with three stars" loading="lazy"></div>
+    <div class="phone hero-phone" style="position:absolute;left:50%;top:0;width:300px;margin-left:-150px;border-radius:46px;padding:12px">
+      <img src="img/play.webp" alt="A level in play: the lotus cannon aims at glowing bubbles above five glass jars" style="border-radius:36px">
+    </div>
+    <div class="chip-l card" style="position:absolute;left:21%;top:40px;padding:12px 16px;display:flex;align-items:center;gap:10px;border-radius:16px">
+      <img src="img/firefly.webp" alt="" style="width:40px;height:40px;object-fit:contain">
+      <span style="text-align:left"><b class="h" style="display:block;font-size:17px">Firefly hints</b><span class="dim" style="font-size:12px">when you are stuck</span></span>
+    </div>
+    <div class="chip-r card" style="position:absolute;right:20%;top:500px;padding:12px 16px;display:flex;align-items:center;gap:10px;border-radius:16px">
+      <img src="img/jar.webp" alt="" style="width:34px;height:40px;object-fit:contain">
+      <span style="text-align:left"><b class="h" style="display:block;font-size:17px">Fill &amp; sort</b><span class="dim" style="font-size:12px">every bubble pours into a jar</span></span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GOOD FOR ============ -->
+<section style="padding:40px 24px 24px;border-bottom:1px solid rgba(233,193,106,.18)">
+  <div class="dim" style="max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;gap:12px 34px;justify-content:center;align-items:center;font-size:15px;font-weight:500">
+    <span style="color:#e9c16a;font-weight:600">Good for</span>
+    <span>Short breaks</span><span>Winding down at night</span><span>Puzzle lovers</span><span>Steady aim</span><span>Playing offline</span>
+  </div>
+</section>
+
+<!-- ============ FEATURES ============ -->
+<section id="features" style="padding:96px 24px 40px">
+  <div style="max-width:1200px;margin:0 auto">
+    <div style="text-align:center;max-width:720px;margin:0 auto 48px">
+      <p class="eyebrow">Simple to learn</p>
+      <h2 class="h sec-h">Aim, pop, pour</h2>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;align-items:stretch">
+      <div class="card" style="padding:28px;display:flex;flex-direction:column;justify-content:space-between;gap:24px;min-height:320px;background:linear-gradient(160deg,#1f6b4a,#0f3d33)">
+        <div><p style="margin:0;font-size:14px;opacity:.85">One-finger aim</p>
+        <h3 class="h" style="margin:8px 0 0;font-size:26px;line-height:1.2">Turn the cannon finely without covering the screen</h3>
+        <p style="margin:10px 0 0;opacity:.85;font-size:15px;line-height:1.5">Touch above the jars to point straight at a bubble, or slide your thumb along the bottom for small, exact turns.</p></div>
+        <div style="display:flex;flex-wrap:wrap;gap:8px"><span class="pill">Bank shots off the walls</span><span class="pill">Swap colours</span><span class="pill">Spare jar</span></div>
+      </div>
+      <div class="card" style="padding:28px 28px 0;display:flex;flex-direction:column;gap:18px;overflow:hidden;min-height:320px">
+        <div><p style="margin:0;font-size:14px;color:#e9c16a;font-weight:600">Boosters</p>
+        <h3 class="h" style="margin:8px 0 0;font-size:26px;line-height:1.2">A little help from the garden</h3>
+        <p class="dim" style="margin:10px 0 0;font-size:15px;line-height:1.5">Firefly Hint shows the best spot, Turn-back Petal takes back a shot, Lantern Light adds shots at once.</p></div>
+        <img src="img/play.webp" alt="The booster tray under the lotus cannon" loading="lazy" style="width:62%;height:200px;object-fit:cover;object-position:center 100%;align-self:center;border-radius:26px 26px 0 0;display:block;margin-top:auto">
+      </div>
+      <div class="card" style="padding:28px;display:flex;flex-direction:column;justify-content:space-between;gap:24px;min-height:320px;background:linear-gradient(160deg,#3a2466,#1b1236)">
+        <div><p style="margin:0;font-size:14px;opacity:.75">A living garden</p>
+        <h3 class="h" style="margin:8px 0 0;font-size:26px;line-height:1.2">Seasons, festivals and visitors</h3></div>
+        <div style="display:flex;flex-direction:column;gap:10px">
+          <div style="display:flex;justify-content:space-between;background:rgba(255,255,255,.08);border-radius:14px;padding:12px 14px;font-size:14px"><span>Butterfly</span><b>brings a gift</b></div>
+          <div style="display:flex;justify-content:space-between;background:rgba(255,255,255,.08);border-radius:14px;padding:12px 14px;font-size:14px"><span>Honey bee</span><b>brings shots</b></div>
+          <div style="display:flex;justify-content:space-between;background:rgba(255,255,255,.08);border-radius:14px;padding:12px 14px;font-size:14px"><span>Sly moth</span><b>shoo it away</b></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ THREE FEATURES ============ -->
+<section style="padding:40px 24px 96px">
+  <div style="max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px">
+    <div style="display:flex;flex-direction:column;gap:14px">
+      <img src="img/hint.webp" alt="" style="width:52px;height:52px;object-fit:contain">
+      <h3 class="h" style="margin:0;font-size:22px">The garden book</h3>
+      <p class="dim" style="margin:0;line-height:1.55;font-size:15px">Flowers and pictures to collect as you play, achievements to earn and a few hidden feats to find yourself.</p>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:14px">
+      <img src="img/lotus.webp" alt="" style="width:52px;height:52px;object-fit:contain">
+      <h3 class="h" style="margin:0;font-size:22px">Make it your own</h3>
+      <p class="dim" style="margin:0;line-height:1.55;font-size:15px">Pick your jars, cannon, lotus launcher, scene, shot trail and aim line. Everything is won with coins earned in the game.</p>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:14px">
+      <img src="img/icon.webp" alt="" style="width:52px;height:52px;border-radius:12px">
+      <h3 class="h" style="margin:0;font-size:22px">Leaderboard and monthly league</h3>
+      <p class="dim" style="margin:0;line-height:1.55;font-size:15px">Join the world list and keep your progress on any phone, if you like. You can play without an account.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GARDEN SHOP ============ -->
+<section id="shop" style="padding:96px 24px;background:#0a2427">
+  <div style="max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;gap:56px;align-items:center">
+    <div style="flex:1 1 420px;min-width:0;display:flex;flex-direction:column;gap:22px">
+      <p class="eyebrow">Garden Shop</p>
+      <h2 class="h sec-h">Golden, rose, moon silver, crystal…</h2>
+      <p class="dim" style="margin:0;line-height:1.6;font-size:16px">Every lotus launcher, cannon and jar is painted by hand for the game. Try one with a short advert before you buy it with coins.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:8px"><span class="pill">Boosters</span><span class="pill">Bundles</span><span class="pill">Scenes</span><span class="pill">Jars</span><span class="pill">Lotus launchers</span><span class="pill">Cannons</span><span class="pill">Shot trails</span><span class="pill">Aim lines</span></div>
+    </div>
+    <div style="flex:1 1 420px;min-width:0;display:flex;justify-content:center;gap:20px;align-items:flex-start">
+      <div class="phone" style="width:46%;max-width:250px;border-radius:38px;margin-top:60px"><img src="img/shop.webp" alt="The Garden Shop: lotus launchers" loading="lazy" style="border-radius:30px"></div>
+      <div class="phone" style="width:46%;max-width:250px;border-radius:38px"><img src="img/map.webp" alt="The level map through the night garden" loading="lazy" style="border-radius:30px"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW TO PLAY ============ -->
+<section id="how" style="padding:96px 24px">
+  <div style="max-width:900px;margin:0 auto;display:flex;flex-direction:column;gap:28px">
+    <div><p class="eyebrow">How to play</p><h2 class="h sec-h">Three things to know</h2></div>
+    <div style="display:flex;gap:18px;align-items:flex-start">
+      <span style="flex:none;width:44px;height:44px;border-radius:50%;background:#e9c16a;color:#1b1406;display:flex;align-items:center;justify-content:center;font-weight:700">1</span>
+      <div><h3 style="margin:0 0 6px;font-size:19px">Aim and shoot</h3><p class="dim" style="margin:0;line-height:1.55">Drag to aim the lotus cannon and let go to shoot. Three or more bubbles of one colour pop together.</p></div>
+    </div>
+    <div style="display:flex;gap:18px;align-items:flex-start">
+      <span style="flex:none;width:44px;height:44px;border-radius:50%;background:#e9c16a;color:#1b1406;display:flex;align-items:center;justify-content:center;font-weight:700">2</span>
+      <div><h3 style="margin:0 0 6px;font-size:19px">Catch the colours</h3><p class="dim" style="margin:0;line-height:1.55">Popped bubbles pour into the glass jars. Tap a jar, then another, to pour its top colour across and keep the colours apart.</p></div>
+    </div>
+    <div style="display:flex;gap:18px;align-items:flex-start">
+      <span style="flex:none;width:44px;height:44px;border-radius:50%;background:#e9c16a;color:#1b1406;display:flex;align-items:center;justify-content:center;font-weight:700">3</span>
+      <div><h3 style="margin:0 0 6px;font-size:19px">Fill the orders</h3><p class="dim" style="margin:0;line-height:1.55">A jar full of one colour is handed in. Fill the orders before your shots run out to win stars and coins.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FREE TO PLAY ============ -->
+<section id="free" style="padding:96px 24px;background:#0a2427">
+  <div style="max-width:1000px;margin:0 auto">
+    <div style="text-align:center;margin-bottom:44px"><p class="eyebrow">Free to play</p><h2 class="h sec-h">Every level is free</h2></div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px">
+      <div class="card" style="padding:32px;display:flex;flex-direction:column;gap:18px">
+        <h3 style="margin:0;font-size:20px">Free</h3>
+        <p style="margin:0"><b class="h" style="font-size:44px">৳0</b></p>
+        <ul class="dim" style="margin:0;padding:0 0 0 20px;line-height:1.9"><li>All levels and seasons</li><li>Earn coins by playing</li><li>Watch an advert only if you want its reward</li><li>A short advert between levels now and then (never in the first 10 levels)</li></ul>
+      </div>
+      <div class="card" style="padding:32px;display:flex;flex-direction:column;gap:18px;background:linear-gradient(160deg,#3a2466,#1b1236)">
+        <div style="display:flex;justify-content:space-between;align-items:center"><h3 style="margin:0;font-size:20px">Remove ads</h3><span style="background:#e9c16a;color:#1b1406;border-radius:999px;padding:5px 12px;font-size:12px;font-weight:700">One-time</span></div>
+        <p style="margin:0;opacity:.85;font-size:15px;line-height:1.55">A single purchase in the game. No subscription.</p>
+        <ul style="margin:0;padding:0 0 0 20px;opacity:.9;line-height:1.9"><li>No banners</li><li>No adverts between levels</li><li>Restore it on a new phone</li><li>Reward adverts stay optional</li></ul>
+      </div>
+    </div>
+    <p class="dim" style="margin:18px 0 0;text-align:center;font-size:13px">Coins are earned in the game and can't be bought. There are no loot boxes.</p>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section id="faq" style="padding:96px 24px">
+  <div style="max-width:820px;margin:0 auto">
+    <h2 class="h" style="margin:0 0 32px;text-align:center;font-size:clamp(32px,4vw,48px)">Questions</h2>
+    <div style="display:flex;flex-direction:column;gap:12px">
+      <details><summary>Does it need the internet?</summary><p>No. Every level plays offline. The internet is only used for adverts, the leaderboard and cloud save.</p></details>
+      <details><summary>Do I need an account?</summary><p>No. Your progress is saved on your phone. Join as a guest or sign in with Google only if you want the leaderboard or to move your progress to another phone.</p></details>
+      <details><summary>Can several people play on one phone?</summary><p>Yes. Up to five players can each keep their own progress on one phone.</p></details>
+      <details><summary>How do I delete my account?</summary><p>In the game: Settings → Account → Delete account. Or follow the steps on the <a href="delete-account.html">account deletion page</a>.</p></details>
+      <details><summary>Who is it for?</summary><p>Teens and adults (13 and over) who enjoy calm puzzles. There is no violence and no chat with strangers.</p></details>
+      <details><summary>When can I download it?</summary><p>Jar Cannon is in testing now and coming to Google Play soon.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA + FOOTER ============ -->
+<section style="padding:0 24px">
+  <div style="max-width:1200px;margin:0 auto;border-radius:36px;overflow:hidden;position:relative;box-shadow:0 0 0 1.5px #b88a3a">
+    <img src="img/feature.webp" alt="Jar Cannon: the golden lotus cannon shoots glowing bubbles over glass jars in a night garden" loading="lazy" style="display:block;width:100%">
+    <div class="cta-btn" style="position:absolute;right:4%;bottom:8%"><span class="play-btn">
+      <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.5v17l9.5-8.5z" fill="#4ad3ff"></path><path d="M4 3.5l12.2 6.9-2.7 2.1z" fill="#3ddc84"></path><path d="M4 20.5l12.2-6.9-2.7-1.1z" fill="#ff5a5f"></path><path d="M16.2 10.4L20 12.5l-3.8 2.1-2.7-2.1z" fill="#ffc83d"></path></svg>
+      <span style="display:flex;flex-direction:column;text-align:left;line-height:1.1"><span style="font-size:11px;opacity:.75">Coming soon on</span><span style="font-size:17px;font-weight:700">Google Play</span></span></span></div>
+  </div>
+
+  <footer style="max-width:1200px;margin:0 auto;padding:56px 0 0">
+    <div style="display:flex;flex-wrap:wrap;gap:14px 32px;justify-content:center;font-size:14px">
+      <a href="#features" style="color:#eef3ee;text-decoration:none">Features</a>
+      <a href="#shop" style="color:#eef3ee;text-decoration:none">Garden Shop</a>
+      <a href="#faq" style="color:#eef3ee;text-decoration:none">FAQ</a>
+      <a href="privacy.html" style="color:#eef3ee;text-decoration:none">Privacy policy</a>
+      <a href="terms.html" style="color:#eef3ee;text-decoration:none">Terms of use</a>
+      <a href="delete-account.html" style="color:#eef3ee;text-decoration:none">Delete account</a>
+    </div>
+    <p class="dim" style="margin:18px 0 0;text-align:center;font-size:13px">© 2026 <a href="../">Shadinota Tech</a>, Khulna, Bangladesh · <a href="mailto:shadinotatech@gmail.com">shadinotatech@gmail.com</a></p>
+    <div aria-hidden="true" style="font-family:'Cinzel Decorative',serif;font-weight:700;font-size:clamp(60px,12vw,180px);line-height:.8;text-align:center;color:rgba(233,193,106,.09);margin-top:28px;white-space:nowrap;transform:translateY(16%)">jar cannon</div>
+  </footer>
+</section>
+
+</div>
+</body>
+</html>

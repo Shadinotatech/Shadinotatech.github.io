@@ -3,6 +3,7 @@ title: ID Card Font Size: Exact pt Sizes, Best Fonts and Readability
 description: ID card font size guide: exact pt sizes for name, role and details on a CR80 card, the mm and reading distance behind them, the best fonts, and Bangla tips.
 slug: id-card-font-size-and-readability
 date: 2026-12-07
+updated: 2026-12-11
 category: Design
 keywords: id card font size, best font for id card, id card typography, font size for name on id card, minimum font size for printing, bangla font for id card
 ---
@@ -175,7 +176,7 @@ What works in practice:
 - **Check every conjunct** in names like "শ্রাবন্তী" or "ঋত্বিক" on a printed test card, not just on screen.
 - **Keep the English spelling identical** to official records when you print both scripts.
 
-On bilingual cards, give the language most people at the gate read the larger size, and put the other one directly underneath, a size smaller. Our guide to [what to put on the back of an ID card](/blog/what-to-put-on-the-back-of-an-id-card/) has ready-to-copy Bangla back text and a table of how many lines fit at each size.
+On bilingual cards, give the language most people at the gate read the larger size, and put the other one directly underneath, a size smaller. Our [bilingual Bangla–English ID card guide](/blog/bilingual-id-card-bangla-english/) covers field order, font pairings and name spelling in detail. Our guide to [what to put on the back of an ID card](/blog/what-to-put-on-the-back-of-an-id-card/) has ready-to-copy Bangla back text and a table of how many lines fit at each size.
 
 ## Print settings that keep small text sharp
 

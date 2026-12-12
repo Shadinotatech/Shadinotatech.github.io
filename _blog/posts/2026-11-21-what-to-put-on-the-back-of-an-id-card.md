@@ -4,7 +4,7 @@ description: What to put on the back side of an ID card: six blocks in priority 
 slug: what-to-put-on-the-back-of-an-id-card
 date: 2026-11-21
 category: Design
-updated: 2026-12-05
+updated: 2026-12-12
 keywords: back side of id card, id card back design, id card back side text, if found return id card text, id card terms and conditions, id card back side in bangla
 ---
 
@@ -36,7 +36,7 @@ An organisation's ID card (staff, student, member or visitor) usually carries si
 | 6. Authorised signature | Signature over name and title | Shows the card was issued by someone with authority | 10–12 mm tall block |
 | Optional: QR code or barcode | Card or member number | Attendance, library, access, quick lookup | At least 15 × 15 mm |
 
-The front identifies the holder (photo, name, role, ID number). The back answers the questions that come up after the first glance: whose card is this, is it still valid, and who do I call? For what goes on the front, see our guides to [employee ID card design](/blog/employee-id-card-design-what-to-include/) and [school ID card design](/blog/school-id-card-design-guide/).
+The front identifies the holder (photo, name, role, ID number). The back answers the questions that come up after the first glance: whose card is this, is it still valid, and who do I call? To choose the date itself and run renewals, see our guide to [setting an ID card validity date and renewing cards](/blog/id-card-expiry-and-renewal/). For what goes on the front, see our guides to [employee ID card design](/blog/employee-id-card-design-what-to-include/) and [school ID card design](/blog/school-id-card-design-guide/).
 
 ## How much text fits on the back of a CR80 card?
 

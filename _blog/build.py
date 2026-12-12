@@ -33,7 +33,6 @@ AUTHOR_ROLE = "Founder of Shadinota Tech and developer of CardCraft – ID Card 
 STATIC_PAGES = [
     ("/", "weekly", "1.0"),
     ("/cardcraft/", "monthly", "0.9"),
-    ("/planet-arrow/", "monthly", "0.9"),
     ("/cardcraft/print-shops", "monthly", "0.7"),
     ("/blog/", "daily", "0.8"),
 ]

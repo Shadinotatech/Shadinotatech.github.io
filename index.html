@@ -256,7 +256,7 @@ footer{padding:64px 0 40px;margin-top:120px;border-top:1px solid var(--line)}
         <a class="btn" href="#contact">Work with us</a>
       </div>
       <div class="stats rv">
-        <div class="stat"><div class="n">3</div><div class="l">Apps built</div></div>
+        <div class="stat"><div class="n">2</div><div class="l">Apps live</div></div>
         <div class="stat"><div class="n">245+</div><div class="l">Design templates</div></div>
         <div class="stat"><div class="n">100%</div><div class="l">On-device data</div></div>
         <div class="stat"><div class="n">EN · <span class="bn">বাংলা</span></div><div class="l">Languages</div></div>
@@ -336,6 +336,9 @@ footer{padding:64px 0 40px;margin-top:120px;border-top:1px solid var(--line)}
           </div>
         </article>
 
+        <!-- Coming-soon apps are hidden from the page until they are live on Google Play.
+             To show one again, move its <article> out of this <template>. -->
+        <template id="coming-soon-apps">
         <!-- ===== APP: Planet Arrow ===== -->
         <article class="app rv" style="--tint:rgba(109,77,255,.28)">
           <div class="app-vis">
@@ -385,6 +388,8 @@ footer{padding:64px 0 40px;margin-top:120px;border-top:1px solid var(--line)}
             </div>
           </div>
         </article>
+
+        </template>
 
         <div class="add-note rv">
           <h3 class="h">More apps on the way</h3>
@@ -470,9 +475,9 @@ footer{padding:64px 0 40px;margin-top:120px;border-top:1px solid var(--line)}
         <a class="brand" href="/"><img src="/assets/logo-white-256.webp" alt="" width="38" height="38">Shadinota Tech</a>
         <p>Simple Android apps for everyday work. Made with care in Khulna, Bangladesh.</p>
       </div>
-      <div><h4>Apps</h4><a href="/cardcraft/">CardCraft</a><a href="https://play.google.com/store/apps/details?id=com.shadinota.smartid" target="_blank" rel="noopener">CardCraft on Play</a><a href="https://play.google.com/store/apps/details?id=com.shadinota.invoiceatlas" target="_blank" rel="noopener">InvoiceAtlas on Play</a><a href="/planet-arrow/">Planet Arrow</a><a href="/jar-cannon/">Jar Cannon</a></div>
+      <div><h4>Apps</h4><a href="/cardcraft/">CardCraft</a><a href="https://play.google.com/store/apps/details?id=com.shadinota.smartid" target="_blank" rel="noopener">CardCraft on Play</a><a href="https://play.google.com/store/apps/details?id=com.shadinota.invoiceatlas" target="_blank" rel="noopener">InvoiceAtlas on Play</a></div>
       <div><h4>Resources</h4><a href="/blog/">Blog</a><a href="/blog/feed.xml">RSS feed</a></div>
-      <div><h4>Legal</h4><a href="/privacy.html">CardCraft privacy</a><a href="/terms.html">CardCraft terms</a><a href="/invoiceatlas/privacy.html">InvoiceAtlas privacy</a><a href="/planet-arrow/privacy.html">Planet Arrow privacy</a><a href="/jar-cannon/privacy.html">Jar Cannon privacy</a><a href="/jar-cannon/terms.html">Jar Cannon terms</a></div>
+      <div><h4>Legal</h4><a href="/privacy.html">CardCraft privacy</a><a href="/terms.html">CardCraft terms</a><a href="/invoiceatlas/privacy.html">InvoiceAtlas privacy</a></div>
       <div><h4>Contact</h4><a href="mailto:shadinotatech@gmail.com">Email us</a><a href="https://play.google.com/store/apps/developer?id=Shadinotatech" target="_blank" rel="noopener">Google Play</a></div>
     </div>
     <div class="fbot"><span>© <span id="yr">2026</span> Shadinota Tech. All rights reserved.</span><span>shadinotatech.com</span></div>

@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="canonical" href="https://shadinotatech.com/magnet-lab/">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Magnet Lab Puzzle – Magnet Placing Puzzle for Android | Shadinota Tech</title>
+<meta name="description" content="Place every magnet stone on the board without letting them snap together. A calm, clever puzzle with a journey of labs, a virtual player to beat, play with friends on one phone, boards to collect and a monthly league. English and Bangla.">
+<link rel="icon" href="img/icon.webp">
+<meta property="og:title" content="Magnet Lab Puzzle – don't let the magnets snap">
+<meta property="og:description" content="Place every magnet without letting them snap together.">
+<meta property="og:image" content="https://shadinotatech.com/magnet-lab/img/feature.webp">
+<meta property="og:url" content="https://shadinotatech.com/magnet-lab/">
+<meta name="theme-color" content="#fbe8d4">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+html{scroll-behavior:smooth}
+body{margin:0;background:#fdf3e7;color:#3d2a1f;font-family:Inter,system-ui,sans-serif}
+a{color:#d9493e}a:hover{color:#b3342b}
+img{max-width:100%}
+.h{font-family:'Baloo Da 2',Inter,sans-serif}
+.red{color:#e2574c}
+.phone{background:#2a2420;border-radius:40px;padding:10px;box-shadow:0 30px 60px rgba(140,90,50,.28)}
+.phone img{display:block;width:100%;border-radius:31px}
+.card{background:#fffaf3;border:1px solid #f0dcc6;border-radius:26px;box-shadow:0 10px 30px rgba(170,110,60,.10)}
+.pill{display:inline-block;background:#fff;border:1px solid #f0d2b4;border-radius:999px;padding:7px 13px;font-size:13px;color:#7a5238;font-weight:600}
+.eyebrow{margin:0 0 12px;color:#e2574c;font-weight:700;font-size:14px;letter-spacing:.5px;text-transform:uppercase}
+.sec-h{margin:0;font-size:clamp(32px,4vw,52px);line-height:1.08;letter-spacing:-.5px}
+.dim{color:#7d6352}
+.play-btn{display:inline-flex;align-items:center;gap:12px;background:#2a2420;color:#fff;padding:12px 22px;border-radius:16px;min-height:56px;box-sizing:border-box}
+details{border:1px solid #f0dcc6;border-radius:18px;padding:18px 22px;background:#fffaf3}
+summary{cursor:pointer;font-weight:600;font-size:17px}
+details p{margin:12px 0 0;color:#7d6352;line-height:1.6}
+@media (max-width:900px){.side{width:190px!important;top:150px!important}.side-l{left:0!important}.side-r{right:0!important}.chip-l{left:2%!important}.chip-r{right:2%!important}}
+@media (max-width:640px){.navlinks{display:none!important}.stage{height:600px!important}.side{width:130px!important;top:230px!important}.side-l{left:-14px!important}.side-r{right:-14px!important}.chip-l{top:-10px!important;left:0!important}.chip-r{top:500px!important;right:0!important}.stage>.hero-phone{width:250px!important;margin-left:-125px!important}.cta-btn{position:static!important;display:flex;justify-content:center;padding:16px 0;background:#fbe8d4}}
+</style>
+</head>
+<body>
+<div style="overflow:hidden">
+
+<!-- ============ HERO ============ -->
+<section style="position:relative;background:radial-gradient(900px 560px at 50% -60px,rgba(255,255,255,.9) 0%,rgba(255,255,255,0) 70%),linear-gradient(180deg,#fdeedd 0%,#fbe3cc 60%,#fdf3e7 100%);padding:0 24px">
+  <nav aria-label="Main" style="max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:22px 0">
+    <a href="#top" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#3d2a1f">
+      <img src="img/icon.webp" alt="" style="width:38px;height:38px;border-radius:10px;display:block">
+      <span class="h" style="font-weight:800;font-size:21px">Magnet Lab Puzzle</span>
+    </a>
+    <div class="navlinks" style="display:flex;gap:6px;flex-wrap:wrap;background:rgba(255,255,255,.7);border:1px solid #f0d2b4;border-radius:999px;padding:5px">
+      <a href="#features" style="padding:9px 16px;border-radius:999px;text-decoration:none;color:#3d2a1f;font-size:14px;font-weight:500">Features</a>
+      <a href="#rivals" style="padding:9px 16px;border-radius:999px;text-decoration:none;color:#3d2a1f;font-size:14px;font-weight:500">Rivals</a>
+      <a href="#how" style="padding:9px 16px;border-radius:999px;text-decoration:none;color:#3d2a1f;font-size:14px;font-weight:500">How to play</a>
+      <a href="#free" style="padding:9px 16px;border-radius:999px;text-decoration:none;color:#3d2a1f;font-size:14px;font-weight:500">Free to play</a>
+      <a href="#faq" style="padding:9px 16px;border-radius:999px;text-decoration:none;color:#3d2a1f;font-size:14px;font-weight:500">FAQ</a>
+    </div>
+    <!-- When the game is live on Google Play: make this a link to https://play.google.com/store/apps/details?id=com.shadinotatech.magnetlab -->
+    <span style="display:inline-flex;align-items:center;background:#e2574c;color:#fff;padding:12px 20px;border-radius:999px;font-size:14px;font-weight:700;min-height:44px;box-sizing:border-box">Coming soon</span>
+  </nav>
+
+  <div id="top" style="max-width:1200px;margin:0 auto;text-align:center;padding:48px 0 0;display:flex;flex-direction:column;align-items:center;gap:22px">
+    <span class="pill">New game from Shadinota Tech · coming to Google Play</span>
+    <h1 class="h" style="margin:0;font-weight:800;font-size:clamp(40px,6vw,76px);line-height:1.04;letter-spacing:-1px;max-width:900px">Place every magnet, <span class="red">don't let them snap</span></h1>
+    <p class="dim" style="margin:0;font-size:clamp(17px,1.6vw,20px);line-height:1.55;max-width:660px">A calm, clever puzzle. Drag magnet stones onto the board one by one. Put one too close and they fly together, and those stones come back to your hand. Empty your hand to win.</p>
+    <div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:6px">
+      <span class="play-btn">
+        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.5v17l9.5-8.5z" fill="#4ad3ff"></path><path d="M4 3.5l12.2 6.9-2.7 2.1z" fill="#3ddc84"></path><path d="M4 20.5l12.2-6.9-2.7-1.1z" fill="#ff5a5f"></path><path d="M16.2 10.4L20 12.5l-3.8 2.1-2.7-2.1z" fill="#ffc83d"></path></svg>
+        <span style="display:flex;flex-direction:column;text-align:left;line-height:1.1"><span style="font-size:11px;opacity:.75">Coming soon on</span><span style="font-size:17px;font-weight:700">Google Play</span></span>
+      </span>
+      <a href="#rivals" style="display:inline-flex;align-items:center;background:#fff;color:#3d2a1f;text-decoration:none;padding:12px 22px;border-radius:16px;min-height:56px;box-sizing:border-box;border:1px solid #f0d2b4;font-weight:600;font-size:15px">Meet the rivals</a>
+    </div>
+    <p class="dim" style="margin:0;font-size:13px">Android 7 and newer · Plays offline · English and Bangla</p>
+  </div>
+
+  <div class="stage" style="position:relative;max-width:1100px;margin:48px auto 0;height:720px">
+    <div class="phone side side-l" style="position:absolute;left:7%;top:130px;width:230px;transform:rotate(-8deg)"><img src="img/home.webp" alt="Magnet Lab Puzzle home screen" loading="lazy"></div>
+    <div class="phone side side-r" style="position:absolute;right:7%;top:160px;width:230px;transform:rotate(7deg)"><img src="img/ai.webp" alt="A match against Dr. Magna" loading="lazy"></div>
+    <div class="phone hero-phone" style="position:absolute;left:50%;top:0;width:300px;margin-left:-150px;border-radius:46px;padding:12px">
+      <img src="img/play.webp" alt="A level in play: magnet stones on a cream board, one held over the board" style="border-radius:36px">
+    </div>
+    <div class="chip-l card" style="position:absolute;left:21%;top:40px;padding:12px 16px;display:flex;align-items:center;gap:10px;border-radius:16px">
+      <img src="img/hint.webp" alt="" style="width:40px;height:40px;object-fit:contain">
+      <span style="text-align:left"><b class="h" style="display:block;font-size:17px">Hints</b><span class="dim" style="font-size:12px">when you are stuck</span></span>
+    </div>
+    <div class="chip-r card" style="position:absolute;right:20%;top:500px;padding:12px 16px;display:flex;align-items:center;gap:10px;border-radius:16px">
+      <img src="img/magna.webp" alt="" style="width:40px;height:44px;object-fit:contain">
+      <span style="text-align:left"><b class="h" style="display:block;font-size:17px">Beat Dr. Magna</b><span class="dim" style="font-size:12px">a clever lab robot</span></span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GOOD FOR ============ -->
+<section style="padding:40px 24px 24px;border-bottom:1px solid #f0dcc6">
+  <div class="dim" style="max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;gap:12px 34px;justify-content:center;align-items:center;font-size:15px;font-weight:500">
+    <span style="color:#e2574c;font-weight:700">Good for</span>
+    <span>Short breaks</span><span>Puzzle lovers</span><span>A steady hand</span><span>Playing with friends</span><span>Playing offline</span>
+  </div>
+</section>
+
+<!-- ============ FEATURES ============ -->
+<section id="features" style="padding:96px 24px 40px">
+  <div style="max-width:1200px;margin:0 auto">
+    <div style="text-align:center;max-width:720px;margin:0 auto 48px">
+      <p class="eyebrow">Simple to learn</p>
+      <h2 class="h sec-h">Drag, place, keep them apart</h2>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;align-items:stretch">
+      <div class="card" style="padding:28px;display:flex;flex-direction:column;justify-content:space-between;gap:24px;min-height:320px;background:linear-gradient(160deg,#ffe1c7,#ffd0b0)">
+        <div><p style="margin:0;font-size:14px;font-weight:600;color:#b3342b">Real magnet feel</p>
+        <h3 class="h" style="margin:8px 0 0;font-size:27px;line-height:1.2">Big stones pull harder, small ones less</h3>
+        <p class="dim" style="margin:10px 0 0;font-size:15px;line-height:1.5">Judge the gap yourself. Lift your finger, and only then does the board come alive.</p></div>
+        <div style="display:flex;flex-wrap:wrap;gap:8px"><span class="pill">Fixed magnets</span><span class="pill">Ice</span><span class="pill">Walls</span><span class="pill">Portals</span></div>
+      </div>
+      <div class="card" style="padding:28px 28px 0;display:flex;flex-direction:column;gap:18px;overflow:hidden;min-height:320px">
+        <div><p style="margin:0;font-size:14px;color:#e2574c;font-weight:700">A journey of labs</p>
+        <h3 class="h" style="margin:8px 0 0;font-size:27px;line-height:1.2">Endless levels, new tricks on the way</h3>
+        <p class="dim" style="margin:10px 0 0;font-size:15px;line-height:1.5">Wooden balls, sticky pads, moving magnets, bar magnets, copper coils and boss magnets that grow.</p></div>
+        <img src="img/map.webp" alt="The journey map with floating labs" loading="lazy" style="width:62%;height:200px;object-fit:cover;object-position:center 30%;align-self:center;border-radius:26px 26px 0 0;display:block;margin-top:auto">
+      </div>
+      <div class="card" style="padding:28px;display:flex;flex-direction:column;justify-content:space-between;gap:24px;min-height:320px;background:linear-gradient(160deg,#dff3ea,#c6eadb)">
+        <div><p style="margin:0;font-size:14px;font-weight:600;color:#2e7a5c">Three ways to play</p>
+        <h3 class="h" style="margin:8px 0 0;font-size:27px;line-height:1.2">Alone, against a rival, or with friends</h3></div>
+        <div style="display:flex;flex-direction:column;gap:10px">
+          <div style="display:flex;justify-content:space-between;background:rgba(255,255,255,.7);border-radius:14px;padding:12px 14px;font-size:14px"><span>Solo</span><b>the journey</b></div>
+          <div style="display:flex;justify-content:space-between;background:rgba(255,255,255,.7);border-radius:14px;padding:12px 14px;font-size:14px"><span>Virtual player</span><b>stage by stage</b></div>
+          <div style="display:flex;justify-content:space-between;background:rgba(255,255,255,.7);border-radius:14px;padding:12px 14px;font-size:14px"><span>Friends</span><b>2–4 on one phone</b></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ THREE FEATURES ============ -->
+<section style="padding:40px 24px 96px">
+  <div style="max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px">
+    <div style="display:flex;flex-direction:column;gap:14px">
+      <img src="img/hint.webp" alt="" style="width:52px;height:52px;object-fit:contain">
+      <h3 class="h" style="margin:0;font-size:23px">Daily challenge and gifts</h3>
+      <p class="dim" style="margin:0;line-height:1.55;font-size:15px">A new puzzle every day, a daily gift, daily missions and a weekly twist to keep things fresh.</p>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:14px">
+      <img src="img/pip.webp" alt="" style="width:52px;height:52px;object-fit:contain">
+      <h3 class="h" style="margin:0;font-size:23px">Trophies and a sticker album</h3>
+      <p class="dim" style="margin:0;line-height:1.55;font-size:15px">Awards with endless levels, skill medals, secret feats to find, and stickers to collect as you win.</p>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:14px">
+      <img src="img/icon.webp" alt="" style="width:52px;height:52px;border-radius:12px">
+      <h3 class="h" style="margin:0;font-size:23px">Leaderboard and monthly league</h3>
+      <p class="dim" style="margin:0;line-height:1.55;font-size:15px">Join the world list and keep your progress on any phone, if you like. You can play without an account.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RIVALS + SHOP ============ -->
+<section id="rivals" style="padding:96px 24px;background:#fbe8d4">
+  <div style="max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;gap:56px;align-items:center">
+    <div style="flex:1 1 420px;min-width:0;display:flex;flex-direction:column;gap:22px">
+      <p class="eyebrow">Virtual players</p>
+      <h2 class="h sec-h">Dr. Magna, Pip and Baron Ferro</h2>
+      <p class="dim" style="margin:0;line-height:1.6;font-size:16px">Each rival has a face that reacts to your moves and a style of play. They get cleverer stage by stage: from careful placing to laying traps for your next stone. Win coins for every stage you clear.</p>
+      <p class="dim" style="margin:0;line-height:1.6;font-size:16px">Spend the coins in the shop on painted boards and shiny stone finishes. Everything is won by playing.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:8px"><span class="pill">Boards</span><span class="pill">Stone finishes</span><span class="pill">Hints</span><span class="pill">Undo</span><span class="pill">Magnet glasses</span><span class="pill">Shield</span></div>
+    </div>
+    <div style="flex:1 1 420px;min-width:0;display:flex;justify-content:center;gap:20px;align-items:flex-start">
+      <div class="phone" style="width:46%;max-width:250px;border-radius:38px;margin-top:60px"><img src="img/heroes.webp" alt="Choosing a virtual player" loading="lazy" style="border-radius:30px"></div>
+      <div class="phone" style="width:46%;max-width:250px;border-radius:38px"><img src="img/shop.webp" alt="The shop: boards" loading="lazy" style="border-radius:30px"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW TO PLAY ============ -->
+<section id="how" style="padding:96px 24px">
+  <div style="max-width:900px;margin:0 auto;display:flex;flex-direction:column;gap:28px">
+    <div><p class="eyebrow">How to play</p><h2 class="h sec-h">Three things to know</h2></div>
+    <div style="display:flex;gap:18px;align-items:flex-start">
+      <span style="flex:none;width:44px;height:44px;border-radius:50%;background:#e2574c;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700">1</span>
+      <div><h3 style="margin:0 0 6px;font-size:19px">Drag a stone onto the board</h3><p class="dim" style="margin:0;line-height:1.55">The stone rides just above your finger, so you can see where it goes. Nothing moves until you lift your finger.</p></div>
+    </div>
+    <div style="display:flex;gap:18px;align-items:flex-start">
+      <span style="flex:none;width:44px;height:44px;border-radius:50%;background:#e2574c;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700">2</span>
+      <div><h3 style="margin:0 0 6px;font-size:19px">Keep them apart</h3><p class="dim" style="margin:0;line-height:1.55">Stones that end up too close race together and snap. The stones that snapped go back to your hand.</p></div>
+    </div>
+    <div style="display:flex;gap:18px;align-items:flex-start">
+      <span style="flex:none;width:44px;height:44px;border-radius:50%;background:#e2574c;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700">3</span>
+      <div><h3 style="margin:0 0 6px;font-size:19px">Empty your hand</h3><p class="dim" style="margin:0;line-height:1.55">Place every stone to win stars and coins. Against a rival, the first to empty their hand wins.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FREE TO PLAY ============ -->
+<section id="free" style="padding:96px 24px;background:#fbe8d4">
+  <div style="max-width:1000px;margin:0 auto">
+    <div style="text-align:center;margin-bottom:44px"><p class="eyebrow">Free to play</p><h2 class="h sec-h">Every level is free</h2></div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px">
+      <div class="card" style="padding:32px;display:flex;flex-direction:column;gap:18px">
+        <h3 style="margin:0;font-size:20px">Free</h3>
+        <p style="margin:0"><b class="h" style="font-size:44px">৳0</b></p>
+        <ul class="dim" style="margin:0;padding:0 0 0 20px;line-height:1.9"><li>All levels and modes</li><li>Earn coins by playing</li><li>Watch an advert only if you want its reward</li><li>A short advert between levels now and then (never in the first 10 levels)</li></ul>
+      </div>
+      <div class="card" style="padding:32px;display:flex;flex-direction:column;gap:18px;background:linear-gradient(160deg,#ffe1c7,#ffd0b0)">
+        <div style="display:flex;justify-content:space-between;align-items:center"><h3 style="margin:0;font-size:20px">Remove ads</h3><span style="background:#e2574c;color:#fff;border-radius:999px;padding:5px 12px;font-size:12px;font-weight:700">One-time</span></div>
+        <p class="dim" style="margin:0;font-size:15px;line-height:1.55">A single purchase in the game. No subscription.</p>
+        <ul style="margin:0;padding:0 0 0 20px;line-height:1.9"><li>No banners</li><li>No adverts between levels</li><li>Restore it on a new phone</li><li>Reward adverts stay optional</li></ul>
+      </div>
+    </div>
+    <p class="dim" style="margin:18px 0 0;text-align:center;font-size:13px">Coins are earned in the game and can't be bought. There are no loot boxes.</p>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section id="faq" style="padding:96px 24px">
+  <div style="max-width:820px;margin:0 auto">
+    <h2 class="h" style="margin:0 0 32px;text-align:center;font-size:clamp(32px,4vw,48px)">Questions</h2>
+    <div style="display:flex;flex-direction:column;gap:12px">
+      <details><summary>Does it need the internet?</summary><p>No. Every level plays offline. The internet is only used for adverts, the leaderboard and cloud save.</p></details>
+      <details><summary>Do I need an account?</summary><p>No. Your progress is saved on your phone. Join as a guest or sign in with Google only if you want the leaderboard or to move your progress to another phone.</p></details>
+      <details><summary>Can friends play together?</summary><p>Yes. Two to four people can take turns on one phone.</p></details>
+      <details><summary>How do I delete my account?</summary><p>In the game: Settings → Account → Delete account. Or follow the steps on the <a href="delete-account.html">account deletion page</a>.</p></details>
+      <details><summary>Who is it for?</summary><p>Teens and adults (13 and over) who enjoy calm, clever puzzles. There is no violence and no chat with strangers.</p></details>
+      <details><summary>When can I download it?</summary><p>Magnet Lab Puzzle is in testing now and coming to Google Play soon.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA + FOOTER ============ -->
+<section style="padding:0 24px">
+  <div style="max-width:1200px;margin:0 auto;border-radius:36px;overflow:hidden;position:relative;box-shadow:0 20px 50px rgba(170,110,60,.2)">
+    <img src="img/feature.webp" alt="Magnet Lab Puzzle: three characters beside a board of magnet balls" loading="lazy" style="display:block;width:100%">
+    <div class="cta-btn" style="position:absolute;right:4%;bottom:8%"><span class="play-btn">
+      <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.5v17l9.5-8.5z" fill="#4ad3ff"></path><path d="M4 3.5l12.2 6.9-2.7 2.1z" fill="#3ddc84"></path><path d="M4 20.5l12.2-6.9-2.7-1.1z" fill="#ff5a5f"></path><path d="M16.2 10.4L20 12.5l-3.8 2.1-2.7-2.1z" fill="#ffc83d"></path></svg>
+      <span style="display:flex;flex-direction:column;text-align:left;line-height:1.1"><span style="font-size:11px;opacity:.75">Coming soon on</span><span style="font-size:17px;font-weight:700">Google Play</span></span></span></div>
+  </div>
+
+  <footer style="max-width:1200px;margin:0 auto;padding:56px 0 0">
+    <div style="display:flex;flex-wrap:wrap;gap:14px 32px;justify-content:center;font-size:14px">
+      <a href="#features" style="color:#3d2a1f;text-decoration:none">Features</a>
+      <a href="#rivals" style="color:#3d2a1f;text-decoration:none">Rivals</a>
+      <a href="#faq" style="color:#3d2a1f;text-decoration:none">FAQ</a>
+      <a href="privacy.html" style="color:#3d2a1f;text-decoration:none">Privacy policy</a>
+      <a href="terms.html" style="color:#3d2a1f;text-decoration:none">Terms of use</a>
+      <a href="delete-account.html" style="color:#3d2a1f;text-decoration:none">Delete account</a>
+    </div>
+    <p class="dim" style="margin:18px 0 0;text-align:center;font-size:13px">© 2026 <a href="../">Shadinota Tech</a>, Khulna, Bangladesh · <a href="mailto:shadinotatech@gmail.com">shadinotatech@gmail.com</a></p>
+    <div aria-hidden="true" class="h" style="font-weight:800;font-size:clamp(60px,12vw,180px);line-height:.8;text-align:center;color:rgba(226,87,76,.08);margin-top:28px;white-space:nowrap;transform:translateY(16%)">magnet lab</div>
+  </footer>
+</section>
+
+</div>
+</body>
+</html>

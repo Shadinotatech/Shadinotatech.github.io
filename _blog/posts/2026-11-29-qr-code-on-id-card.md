@@ -3,6 +3,7 @@ title: QR Code on ID Card: What to Encode, Size and Placement
 description: How to put a QR code on an ID card: what to encode (and never encode), exact size in mm and pixels at 300 DPI, QR vs barcode, verification and scan tests.
 slug: qr-code-on-id-card
 date: 2026-11-29
+updated: 2026-12-13
 category: Design
 keywords: qr code on id card, id card with qr code, barcode on id card, id card verification, qr code size on id card, qr code for staff attendance
 ---
@@ -146,6 +147,8 @@ A QR code that only contains a name proves nothing, because anyone can make one.
 3. **Show only what a checker needs:** photo, name, role or class, organisation, and a large status: Valid, Expired or Cancelled. No phone numbers, no address.
 4. **Cancel lost cards on the page**, not by reprinting everyone. When a card is reported lost, mark its token as cancelled and issue a new card with a new token.
 5. **Tell guards how to check:** the photo on the screen must match the face in front of them and the card in their hand. A photocopied card still scans, so the photo match is the real test.
+
+A QR check works best as one layer among several. Our guide to [low-cost ID card security features](/blog/id-card-security-features-small-organizations/) shows how to combine it with holograms, a signature across the photo and a 10-second check at the gate.
 
 ## How to add QR codes to a whole batch of cards
 

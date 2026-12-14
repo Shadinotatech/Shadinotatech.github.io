@@ -4,7 +4,7 @@ description: School ID card design for schools and madrasas: exact student field
 slug: school-id-card-design-guide
 date: 2026-11-19
 category: Design
-updated: 2026-12-02
+updated: 2026-12-14
 keywords: school id card design, student id card format, student id card template, madrasa id card, school id card back side, student id card fields
 ---
 
@@ -135,7 +135,7 @@ For Bangla names, use a proper Unicode Bangla font such as Hind Siliguri or Noto
 
 For a school, how the card is worn matters as much as what is printed on it. A normal lanyard is a closed loop around the neck. If it catches on playground equipment, a bus door or another child's hand, it cannot open. A **breakaway lanyard** has a plastic safety clasp, usually at the back of the neck, that pulls apart under force and can be snapped back together afterwards.
 
-- **Nursery and primary:** breakaway lanyard, or a clip on the shirt pocket or bag strap. Many schools keep younger children's cards on the school bag rather than the neck.
+- **Nursery and primary:** breakaway lanyard, or a clip on the shirt pocket or bag strap. Many schools keep younger children's cards on the school bag rather than the neck. Our [kids ID card guide](/blog/kids-id-card/) sets out wearing rules and safe fields for each age, from day-care to primary.
 - **High school and college:** breakaway lanyard in the school colour; a rigid or soft PVC holder protects a paper card through the year.
 - **Labs, workshops and sports:** take lanyards off or tuck the card in; any loose cord near machines or in contact sports is a risk.
 

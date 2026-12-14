@@ -424,7 +424,7 @@
     },
     {
       "n": 30,
-      "status": "todo",
+      "status": "published",
       "slug": "kids-id-card",
       "primary": "kids id card",
       "secondary": [
@@ -432,7 +432,8 @@
         "child id card for school"
       ],
       "intent": "how-to",
-      "angle": "Safety-first fields (guardian contact, no home address), durable, breakaway lanyards."
+      "angle": "Safety-first fields (guardian contact, no home address), durable, breakaway lanyards.",
+      "published": "2026-12-14"
     },
     {
       "n": 31,

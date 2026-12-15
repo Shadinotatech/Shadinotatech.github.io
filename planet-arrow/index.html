@@ -9,7 +9,10 @@
 <link rel="icon" href="img/icon.webp">
 <meta property="og:title" content="Planet Arrow – 3D Arrow Puzzle">
 <meta property="og:description" content="Free every arrow from a spinning 3D planet. Black holes, aliens and UFO battles as you climb.">
-<meta property="og:image" content="https://shadinotatech.com/planet-arrow/img/feature.webp">
+<meta property="og:image" content="https://shadinotatech.com/planet-arrow/img/og.jpg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:url" content="https://shadinotatech.com/planet-arrow/">
 <meta name="theme-color" content="#3b2fe8">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -23,6 +26,8 @@ img{max-width:100%}
 details summary{list-style-position:outside}
 .phone{background:#0e0f19;border-radius:40px;padding:10px;box-shadow:0 30px 60px rgba(30,20,110,0.25)}
 .phone img{display:block;width:100%;border-radius:31px}
+@media (min-width:900px){.gallery{display:grid!important;grid-template-columns:repeat(4,1fr);overflow:visible!important;row-gap:36px!important}.gallery figure{width:auto!important}.gallery img{width:100%!important}}
+.gallery::-webkit-scrollbar{height:8px}.gallery::-webkit-scrollbar-thumb{background:#d9d3ff;border-radius:8px}
 @media (max-width:900px){
   .side{width:190px!important;top:150px!important}
   .side-l{left:0!important}.side-r{right:0!important}
@@ -53,6 +58,7 @@ details summary{list-style-position:outside}
       <a href="#features" style="padding: 9px 16px; border-radius: 999px; text-decoration: none; color: #12132a; font-size: 14px; font-weight: 500">Features</a>
       <a href="#space" style="padding: 9px 16px; border-radius: 999px; text-decoration: none; color: #12132a; font-size: 14px; font-weight: 500">Space surprises</a>
       <a href="#how" style="padding: 9px 16px; border-radius: 999px; text-decoration: none; color: #12132a; font-size: 14px; font-weight: 500">How to play</a>
+      <a href="#trailer" style="padding: 9px 16px; border-radius: 999px; text-decoration: none; color: #12132a; font-size: 14px; font-weight: 500">Trailer</a>
       <a href="#free" style="padding: 9px 16px; border-radius: 999px; text-decoration: none; color: #12132a; font-size: 14px; font-weight: 500">Free to play</a>
       <a href="#faq" style="padding: 9px 16px; border-radius: 999px; text-decoration: none; color: #12132a; font-size: 14px; font-weight: 500">FAQ</a>
     </div>
@@ -78,7 +84,7 @@ details summary{list-style-position:outside}
     <div class="phone side side-l" style="position: absolute; left: 7%; top: 130px; width: 230px; transform: rotate(-8deg)"><img src="img/menu.webp" alt="Planet Arrow home screen" loading="lazy"></div>
     <div class="phone side side-r" style="position: absolute; right: 7%; top: 160px; width: 230px; transform: rotate(7deg)"><img src="img/ufo.webp" alt="A UFO battle above the core" loading="lazy"></div>
     <div class="phone hero-phone" style="position: absolute; left: 50%; top: 0; width: 300px; margin-left: -150px; border-radius: 46px; padding: 12px; box-shadow: 0 40px 80px rgba(30,20,110,0.30)">
-      <img src="img/play.webp" alt="A level in progress: arrows wrapped around a planet-style core" style="border-radius: 36px">
+      <img src="img/play.webp" alt="A level in progress: glowing arrows wrapped around the clean core" style="border-radius: 36px">
     </div>
     <div class="chip chip-l" style="position: absolute; left: 22%; top: 40px; background: #ffffff; border-radius: 16px; padding: 12px 16px; box-shadow: 0 16px 40px rgba(40,30,120,0.16); display: flex; align-items: center; gap: 10px">
       <span style="width: 34px; height: 34px; border-radius: 10px; background: #efeaff; display: flex; align-items: center; justify-content: center; color: #5b3df5"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 2l3 7h7l-5.5 4.5 2 7.5-6.5-4.5L5.5 21l2-7.5L2 9h7z"></path></svg></span>
@@ -124,7 +130,7 @@ details summary{list-style-position:outside}
           <h3 style="margin: 8px 0 0; font-family: 'Plus Jakarta Sans', Inter, sans-serif; font-size: 26px; line-height: 1.2">Turn the core with one finger</h3>
           <p style="margin: 10px 0 0; color: #4d5070; font-size: 15px; line-height: 1.5">Look around every side before you tap. Stuck? A hint shows a free arrow, and undo takes back a move.</p>
         </div>
-        <img src="img/blackhole.webp" alt="A black hole pulling arrows from the core" loading="lazy" style="width: 62%; height: 210px; object-fit: cover; object-position: center 30%; align-self: center; border-radius: 26px 26px 0 0; display: block; margin-top: auto; box-shadow: 0 -10px 30px rgba(40,30,120,0.12)">
+        <img src="img/touch.webp" alt="Turning the core with one finger" loading="lazy" style="width: 62%; height: 210px; object-fit: cover; object-position: center 40%; align-self: center; border-radius: 26px 26px 0 0; display: block; margin-top: auto; box-shadow: 0 -10px 30px rgba(40,30,120,0.12)">
       </div>
 
       <div style="background: #12132a; color: #ffffff; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between; gap: 24px; min-height: 340px">
@@ -155,10 +161,10 @@ details summary{list-style-position:outside}
     </div>
     <div style="display: flex; flex-direction: column; gap: 14px">
       <span style="width: 44px; height: 44px; border-radius: 12px; background: #efeaff; color: #5b3df5; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"></path><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"></path></svg></span>
-      <h3 style="margin: 0; font-family: 'Plus Jakarta Sans', Inter, sans-serif; font-size: 22px">22 core styles</h3>
-      <p style="margin: 0; color: #4d5070; line-height: 1.55; font-size: 15px">Planet, neon, ice, wood, lava, gold, jungle, ocean and more, each with its own music. Planet is free from the start.</p>
+      <h3 style="margin: 0; font-family: 'Plus Jakarta Sans', Inter, sans-serif; font-size: 22px">20+ core styles</h3>
+      <p style="margin: 0; color: #4d5070; line-height: 1.55; font-size: 15px">Planet, neon, ice, wood, lava, gold, jungle, ocean and more, each with its own music. Neon, clean and planet are free from the start.</p>
       <div style="background: #f6f5ff; border-radius: 22px; padding: 18px; display: flex; flex-wrap: wrap; gap: 8px">
-        <span style="background: #6d4dff; color: #ffffff; border-radius: 999px; padding: 7px 12px; font-size: 13px">Planet</span><span style="background: #ffffff; border: 1px solid #e3e0f8; border-radius: 999px; padding: 7px 12px; font-size: 13px">Neon</span><span style="background: #ffffff; border: 1px solid #e3e0f8; border-radius: 999px; padding: 7px 12px; font-size: 13px">Ice</span><span style="background: #ffffff; border: 1px solid #e3e0f8; border-radius: 999px; padding: 7px 12px; font-size: 13px">Volcano</span><span style="background: #ffffff; border: 1px solid #e3e0f8; border-radius: 999px; padding: 7px 12px; font-size: 13px">Sakura</span><span style="background: #ffffff; border: 1px solid #e3e0f8; border-radius: 999px; padding: 7px 12px; font-size: 13px">Circuit</span>
+        <span style="background: #6d4dff; color: #ffffff; border-radius: 999px; padding: 7px 12px; font-size: 13px">Clean</span><span style="background: #ffffff; border: 1px solid #e3e0f8; border-radius: 999px; padding: 7px 12px; font-size: 13px">Planet</span><span style="background: #ffffff; border: 1px solid #e3e0f8; border-radius: 999px; padding: 7px 12px; font-size: 13px">Neon</span><span style="background: #ffffff; border: 1px solid #e3e0f8; border-radius: 999px; padding: 7px 12px; font-size: 13px">Ice</span><span style="background: #ffffff; border: 1px solid #e3e0f8; border-radius: 999px; padding: 7px 12px; font-size: 13px">Volcano</span><span style="background: #ffffff; border: 1px solid #e3e0f8; border-radius: 999px; padding: 7px 12px; font-size: 13px">Sakura</span><span style="background: #ffffff; border: 1px solid #e3e0f8; border-radius: 999px; padding: 7px 12px; font-size: 13px">Circuit</span>
       </div>
     </div>
     <div style="display: flex; flex-direction: column; gap: 14px">
@@ -187,31 +193,31 @@ details summary{list-style-position:outside}
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px">
       <div style="background: #ffffff; border: 1px solid #e3e0f8; border-radius: 24px; padding: 22px; display: flex; flex-direction: column; gap: 10px">
         <img src="img/alien3.webp" alt="" loading="lazy" style="width: 72px; height: 72px; object-fit: contain">
-        <span style="font-size: 12px; font-weight: 600; color: #5b3df5">FROM LEVEL 60</span>
+        <span style="font-size: 12px; font-weight: 600; color: #5b3df5">FROM LEVEL 64</span>
         <h3 style="margin: 0; font-size: 19px">Alien visitors</h3>
         <p style="margin: 0; color: #4d5070; font-size: 14px; line-height: 1.5">Some bring gifts, some lend a hand, and some try to steal a line. Tap them before they fly away.</p>
       </div>
       <div style="background: #ffffff; border: 1px solid #e3e0f8; border-radius: 24px; padding: 22px; display: flex; flex-direction: column; gap: 10px">
         <img src="img/ev-blackhole.webp" alt="" loading="lazy" style="width: 72px; height: 72px; object-fit: contain">
-        <span style="font-size: 12px; font-weight: 600; color: #5b3df5">LEVEL 100</span>
+        <span style="font-size: 12px; font-weight: 600; color: #5b3df5">LEVEL 113</span>
         <h3 style="margin: 0; font-size: 19px">Black hole</h3>
         <p style="margin: 0; color: #4d5070; font-size: 14px; line-height: 1.5">It opens beside the core and swallows the free arrows in one long, satisfying pull.</p>
       </div>
       <div style="background: #ffffff; border: 1px solid #e3e0f8; border-radius: 24px; padding: 22px; display: flex; flex-direction: column; gap: 10px">
         <img src="img/ev-nebula.webp" alt="" loading="lazy" style="width: 72px; height: 72px; object-fit: contain">
-        <span style="font-size: 12px; font-weight: 600; color: #5b3df5">LEVEL 150</span>
+        <span style="font-size: 12px; font-weight: 600; color: #5b3df5">LEVEL 166</span>
         <h3 style="margin: 0; font-size: 19px">Nebula storm</h3>
         <p style="margin: 0; color: #4d5070; font-size: 14px; line-height: 1.5">A glowing cloud drifts past and lights up the way out.</p>
       </div>
       <div style="background: #12132a; color: #ffffff; border-radius: 24px; padding: 22px; display: flex; flex-direction: column; gap: 10px">
         <img src="img/ev-ufo2.webp" alt="" loading="lazy" style="width: 72px; height: 72px; object-fit: contain">
-        <span style="font-size: 12px; font-weight: 600; color: #b9a8ff">LEVEL 204</span>
+        <span style="font-size: 12px; font-weight: 600; color: #b9a8ff">LEVEL 213</span>
         <h3 style="margin: 0; font-size: 19px">UFO battles</h3>
         <p style="margin: 0; opacity: 0.8; font-size: 14px; line-height: 1.5">A mothership freezes your arrows. Clear the marked lines to break its shields before it wins.</p>
       </div>
       <div style="background: repeating-linear-gradient(135deg, #ffffff 0 14px, #f1eeff 14px 28px); border: 1px dashed #c9c0fb; border-radius: 24px; padding: 22px; display: flex; flex-direction: column; gap: 10px; justify-content: center; align-items: flex-start">
         <span style="width: 72px; height: 72px; border-radius: 50%; background: #ffffff; border: 1px solid #e3e0f8; display: flex; align-items: center; justify-content: center; font-family: 'Plus Jakarta Sans', Inter, sans-serif; font-size: 30px; font-weight: 800; color: #6d4dff">?</span>
-        <span style="font-size: 12px; font-weight: 600; color: #5b3df5">LEVEL 250 AND BEYOND</span>
+        <span style="font-size: 12px; font-weight: 600; color: #5b3df5">LATER LEVELS</span>
         <h3 style="margin: 0; font-size: 19px">More to discover</h3>
         <p style="margin: 0; color: #4d5070; font-size: 14px; line-height: 1.5">Wormholes, waves, cosmic storms and more. We won't spoil them here.</p>
       </div>
@@ -219,8 +225,43 @@ details summary{list-style-position:outside}
   </div>
 </section>
 
-<!-- ============ HOW TO PLAY ============ -->
-<section id="how" style="padding: 96px 24px">
+<!-- ============ TRAILER ============ -->
+<section id="trailer" style="padding: 96px 24px 40px">
+  <div style="max-width: 1000px; margin: 0 auto">
+    <div style="text-align: center; max-width: 720px; margin: 0 auto 36px">
+      <p style="margin: 0 0 12px; color: #5b3df5; font-weight: 600; font-size: 14px; letter-spacing: 0.4px; text-transform: uppercase">Watch it in action</p>
+      <h2 style="margin: 0; font-family: 'Plus Jakarta Sans', Inter, sans-serif; font-size: clamp(32px, 4vw, 52px); line-height: 1.08; letter-spacing: -1.2px">36 seconds of Planet Arrow</h2>
+    </div>
+    <div style="position: relative; aspect-ratio: 16 / 9; border-radius: 28px; overflow: hidden; background: #0e0f19; box-shadow: 0 40px 80px rgba(30,20,110,0.25)">
+      <iframe src="https://www.youtube-nocookie.com/embed/urvZtuU74Uw?rel=0" title="Planet Arrow trailer" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FEATURE GALLERY ============ -->
+<section id="gallery" style="padding: 56px 0 96px">
+  <div style="max-width: 1200px; margin: 0 auto; padding: 0 24px">
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px; margin-bottom: 32px">
+      <div style="max-width: 600px">
+        <p style="margin: 0 0 12px; color: #5b3df5; font-weight: 600; font-size: 14px; letter-spacing: 0.4px; text-transform: uppercase">Features</p>
+        <h2 style="margin: 0; font-family: 'Plus Jakarta Sans', Inter, sans-serif; font-size: clamp(32px, 4vw, 52px); line-height: 1.08; letter-spacing: -1.2px">Everything inside the game</h2>
+      </div>
+      <p style="margin: 0; color: #4d5070; max-width: 380px; line-height: 1.55">Every picture shows the real game, played on a phone.</p>
+    </div>
+    <div class="gallery" style="display: flex; gap: 22px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 6px 4px 26px; -webkit-overflow-scrolling: touch">
+      <figure style="margin: 0; flex: 0 0 auto; width: 240px; scroll-snap-align: start; display: flex; flex-direction: column; gap: 12px"><img src="img/f-free.webp" alt="Free every arrow" loading="lazy" width="540" height="960" style="width: 240px; height: auto; border-radius: 22px; box-shadow: 0 18px 40px rgba(30,20,110,0.22)"><figcaption><b style="display: block; font-size: 16px">Free every arrow</b><span style="color: #4d5070; font-size: 14px; line-height: 1.5">Tap an arrow and it slides out, if nothing is in the way.</span></figcaption></figure>
+      <figure style="margin: 0; flex: 0 0 auto; width: 240px; scroll-snap-align: start; display: flex; flex-direction: column; gap: 12px"><img src="img/f-powers.webp" alt="Strike back" loading="lazy" width="540" height="960" style="width: 240px; height: auto; border-radius: 22px; box-shadow: 0 18px 40px rgba(30,20,110,0.22)"><figcaption><b style="display: block; font-size: 16px">Strike back</b><span style="color: #4d5070; font-size: 14px; line-height: 1.5">Starships, meteors and asteroids clear lines for you.</span></figcaption></figure>
+      <figure style="margin: 0; flex: 0 0 auto; width: 240px; scroll-snap-align: start; display: flex; flex-direction: column; gap: 12px"><img src="img/f-blackhole.webp" alt="Black holes" loading="lazy" width="540" height="960" style="width: 240px; height: auto; border-radius: 22px; box-shadow: 0 18px 40px rgba(30,20,110,0.22)"><figcaption><b style="display: block; font-size: 16px">Black holes</b><span style="color: #4d5070; font-size: 14px; line-height: 1.5">One opens in the core and swallows every arrow left.</span></figcaption></figure>
+      <figure style="margin: 0; flex: 0 0 auto; width: 240px; scroll-snap-align: start; display: flex; flex-direction: column; gap: 12px"><img src="img/f-ufo.webp" alt="UFO attack" loading="lazy" width="540" height="960" style="width: 240px; height: auto; border-radius: 22px; box-shadow: 0 18px 40px rgba(30,20,110,0.22)"><figcaption><b style="display: block; font-size: 16px">UFO attack</b><span style="color: #4d5070; font-size: 14px; line-height: 1.5">Break the mothership's shields before it wins.</span></figcaption></figure>
+      <figure style="margin: 0; flex: 0 0 auto; width: 240px; scroll-snap-align: start; display: flex; flex-direction: column; gap: 12px"><img src="img/f-touch.webp" alt="Power touch" loading="lazy" width="540" height="960" style="width: 240px; height: auto; border-radius: 22px; box-shadow: 0 18px 40px rgba(30,20,110,0.22)"><figcaption><b style="display: block; font-size: 16px">Power touch</b><span style="color: #4d5070; font-size: 14px; line-height: 1.5">Fire, lightning and rainbow lines burn a path out.</span></figcaption></figure>
+      <figure style="margin: 0; flex: 0 0 auto; width: 240px; scroll-snap-align: start; display: flex; flex-direction: column; gap: 12px"><img src="img/f-clean.webp" alt="Clean and calm" loading="lazy" width="540" height="960" style="width: 240px; height: auto; border-radius: 22px; box-shadow: 0 18px 40px rgba(30,20,110,0.22)"><figcaption><b style="display: block; font-size: 16px">Clean and calm</b><span style="color: #4d5070; font-size: 14px; line-height: 1.5">A pure, quiet puzzle when you just want to think.</span></figcaption></figure>
+      <figure style="margin: 0; flex: 0 0 auto; width: 240px; scroll-snap-align: start; display: flex; flex-direction: column; gap: 12px"><img src="img/f-map.webp" alt="Thousands of levels" loading="lazy" width="540" height="960" style="width: 240px; height: auto; border-radius: 22px; box-shadow: 0 18px 40px rgba(30,20,110,0.22)"><figcaption><b style="display: block; font-size: 16px">Thousands of levels</b><span style="color: #4d5070; font-size: 14px; line-height: 1.5">A new world every few levels on the map.</span></figcaption></figure>
+      <figure style="margin: 0; flex: 0 0 auto; width: 240px; scroll-snap-align: start; display: flex; flex-direction: column; gap: 12px"><img src="img/f-styles.webp" alt="20+ core styles" loading="lazy" width="540" height="960" style="width: 240px; height: auto; border-radius: 22px; box-shadow: 0 18px 40px rgba(30,20,110,0.22)"><figcaption><b style="display: block; font-size: 16px">20+ core styles</b><span style="color: #4d5070; font-size: 14px; line-height: 1.5">Unlock them with coins you earn in the game.</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW TO PLAY ============ --><section id="how" style="padding: 96px 24px">
   <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
     <div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
       <div>
@@ -241,8 +282,8 @@ details summary{list-style-position:outside}
       </div>
     </div>
     <div style="flex: 1 1 420px; min-width: 0; display: flex; justify-content: center; gap: 20px; align-items: flex-start">
-      <div class="phone" style="width: 46%; max-width: 250px; border-radius: 38px; margin-top: 60px"><img src="img/alien.webp" alt="An alien visitor with a gift above the core" loading="lazy" style="border-radius: 30px"></div>
-      <div class="phone" style="width: 46%; max-width: 250px; border-radius: 38px"><img src="img/blackhole.webp" alt="The black hole event" loading="lazy" style="border-radius: 30px"></div>
+      <div class="phone" style="width: 46%; max-width: 250px; border-radius: 38px; margin-top: 60px"><img src="img/twists.webp" alt="Special arrows: bombs, ice, locks and keys" loading="lazy" style="border-radius: 30px"></div>
+      <div class="phone" style="width: 46%; max-width: 250px; border-radius: 38px"><img src="img/blackhole.webp" alt="A black hole swallowing the free arrows" loading="lazy" style="border-radius: 30px"></div>
     </div>
   </div>
 </section>
@@ -283,7 +324,7 @@ details summary{list-style-position:outside}
       <details style="border: 1px solid #e3e0f8; border-radius: 18px; padding: 18px 22px"><summary style="cursor: pointer; font-weight: 600; font-size: 17px">Do I need an account?</summary><p style="margin: 12px 0 0; color: #4d5070; line-height: 1.6">No. Your progress is saved on your phone. Sign in with Google or e-mail only if you want the leaderboard or to move your progress to another phone.</p></details>
       <details style="border: 1px solid #e3e0f8; border-radius: 18px; padding: 18px 22px"><summary style="cursor: pointer; font-weight: 600; font-size: 17px">How do I delete my account?</summary><p style="margin: 12px 0 0; color: #4d5070; line-height: 1.6">In the game: Settings → Account → Delete account. Or follow the steps on the <a href="delete-account.html">account deletion page</a>. Your account, cloud save and leaderboard entries are removed.</p></details>
       <details style="border: 1px solid #e3e0f8; border-radius: 18px; padding: 18px 22px"><summary style="cursor: pointer; font-weight: 600; font-size: 17px">Who is it for?</summary><p style="margin: 12px 0 0; color: #4d5070; line-height: 1.6">Teens and adults (13 and over) who enjoy calm puzzles. There is no violence and no chat with strangers.</p></details>
-      <details style="border: 1px solid #e3e0f8; border-radius: 18px; padding: 18px 22px"><summary style="cursor: pointer; font-weight: 600; font-size: 17px">When can I download it?</summary><p style="margin: 12px 0 0; color: #4d5070; line-height: 1.6">Planet Arrow is in testing now and now on Google Play soon.</p></details>
+      <details style="border: 1px solid #e3e0f8; border-radius: 18px; padding: 18px 22px"><summary style="cursor: pointer; font-weight: 600; font-size: 17px">Where can I download it?</summary><p style="margin: 12px 0 0; color: #4d5070; line-height: 1.6">Planet Arrow is free on <a href="https://play.google.com/store/apps/details?id=com.planetarrow.game" target="_blank" rel="noopener">Google Play</a> for Android 7 and newer.</p></details>
     </div>
   </div>
 </section>
@@ -304,6 +345,7 @@ details summary{list-style-position:outside}
       <a href="#features" style="color: #12132a; text-decoration: none">Features</a>
       <a href="#space" style="color: #12132a; text-decoration: none">Space surprises</a>
       <a href="#faq" style="color: #12132a; text-decoration: none">FAQ</a>
+      <a href="terms.html" style="color: #12132a; text-decoration: none">Terms of use</a>
       <a href="privacy.html" style="color: #12132a; text-decoration: none">Privacy policy</a>
       <a href="delete-account.html" style="color: #12132a; text-decoration: none">Delete account</a>
     </div>

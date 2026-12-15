@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="bn"><head><meta charset="utf-8">
+<link rel="canonical" href="https://shadinotatech.com/brightnook/privacy-bn">
+<link rel="alternate" hreflang="en" href="https://shadinotatech.com/brightnook/privacy">
+<meta name="robots" content="noindex, follow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Brightnook গোপনীয়তা নীতি</title>
+<style>
+:root{--bg:#f2f4f1;--card:#fff;--ink:#141f1a;--ink2:#56645d;--acc:#0f5b4a}
+@media (prefers-color-scheme:dark){:root{--bg:#0e1512;--card:#151e1a;--ink:#e6eee9;--ink2:#98aaa1;--acc:#5fc4a6}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 "Hind Siliguri","Noto Sans Bengali",system-ui,sans-serif}
+main{max-width:720px;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:28px;margin:0 0 4px;color:var(--acc)}h2{font-size:19px;margin:28px 0 6px}
+p,li{color:var(--ink)}small{color:var(--ink2)}a{color:var(--acc)}
+</style></head><body><main>
+<h1>Brightnook গোপনীয়তা নীতি</h1>
+<small>সর্বশেষ হালনাগাদ: ১৫ ডিসেম্বর ২০২৬ · <a href="privacy">Read in English</a></small>
+
+<p>Brightnook হলো Shadinota Tech-এর তৈরি একটা Firefox extension। অভিভাবক YouTube-এর শেখার চ্যানেল বেছে দেন, আর বাচ্চা একটা সহজ পাতায় শুধু সেই চ্যানেলগুলোর ভিডিও দেখে। সময়সীমা আর পুরস্কার অভিভাবক ঠিক করেন। এই নীতিতে বলা আছে আপনার তথ্যের কী হয়।</p>
+
+<h2>আমরা কোনো তথ্য নিই না</h2>
+<p>Brightnook-এ কোনো অ্যাকাউন্ট, লগইন, অ্যানালিটিক্স বা ট্র্যাকিং নেই। আপনার তথ্য পাওয়ার মতো কোনো সার্ভার আমাদের নেই, আর আপনি বা আপনার বাচ্চা extension-এ কী করছেন তা আমরা দেখতে পাই না। কোনো তথ্য বিক্রি বা কারও সঙ্গে ভাগ করি না, কারণ আমরা কিছুই পাই না।</p>
+
+<h2>কী জমা থাকে, কোথায়</h2>
+<p>সবকিছু জমা থাকে শুধু আপনার কম্পিউটারের Firefox-এর ভেতরে, extension-এর নিজের জায়গায়:</p>
+<ul>
+<li>আপনার বানানো বাচ্চাদের প্রোফাইল (ডাকনাম, ছবি আর তাদের নিয়ম),</li>
+<li>অনুমতি দেওয়া চ্যানেল, সেগুলোর নতুন ভিডিওর তালিকা, প্রিয় আর দেখা ভিডিওর ইতিহাস,</li>
+<li>প্রতিদিনের সময়, রিপোর্ট, কয়েন, তারা, দোকানের পুরস্কার আর অনুরোধ,</li>
+<li>অভিভাবকের PIN, যা নিজে কখনো জমা থাকে না; থাকে শুধু একমুখী hash (PBKDF2), যা থেকে PIN বের করা যায় না।</li>
+</ul>
+<p>extension সরিয়ে ফেললে Firefox এগুলো সব মুছে দেয়। ব্যাকআপ ফাইল তৈরি হয় শুধু আপনি ব্যাকআপ বোতাম চাপলে, আর সেটা আপনার বাছা জায়গায় সেভ হয়।</p>
+
+<h2>YouTube-এর সঙ্গে যোগাযোগ</h2>
+<p>ভিডিও দেখাতে extension শুধু YouTube-এর সঙ্গে যোগাযোগ করে, আমাদের সঙ্গে কখনো না:</p>
+<ul>
+<li>অনুমতি দেওয়া চ্যানেলগুলোর সবার জন্য খোলা ভিডিও-তালিকা (RSS feed) পড়ে, আর চ্যানেল যোগ করার সময় YouTube-এর সবার জন্য খোলা oEmbed সেবা ব্যবহার করে। এসব অনুরোধে থাকে শুধু চ্যানেল বা ভিডিওর ID।</li>
+<li>ভিডিওর ছোট ছবি আসে YouTube-এর ছবির সার্ভার (i.ytimg.com) থেকে।</li>
+<li>ভিডিও চলে YouTube-এর গোপনীয়তা-বাড়ানো প্লেয়ারে (youtube-nocookie.com)। YouTube-এর নিয়ম অনুযায়ী প্লেয়ার নিজেকে Brightnook বলে পরিচয় দেয়।</li>
+</ul>
+<p>YouTube (Google-এর একটা সেবা) এই অনুরোধগুলো সাধারণভাবেই পায়, যেমন আপনার IP ঠিকানা, আর সেগুলো <a href="https://policies.google.com/privacy?hl=bn">Google-এর গোপনীয়তা নীতি</a> অনুযায়ী সামলায়। YouTube ভিডিওর ভেতরে বিজ্ঞাপন দেখাতে পারে; Brightnook সেগুলো আটকায় বা বদলায় না, আর নিজে কোনো বিজ্ঞাপন দেখায় না।</p>
+
+<h2>YouTube ওয়েবসাইটের পাহারা</h2>
+<p>অভিভাবক পাহারা চালু রাখলে কোনো ট্যাবে youtube.com খুললে extension সেটাকে বাচ্চাদের পাতায় পাঠিয়ে দেয়, যদি না অভিভাবক PIN দিয়ে খুলে রাখেন। এর জন্য শুধু সেই মুহূর্তে YouTube ট্যাবের ঠিকানাটা দেখে। আপনার ব্রাউজিং ইতিহাস লেখে না, জমায় না, কোথাও পাঠায় না।</p>
+
+<h2>শিশুরা</h2>
+<p>Brightnook চালু আর পরিচালনা করেন অভিভাবক। এটা বাচ্চাদের কাছে কোনো ব্যক্তিগত তথ্য চায় না, আর বাচ্চাদের কোনো তথ্য কম্পিউটারের বাইরে যায় না। যুক্তরাষ্ট্রের COPPA এবং এ ধরনের আইনে যেমন বলা আছে, আমরা জেনেশুনে শিশুদের কোনো ব্যক্তিগত তথ্য নিই না; extension আমাদের কাছে কিছুই পাঠায় না।</p>
+
+<h2>আপনি নিজে যেসব লিংক চাপেন</h2>
+<p>অভিভাবকের অংশে Brightnook শেয়ার করা, আমাদের মতামত পাঠানো বা আমাদের ওয়েবসাইট খোলার বোতাম আছে। চাপলে শুধু তখনই আপনার নিজের ইমেইল অ্যাপ, WhatsApp, Facebook বা ব্রাউজার খোলে। সেখানে যা পাঠান তা ওই সেবাগুলোর নিজের নীতিতে চলে। বাচ্চাদের পাতায় এমন কোনো লিংক নেই।</p>
+
+<h2>অনুমতিগুলো কেন লাগে</h2>
+<ul>
+<li><b>Storage</b>: ওপরের তথ্যগুলো আপনার কম্পিউটারে সেভ করতে।</li>
+<li><b>Alarms</b>: দিনে কয়েকবার চ্যানেলগুলোর ভিডিও-তালিকা হালনাগাদ করতে।</li>
+<li><b>YouTube ঠিকানায় Tabs আর web request</b>: ওয়েবসাইটের পাহারা, অভিভাবকের চ্যানেল খোঁজা, আর প্লেয়ারের পরিচয় দেওয়ার জন্য।</li>
+</ul>
+
+<h2>পরিবর্তন</h2>
+<p>নীতি বদলালে এই পাতা আর ওপরের তারিখ হালনাগাদ করা হবে।</p>
+
+<h2>যোগাযোগ</h2>
+<p>Shadinota Tech, খুলনা, বাংলাদেশ। গোপনীয়তা নিয়ে প্রশ্ন: <a href="mailto:shadinotatech@gmail.com">shadinotatech@gmail.com</a></p>
+<p><small>Brightnook YouTube বা Google-এর তৈরি নয়, তাদের অনুমোদিত বা তাদের সঙ্গে যুক্তও নয়। YouTube হলো Google LLC-র ট্রেডমার্ক।</small></p>
+</main></body></html>

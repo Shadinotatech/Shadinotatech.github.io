@@ -437,7 +437,7 @@
     },
     {
       "n": 31,
-      "status": "todo",
+      "status": "published",
       "slug": "ngo-id-card",
       "primary": "ngo id card",
       "secondary": [
@@ -445,7 +445,8 @@
         "field staff id card"
       ],
       "intent": "how-to",
-      "angle": "Field staff verification, project/donor branding, volunteers vs staff."
+      "angle": "Field staff verification, project/donor branding, volunteers vs staff.",
+      "published": "2026-12-15"
     },
     {
       "n": 32,

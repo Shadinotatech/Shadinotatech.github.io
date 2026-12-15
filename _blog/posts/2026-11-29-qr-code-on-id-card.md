@@ -3,7 +3,7 @@ title: QR Code on ID Card: What to Encode, Size and Placement
 description: How to put a QR code on an ID card: what to encode (and never encode), exact size in mm and pixels at 300 DPI, QR vs barcode, verification and scan tests.
 slug: qr-code-on-id-card
 date: 2026-11-29
-updated: 2026-12-13
+updated: 2026-12-15
 category: Design
 keywords: qr code on id card, id card with qr code, barcode on id card, id card verification, qr code size on id card, qr code for staff attendance
 ---
@@ -36,7 +36,7 @@ These are the common choices, with the QR version (grid size) we got when encodi
 | Contact card (vCard) with name, email, company, title | 6–7 lines of text | 7 (45 × 45) | Sales staff, conference speakers | Medium: personal data is readable by anyone |
 | Full record (address, date of birth, guardian, blood group) | Many lines | Larger than 45 × 45 | Nothing. Do not do this | High: the card becomes a data leak |
 
-A bigger grid means smaller squares at the same printed width, and small squares are what make codes fail. For most organisations the answer is one of the first two rows: the student or staff ID for attendance, or a verification link for staff who visit clients, NGO field workers and security guards.
+A bigger grid means smaller squares at the same printed width, and small squares are what make codes fail. For most organisations the answer is one of the first two rows: the student or staff ID for attendance, or a verification link for staff who visit clients, [NGO field workers](/blog/ngo-id-card/) and security guards.
 
 ## How big should a QR code be on an ID card?
 

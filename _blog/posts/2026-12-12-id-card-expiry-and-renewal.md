@@ -3,6 +3,7 @@ title: ID Card Validity Date: How Long to Set It and How to Renew
 description: How to set an ID card validity date: recommended periods by card type, how to write the date, Excel formulas to track expiry and a simple renewal-day workflow.
 slug: id-card-expiry-and-renewal
 date: 2026-12-12
+updated: 2026-12-16
 category: Workflows
 keywords: id card validity date, id card expiry date, id card expiration date, id card renewal process, how long are employee id cards valid, valid until date on id card
 ---
@@ -179,7 +180,7 @@ A replacement card for a lost one should carry **the same validity date as the c
 
 Record the loss in your list (a "Replaced on" column is enough) and, if guards keep a printed list of valid ID numbers, mark the old card as cancelled. If your cards carry a QR code that opens a verification page, the old code should show as invalid; our article on [QR codes on ID cards](/blog/qr-code-on-id-card/) explains how that works.
 
-Most organisations charge a small replacement fee for lost cards, mainly to encourage care. Expiry renewals are normally free, because the organisation chose the date.
+Most organisations charge a small replacement fee for lost cards, mainly to encourage care; our [lost ID card replacement policy](/blog/lost-id-card-replacement-policy/) guide has a fee table and a copy-ready template. Expiry renewals are normally free, because the organisation chose the date.
 
 ## Doing it in CardCraft
 

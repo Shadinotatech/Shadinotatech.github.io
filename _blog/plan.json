@@ -450,7 +450,7 @@
     },
     {
       "n": 32,
-      "status": "todo",
+      "status": "published",
       "slug": "lost-id-card-replacement-policy",
       "primary": "lost id card",
       "secondary": [
@@ -458,7 +458,8 @@
         "duplicate id card"
       ],
       "intent": "how-to",
-      "angle": "Simple policy template, deactivation, reprint marking, fees."
+      "angle": "Simple policy template, deactivation, reprint marking, fees.",
+      "published": "2026-12-16"
     },
     {
       "n": 33,

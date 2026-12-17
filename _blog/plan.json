@@ -463,7 +463,7 @@
     },
     {
       "n": 33,
-      "status": "todo",
+      "status": "published",
       "slug": "digital-vs-printed-id-cards",
       "primary": "digital id card vs physical",
       "secondary": [
@@ -471,7 +471,8 @@
         "id card on phone"
       ],
       "intent": "comparison",
-      "angle": "When printed still wins (low connectivity, factories, schools), hybrid approach."
+      "angle": "When printed still wins (low connectivity, factories, schools), hybrid approach.",
+      "published": "2026-12-17"
     },
     {
       "n": 34,

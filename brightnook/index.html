@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="canonical" href="https://shadinotatech.com/brightnook/">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Brightnook – Safe Learning Videos for Kids on Firefox | Shadinota Tech</title>
+<meta name="description" content="A free Firefox add-on that gives children a calm video page with only the learning channels you choose, daily time limits, bedtime and a reward shop. No account, no tracking.">
+<link rel="icon" href="img/icon-512.png">
+<meta property="og:title" content="Brightnook – Safe learning videos for kids">
+<meta property="og:description" content="Only the channels you choose, daily time limits and rewards for learning. Free for Firefox. No account, no tracking.">
+<meta property="og:image" content="https://shadinotatech.com/brightnook/img/og.png">
+<meta property="og:url" content="https://shadinotatech.com/brightnook/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1d2b64">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Brightnook – Kids Learning Videos","applicationCategory":"BrowserApplication","operatingSystem":"Windows, macOS, Linux (Firefox)","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"downloadUrl":"https://addons.mozilla.org/firefox/addon/brightnook/","author":{"@type":"Organization","name":"Shadinota Tech","url":"https://shadinotatech.com"}}
+</script>
+<style>
+:root{--navy:#1d2b64;--ink:#17204a;--ink2:#545b7e;--orange:#f08a3a;--orange2:#d9711f;--teal:#2b8a7e;--sun:#ffcf3f;--cream:#fbf6ec;--line:#ece4d2;--card:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:hidden}
+a{color:var(--teal)}
+img{max-width:100%;display:block}
+h1,h2,h3,.brand{font-family:'Plus Jakarta Sans',Inter,sans-serif}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+/* nav */
+nav.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 0;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:800;font-size:21px;letter-spacing:-.3px}
+.brand img{width:40px;height:40px;border-radius:11px}
+.navlinks{display:flex;gap:4px;background:rgba(255,255,255,.75);border:1px solid var(--line);border-radius:999px;padding:5px}
+.navlinks a{padding:8px 15px;border-radius:999px;text-decoration:none;color:var(--ink);font-size:14px;font-weight:500}
+.navlinks a:hover{background:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;font-weight:700;border-radius:16px;min-height:48px;padding:12px 22px;font-size:15px;transition:transform .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn.main{background:var(--orange);color:#fff;box-shadow:0 4px 0 var(--orange2),0 14px 30px rgba(240,138,58,.3)}
+.btn.ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.btn.small{min-height:42px;padding:9px 18px;font-size:14px;border-radius:999px}
+.btn.dark{background:var(--navy);color:#fff}
+/* hero */
+.hero{background:radial-gradient(900px 500px at 50% -60px,#ffe9c9 0%,rgba(255,233,201,0) 70%),linear-gradient(180deg,#fff7ea 0%,var(--cream) 55%,#fff 100%);padding-bottom:40px}
+.hero-in{text-align:center;padding:48px 0 0;display:flex;flex-direction:column;align-items:center;gap:20px}
+.pill{display:inline-flex;align-items:center;gap:8px;background:var(--teal);color:#fff;font-size:13px;font-weight:600;padding:7px 14px;border-radius:999px}
+.hero h1{margin:0;font-weight:800;font-size:clamp(38px,6vw,70px);line-height:1.05;letter-spacing:-2px;max-width:900px}
+.hero h1 span{color:var(--orange)}
+.lead{margin:0;font-size:clamp(17px,1.6vw,20px);color:var(--ink2);max-width:660px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:4px}
+.fine{margin:0;font-size:13px;color:#6b7093}
+/* mock browser */
+.mock{max-width:1000px;margin:44px auto 0;background:#fff;border-radius:22px;box-shadow:0 40px 90px rgba(29,43,100,.22),0 0 0 1px rgba(29,43,100,.06);overflow:hidden;text-align:left}
+.bar{display:flex;align-items:center;gap:8px;padding:12px 16px;background:#f2efe8;border-bottom:1px solid var(--line)}
+.bar i{width:11px;height:11px;border-radius:50%;background:#e2d9c6}
+.bar .url{flex:1;margin-left:10px;background:#fff;border-radius:8px;padding:5px 12px;font-size:12px;color:#8a8fa8}
+.kp{display:grid;grid-template-columns:170px 1fr;min-height:430px}
+.kside{padding:16px 12px;border-right:1px solid #f1ece2;display:flex;flex-direction:column;gap:4px}
+.kside div{padding:9px 12px;border-radius:12px;font-size:14px;color:var(--ink);display:flex;gap:10px;align-items:center}
+.kside div.on{background:#f3f0ea;font-weight:700}
+.kmain{padding:14px 18px 20px}
+.khead{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.kh-logo{display:flex;align-items:center;gap:8px;font-family:'Plus Jakarta Sans';font-weight:800;color:var(--navy);font-size:18px}
+.kh-logo img{width:30px;height:30px;border-radius:8px}
+.ksearch{flex:1;border:1px solid #ddd8cc;border-radius:999px;padding:7px 14px;font-size:13px;color:#9a9fb6}
+.chip{background:#f3f0ea;border-radius:999px;padding:6px 12px;font-size:13px;font-weight:700;white-space:nowrap}
+.ring{display:flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:var(--navy);line-height:1.1}
+.ring b{width:26px;height:26px;border-radius:50%;border:4px solid var(--teal);border-right-color:#d6eee9}
+.cats{display:flex;gap:8px;margin-bottom:14px;overflow:hidden}
+.cats span{background:#f3f0ea;border-radius:10px;padding:6px 12px;font-size:13px;font-weight:600;white-space:nowrap}
+.cats span.on{background:var(--ink);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.v .th{aspect-ratio:16/9;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:44px;position:relative}
+.v .th em{position:absolute;right:8px;bottom:8px;background:rgba(0,0,0,.7);color:#fff;font-style:normal;font-size:11px;font-weight:700;padding:2px 6px;border-radius:6px}
+.v .th u{position:absolute;left:8px;top:8px;background:var(--sun);color:#5b3b00;text-decoration:none;font-size:11px;font-weight:800;padding:3px 8px;border-radius:999px}
+.v p{margin:8px 0 0;font-weight:700;font-size:14px;line-height:1.3}
+.v small{color:#8a8fa8;font-size:12px}
+/* sections */
+section.sec{padding:84px 0}
+.eyebrow{margin:0 0 8px;color:var(--orange);font-weight:700;font-size:14px;letter-spacing:.06em;text-transform:uppercase}
+.sec h2{margin:0;font-size:clamp(30px,4vw,46px);line-height:1.1;letter-spacing:-1px;font-weight:800}
+.sub{color:var(--ink2);font-size:18px;max-width:640px;margin:14px 0 0}
+.center{text-align:center}.center .sub{margin-left:auto;margin-right:auto}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.step{background:var(--cream);border-radius:24px;padding:28px}
+.step b{display:inline-flex;width:40px;height:40px;border-radius:12px;background:var(--navy);color:#fff;align-items:center;justify-content:center;font-family:'Plus Jakarta Sans';font-size:18px}
+.step h3{margin:16px 0 6px;font-size:20px}
+.step p{margin:0;color:var(--ink2)}
+.feats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:44px}
+.feat{border:1px solid var(--line);border-radius:22px;padding:24px;background:#fff}
+.feat .ic{width:46px;height:46px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:24px}
+.feat h3{margin:14px 0 6px;font-size:18px}
+.feat p{margin:0;color:var(--ink2);font-size:15px}
+.split{display:grid;grid-template-columns:1fr 1.25fr;gap:48px;align-items:center}
+.split.rev{grid-template-columns:1.25fr 1fr}
+.split.rev .txt{order:2}
+.shot{border-radius:18px;overflow:hidden;box-shadow:0 30px 70px rgba(29,43,100,.18),0 0 0 1px rgba(29,43,100,.06)}
+ul.ticks{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:10px}
+ul.ticks li{padding-left:30px;position:relative;color:var(--ink)}
+ul.ticks li:before{content:"";position:absolute;left:0;top:4px;width:18px;height:18px;border-radius:6px;background:var(--teal) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/12px no-repeat}
+.band{background:var(--navy);color:#fff;border-radius:32px;padding:56px;display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+.band h2{color:#fff}
+.band .sub{color:#c9cfe8}
+.band ul.ticks li{color:#e8ebf7}
+.promise{display:grid;gap:12px}
+.promise div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:14px 18px;display:flex;gap:12px;align-items:center;font-weight:600}
+.promise div span{font-size:22px}
+.faq{max-width:780px;margin:40px auto 0}
+.faq details{border-bottom:1px solid var(--line);padding:18px 4px}
+.faq summary{cursor:pointer;font-weight:700;font-size:17px}
+.faq details p{margin:10px 0 0;color:var(--ink2)}
+.final{background:linear-gradient(135deg,#fff3e1,#fde3c5);border-radius:32px;padding:56px 32px;text-align:center}
+footer{padding:48px 0 30px;text-align:center;font-size:14px;color:#6b7093}
+footer .links{display:flex;flex-wrap:wrap;gap:10px 26px;justify-content:center;margin-bottom:14px}
+footer .links a{color:var(--ink);text-decoration:none}
+footer .big{font-family:'Plus Jakarta Sans';font-weight:800;font-size:clamp(70px,15vw,210px);line-height:.8;letter-spacing:-.06em;color:#f6eedf;margin-top:26px;white-space:nowrap;overflow:hidden}
+@media (max-width:900px){
+  .steps,.feats{grid-template-columns:1fr 1fr}
+  .split,.split.rev,.band{grid-template-columns:1fr}
+  .split.rev .txt{order:0}
+  .band{padding:36px 24px}
+  .kp{grid-template-columns:minmax(0,1fr)}.kside{display:none}
+}
+@media (max-width:640px){
+  .navlinks{display:none}
+  nav.top{flex-wrap:nowrap}
+  .brand{font-size:19px}.brand img{width:34px;height:34px}
+  .btn.small{padding:8px 14px;font-size:13px;min-height:38px}
+  .pill{font-size:12px}
+  .steps,.feats{grid-template-columns:1fr}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .v .th{font-size:34px}.v p{font-size:13px}
+  .ksearch{min-width:0}
+  .grid .v:nth-child(n+5){display:none}
+  .khead .chip,.khead .ring{display:none}
+  section.sec{padding:60px 0}
+}
+</style>
+</head>
+<body>
+
+<!-- ============ HERO ============ -->
+<header class="hero">
+  <div class="wrap">
+    <nav class="top" aria-label="Main">
+      <a class="brand" href="#top"><img src="img/icon-512.png" alt="">Brightnook</a>
+      <div class="navlinks">
+        <a href="#how">How it works</a>
+        <a href="#features">Features</a>
+        <a href="#rewards">Rewards</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <a class="btn small dark" href="https://addons.mozilla.org/firefox/addon/brightnook/" target="_blank" rel="noopener">Add to Firefox</a>
+    </nav>
+
+    <div class="hero-in" id="top">
+      <span class="pill">Free · for Firefox on Windows, Mac and Linux</span>
+      <h1>Learning videos your kids love, <span>on your terms</span></h1>
+      <p class="lead">Brightnook gives children a calm video page with only the learning channels you choose. Set daily time limits and bedtime, and reward real learning with coins and stars.</p>
+      <div class="ctas">
+        <a class="btn main" href="https://addons.mozilla.org/firefox/addon/brightnook/" target="_blank" rel="noopener">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+          Add to Firefox, it's free</a>
+        <a class="btn ghost" href="#how">See how it works</a>
+      </div>
+      <p class="fine">No account · No tracking · English and Bangla</p>
+    </div>
+
+    <!-- illustration of the children's page -->
+    <div class="mock" role="img" aria-label="Illustration of the Brightnook children's page: a grid of learning videos, a time-left ring, stars and coins">
+      <div class="bar"><i></i><i></i><i></i><span class="url">Brightnook · Kids</span></div>
+      <div class="kp">
+        <div class="kside" aria-hidden="true">
+          <div class="on">🏠 Home</div><div>🛍️ Shop</div><div>❤️ My favourites</div><div>🏆 My badges</div><div>💡 Ask a grown-up</div>
+        </div>
+        <div class="kmain" aria-hidden="true">
+          <div class="khead">
+            <span class="kh-logo"><img src="img/icon-512.png" alt="">Brightnook</span>
+            <span class="ksearch">Search videos</span>
+            <span class="chip">⭐ 15</span><span class="chip">🪙 10</span>
+            <span class="ring"><b></b>45 min<br>left</span>
+          </div>
+          <div class="cats"><span class="on">All</span><span>Science</span><span>Space</span><span>Nature</span><span>Math</span><span>Art</span><span>Reading</span><span>Learn English</span></div>
+          <div class="grid">
+            <div class="v"><div class="th" style="background:linear-gradient(135deg,#ffd7a8,#f08a3a)">🌋<em>8:12</em></div><p>How do volcanoes work?</p><small>Science</small></div>
+            <div class="v"><div class="th" style="background:linear-gradient(135deg,#c9d8ff,#4a63d8)">🪐<u>🪙 2 coins</u><em>11:40</em></div><p>A tour of our solar system</p><small>Space</small></div>
+            <div class="v"><div class="th" style="background:linear-gradient(135deg,#c7f0e5,#2b8a7e)">🐢<em>6:05</em></div><p>Life in the ocean</p><small>Nature &amp; animals</small></div>
+            <div class="v"><div class="th" style="background:linear-gradient(135deg,#fff0b3,#f2b705)">🔢<em>4:30</em></div><p>Counting to 100 song</p><small>Math</small></div>
+            <div class="v"><div class="th" style="background:linear-gradient(135deg,#ffd0e0,#d14b7a)">🖍️<em>9:58</em></div><p>Draw a friendly owl</p><small>Art &amp; making</small></div>
+            <div class="v"><div class="th" style="background:linear-gradient(135deg,#e3d9ff,#7b5cd6)">🔤<em>5:21</em></div><p>Colours in English</p><small>Learn English</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- ============ HOW ============ -->
+<section class="sec" id="how">
+  <div class="wrap center">
+    <p class="eyebrow">How it works</p>
+    <h2>Ready in three minutes</h2>
+    <p class="sub">No sign-up and nothing to configure on YouTube. Everything happens inside Firefox.</p>
+    <div class="steps" style="text-align:left">
+      <div class="step"><b>1</b><h3>Add it to Firefox</h3><p>Install Brightnook from Firefox Add-ons. A short setup opens by itself.</p></div>
+      <div class="step"><b>2</b><h3>Pick a PIN and channels</h3><p>Choose a parent PIN, add your children and tick ready-made packs of hand-checked learning channels.</p></div>
+      <div class="step"><b>3</b><h3>Hand it over</h3><p>Open the children's page. They see only the channels you allowed, inside the limits you set.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FEATURES ============ -->
+<section class="sec" id="features" style="background:var(--cream)">
+  <div class="wrap center">
+    <p class="eyebrow">Features</p>
+    <h2>Everything a parent asked for</h2>
+    <p class="sub">Made for parents who want screen time to be learning time.</p>
+    <div class="feats" style="text-align:left">
+      <div class="feat"><div class="ic" style="background:#e3f3ef">📚</div><h3>Only channels you choose</h3><p>Science, maths, space, reading, art, languages and more, from a hand-checked list, or any channel you trust.</p></div>
+      <div class="feat"><div class="ic" style="background:#fff0dc">⏱️</div><h3>Daily time limits</h3><p>Minutes per child for every weekday, a friendly countdown, and eye-rest breaks.</p></div>
+      <div class="feat"><div class="ic" style="background:#e6e9fb">🌙</div><h3>Bedtime and quiet hours</h3><p>Videos stop at bedtime and outside the hours you allow, automatically.</p></div>
+      <div class="feat"><div class="ic" style="background:#fff7cc">🪙</div><h3>Coins, stars and prizes</h3><p>Children earn for watching what you mark and spend it in a reward shop you fill.</p></div>
+      <div class="feat"><div class="ic" style="background:#fde6ee">📊</div><h3>Clear reports</h3><p>What each child watched, by day, subject and channel. Download as a spreadsheet.</p></div>
+      <div class="feat"><div class="ic" style="background:#ece6ff">🔒</div><h3>YouTube stays locked</h3><p>Optional guard: youtube.com opens the children's page unless you unlock it with your PIN.</p></div>
+      <div class="feat"><div class="ic" style="background:#e3f3ef">👨‍👩‍👧</div><h3>Several children</h3><p>Each child gets a profile with their own age, languages, subjects and rules.</p></div>
+      <div class="feat"><div class="ic" style="background:#fff0dc">🗣️</div><h3>English and Bangla</h3><p>The whole app works in both languages, with Bangla and English learning channels.</p></div>
+      <div class="feat"><div class="ic" style="background:#e6e9fb">🔈</div><h3>Gentle on ears</h3><p>Set a volume cap per child. No Shorts unless you switch them on, no comments.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PARENT ============ -->
+<section class="sec">
+  <div class="wrap split">
+    <div class="txt">
+      <p class="eyebrow">For parents</p>
+      <h2>You see everything at a glance</h2>
+      <p class="sub">The parent area is behind your PIN. Check today's watching, give bonus minutes, answer your child's requests and change the rules in seconds.</p>
+      <ul class="ticks">
+        <li>Time watched and time left for each child</li>
+        <li>Children can ask for more time or a new topic</li>
+        <li>Block a single video or a whole channel</li>
+        <li>Steps to lock Firefox down so it can't be switched off</li>
+      </ul>
+    </div>
+    <div class="shot"><img src="img/parent-today.png" alt="Brightnook parent area: today's watching time, channels and requests" loading="lazy" width="1280" height="800"></div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0">
+  <div class="wrap split rev">
+    <div class="shot"><img src="img/parent-reports.png" alt="Brightnook reports: minutes per day, by subject and by channel" loading="lazy" width="1280" height="800"></div>
+    <div class="txt">
+      <p class="eyebrow">Reports</p>
+      <h2>Know what they actually learn</h2>
+      <p class="sub">See minutes per day, top subjects and the videos watched most. Spot a video you don't like? Hide it with one click.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ REWARDS ============ -->
+<section class="sec" id="rewards" style="background:var(--cream)">
+  <div class="wrap split">
+    <div class="txt">
+      <p class="eyebrow">Rewards</p>
+      <h2>Make learning feel like a game</h2>
+      <p class="sub">Mark a channel or a video as "earning", and children collect coins as they watch. Every 10 minutes of learning also gives a star, and you decide how many stars make a coin.</p>
+      <ul class="ticks">
+        <li>Your own prizes: a treat, a park visit, or 20 extra minutes</li>
+        <li>Coins are only taken when you hand the prize over</li>
+        <li>Daily caps so nobody binge-watches for coins</li>
+      </ul>
+    </div>
+    <div style="display:grid;gap:18px">
+      <div class="shot"><img src="img/kids-stars.png" alt="Children's shop: changing 14 stars into 6 coins" loading="lazy" width="1280" height="800"></div>
+      <div class="shot"><img src="img/parent-shop.png" alt="Parent reward shop: prizes, coins and requests to give" loading="lazy" width="1280" height="800"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRIVACY ============ -->
+<section class="sec" id="privacy">
+  <div class="wrap">
+    <div class="band">
+      <div>
+        <p class="eyebrow" style="color:var(--sun)">Private by design</p>
+        <h2>Your family's data stays at home</h2>
+        <p class="sub">Brightnook has no servers and no accounts. Everything is saved only inside your Firefox, and we never see what your children watch.</p>
+        <ul class="ticks">
+          <li>No sign-up, no analytics, no ads from us</li>
+          <li>Videos play in YouTube's privacy-enhanced player</li>
+          <li>Your PIN is stored only as a one-way hash</li>
+        </ul>
+        <p style="margin:22px 0 0"><a href="privacy" style="color:var(--sun);font-weight:700">Read the privacy policy →</a></p>
+      </div>
+      <div class="promise">
+        <div><span>🏠</span>Saved only on your computer</div>
+        <div><span>🙅</span>Nothing collected about children</div>
+        <div><span>🔑</span>Parent area protected by your PIN</div>
+        <div><span>🧾</span>Approved on Firefox Add-ons</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="sec" id="faq" style="padding-top:20px">
+  <div class="wrap center">
+    <p class="eyebrow">FAQ</p>
+    <h2>Questions parents ask</h2>
+  </div>
+  <div class="wrap faq">
+    <details open><summary>Is Brightnook really free?</summary><p>Yes. Brightnook is free, with no account and no in-app purchases.</p></details>
+    <details><summary>Which browsers does it work on?</summary><p>Firefox on Windows, Mac and Linux. It is not available for Chrome, Edge or phones yet.</p></details>
+    <details><summary>Does it block YouTube's ads?</summary><p>No. Videos play in YouTube's own player, and any ads YouTube shows are left as they are. Brightnook itself shows no ads.</p></details>
+    <details><summary>Can my child just turn it off?</summary><p>The parent area is behind a PIN, and the YouTube guard sends youtube.com to the children's page. The settings page also shows how to lock Firefox so the add-on cannot be removed and private windows cannot be opened.</p></details>
+    <details><summary>Which channels can I add?</summary><p>Start with ready-made packs of hand-checked learning channels in English and Bangla, or add any YouTube channel or playlist you trust. The parent area has a channel finder too.</p></details>
+    <details><summary>Is Brightnook made by YouTube?</summary><p>No. Brightnook is an independent product by Shadinota Tech. It is not made, endorsed or approved by YouTube or Google.</p></details>
+  </div>
+</section>
+
+<!-- ============ FINAL CTA ============ -->
+<section class="sec" style="padding-top:20px">
+  <div class="wrap">
+    <div class="final">
+      <img src="img/icon-512.png" alt="" width="84" height="84" style="margin:0 auto 18px;border-radius:22px">
+      <h2 style="margin:0;font-size:clamp(28px,4vw,42px);letter-spacing:-1px">Give screen time a brighter purpose</h2>
+      <p class="sub" style="margin:12px auto 26px">Free for Firefox. Set up in three minutes.</p>
+      <a class="btn main" href="https://addons.mozilla.org/firefox/addon/brightnook/" target="_blank" rel="noopener">Add to Firefox, it's free</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="links">
+      <a href="#how">How it works</a><a href="#features">Features</a><a href="#faq">FAQ</a>
+      <a href="privacy">Privacy policy</a><a href="privacy-bn">গোপনীয়তা নীতি</a>
+      <a href="https://addons.mozilla.org/firefox/addon/brightnook/" target="_blank" rel="noopener">Firefox Add-ons</a>
+    </div>
+    <p style="margin:0">© 2026 <a href="/">Shadinota Tech</a>, Khulna, Bangladesh · <a href="mailto:shadinotatech@gmail.com">shadinotatech@gmail.com</a></p>
+    <p style="margin:8px 0 0;font-size:12px">Brightnook is not made, endorsed or approved by YouTube or Google. YouTube is a trademark of Google LLC. Firefox is a trademark of the Mozilla Foundation.</p>
+    <div class="big" aria-hidden="true">brightnook</div>
+  </div>
+</footer>
+
+</body>
+</html>

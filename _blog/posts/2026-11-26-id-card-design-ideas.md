@@ -3,7 +3,7 @@ title: ID Card Design Ideas: 8 Layouts and Colour Pairs That Work
 description: Practical ID card design ideas: 8 layouts with exact mm sizes, colour combinations with tested contrast ratios, background rules and a print-ready checklist.
 slug: id-card-design-ideas
 date: 2026-11-26
-updated: 2026-12-03
+updated: 2026-12-18
 category: Design
 keywords: id card design ideas, id card color combination, modern id card design, id card background, id card layout, id card colour scheme
 ---
@@ -230,7 +230,7 @@ What dates a card quickly: clip-art borders, Comic Sans or script fonts for name
 7. **Print one test sheet** at 100% scale on the paper or PVC you will actually use, cut it and check it at arm's length and in the holder.
 8. **Only then print the whole batch.**
 
-If you would rather start from a finished design, [CardCraft](/cardcraft/) includes 185 templates and 24 colour schemes, covering classic, corporate, modern and creative styles plus colourful art backgrounds, and every design works in portrait and landscape. You can move, resize or hide any part, then print A4 sheets with cut marks.
+If you would rather start from a finished design, first run it through our [12-point check for choosing an ID card template](/blog/id-card-templates-what-makes-a-good-one/). [CardCraft](/cardcraft/) includes 185 templates and 24 colour schemes, covering classic, corporate, modern and creative styles plus colourful art backgrounds, and every design works in portrait and landscape. You can move, resize or hide any part, then print A4 sheets with cut marks.
 
 ## Checklist before you approve an ID card design
 

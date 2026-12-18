@@ -476,7 +476,7 @@
     },
     {
       "n": 34,
-      "status": "todo",
+      "status": "published",
       "slug": "id-card-templates-what-makes-a-good-one",
       "primary": "id card template",
       "secondary": [
@@ -484,7 +484,8 @@
         "editable id card template"
       ],
       "intent": "commercial/inspiration",
-      "angle": "Checklist to judge a template (safe zones, field flexibility, both orientations), mistakes."
+      "angle": "Checklist to judge a template (safe zones, field flexibility, both orientations), mistakes.",
+      "published": "2026-12-18"
     },
     {
       "n": 35,

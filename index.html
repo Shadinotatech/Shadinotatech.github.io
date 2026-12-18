@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@500;600;700;800&family=Hind+Siliguri:wght@500;600&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Organization","name":"Shadinota Tech","url":"https://shadinotatech.com/","logo":"https://shadinotatech.com/assets/logo-white.png","email":"shadinotatech@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Khulna","addressCountry":"BD"},"sameAs":["https://play.google.com/store/apps/developer?id=Shadinotatech"]}
+{"@context":"https://schema.org","@type":"Organization","name":"Shadinota Tech","url":"https://shadinotatech.com/","logo":"https://shadinotatech.com/assets/logo-white.png","email":"shadinotatech@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Khulna","addressCountry":"BD"},"hasOfferCatalog":{"@type":"OfferCatalog","name":"Services","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Android app development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website development"}}]},"sameAs":["https://play.google.com/store/apps/developer?id=Shadinotatech"]}
 </script>
 <style>
 :root{
@@ -179,6 +179,26 @@ section.sec{padding:120px 0}
 .bcard h3{margin:8px 0 0;font-size:20px;line-height:1.25}
 @media (max-width:1000px){.bgrid{grid-template-columns:1fr}}
 
+/* services */
+.svc-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.svc{border:1px solid var(--line);border-radius:28px;padding:36px;background:linear-gradient(180deg,var(--card),var(--bg2));display:flex;flex-direction:column;gap:14px;position:relative;overflow:hidden;transition:border-color .3s}
+.svc:hover{border-color:var(--line2)}
+.svc:before{content:"";position:absolute;right:-80px;top:-80px;width:240px;height:240px;border-radius:50%;background:radial-gradient(circle,rgba(79,227,193,.14),transparent 70%);pointer-events:none}
+.svc:nth-child(2):before{background:radial-gradient(circle,rgba(139,156,255,.16),transparent 70%)}
+.svc-ic{width:52px;height:52px;border-radius:15px;display:grid;place-items:center;background:rgba(79,227,193,.1);border:1px solid rgba(79,227,193,.25);color:var(--acc)}
+.svc-ic svg{width:26px;height:26px}
+.svc h3{margin:6px 0 0;font-size:26px}.svc>p{margin:0;color:var(--muted)}
+.svc-list{list-style:none;padding:0;margin:6px 0 10px;display:grid;gap:10px}
+.svc-list li{display:flex;gap:10px;align-items:flex-start;font-size:15px;color:#d4d4d8}
+.svc-list svg{width:18px;height:18px;flex:none;margin-top:3px;color:var(--acc)}
+.svc .btn{align-self:flex-start;margin-top:auto}
+.svc-mini{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px}
+.mini{border:1px solid var(--line);border-radius:20px;padding:20px 22px;background:var(--card);display:flex;flex-direction:column;gap:6px}
+.mini b{font-size:17px}.mini span{color:var(--muted);font-size:14.5px}
+.svc-cta{margin-top:20px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;border:1px dashed var(--line2);border-radius:20px;padding:22px 26px}
+.svc-cta p{margin:0;color:var(--muted)}.svc-cta b{color:var(--fg)}
+@media (max-width:1000px){.svc-grid,.svc-mini{grid-template-columns:1fr}.svc{padding:28px 24px}}
+
 /* contact */
 .contact{border:1px solid var(--line);border-radius:40px;padding:clamp(40px,7vw,96px);text-align:center;position:relative;overflow:hidden;background:var(--card)}
 .contact:before{content:"";position:absolute;inset:-40% -10% auto;height:120%;background:radial-gradient(closest-side,rgba(79,227,193,.18),transparent);pointer-events:none}
@@ -234,7 +254,7 @@ footer{padding:64px 0 40px;margin-top:120px;border-top:1px solid var(--line)}
   <nav class="main wrap" aria-label="Main">
     <a class="brand" href="/"><img src="/assets/logo-white-256.webp" alt="" width="38" height="38">Shadinota Tech</a>
     <div class="links" id="links">
-      <a href="#apps">Apps</a><a href="#studio">Studio</a><a href="/blog/">Blog</a><a href="#contact">Contact</a>
+      <a href="#apps">Apps</a><a href="#services">Services</a><a href="/blog/">Blog</a><a href="#contact">Contact</a>
     </div>
     <a class="btn sm nav-cta" href="https://play.google.com/store/apps/developer?id=Shadinotatech" target="_blank" rel="noopener">
       <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 2.6v18.8c0 .4.4.6.7.4L21 12.4a.5.5 0 0 0 0-.8L4.7 2.2c-.3-.2-.7 0-.7.4Z"/></svg>All apps on Play</a>
@@ -253,7 +273,7 @@ footer{padding:64px 0 40px;margin-top:120px;border-top:1px solid var(--line)}
       <div class="cta rv">
         <a class="btn pri" href="#apps">Explore our apps
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        <a class="btn" href="#contact">Work with us</a>
+        <a class="btn" href="#services">Hire us for your app</a>
       </div>
       <div class="stats rv">
         <div class="stat"><div class="n">4</div><div class="l">Apps live</div></div>
@@ -439,6 +459,54 @@ footer{padding:64px 0 40px;margin-top:120px;border-top:1px solid var(--line)}
     </div>
   </section>
 
+  <!-- SERVICES -->
+  <section class="sec" id="services">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <div><p class="eyebrow">Services</p><h2 class="h">We can build yours too.</h2></div>
+        <p>The team behind our Google Play apps and this website builds Android apps and websites for schools, shops, offices and startups.</p>
+      </div>
+      <div class="svc-grid">
+        <article class="svc rv">
+          <div class="svc-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg></div>
+          <h3 class="h">Android app development</h3>
+          <p>From idea to Google Play: a fast, easy app your customers or staff will actually use.</p>
+          <ul class="svc-list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m5 12 5 5 9-10"/></svg>Native Android apps that work offline on budget phones</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m5 12 5 5 9-10"/></svg>English &amp; Bangla interface</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m5 12 5 5 9-10"/></svg>Ads, in-app purchases and subscriptions</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m5 12 5 5 9-10"/></svg>PDF, printing, camera and Excel/CSV features</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m5 12 5 5 9-10"/></svg>Google Play setup, store listing and launch</li>
+          </ul>
+          <a class="btn pri" href="mailto:shadinotatech@gmail.com?subject=App%20project%20enquiry&body=Hi%20Shadinota%20Tech%2C%0A%0AI%20want%20an%20app%20for%3A%20%0AWho%20will%20use%20it%3A%20%0AMain%20features%3A%20%0ATimeline%20%2F%20budget%3A%20%0A">Discuss an app</a>
+        </article>
+        <article class="svc rv">
+          <div class="svc-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2.5"/><path d="M2 9h20M6 6.5h.01M9 6.5h.01"/></svg></div>
+          <h3 class="h">Website development</h3>
+          <p>Fast, modern websites that look professional on every phone and are easy to find on Google.</p>
+          <ul class="svc-list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m5 12 5 5 9-10"/></svg>Business, school and portfolio websites</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m5 12 5 5 9-10"/></svg>Landing pages for apps and products</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m5 12 5 5 9-10"/></svg>SEO setup, Google Search Console and sitemap</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m5 12 5 5 9-10"/></svg>Domain, hosting and HTTPS on Cloudflare</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m5 12 5 5 9-10"/></svg>Blog, privacy policy and contact pages</li>
+          </ul>
+          <a class="btn pri" href="mailto:shadinotatech@gmail.com?subject=Website%20project%20enquiry&body=Hi%20Shadinota%20Tech%2C%0A%0AI%20need%20a%20website%20for%3A%20%0APages%20%2F%20features%3A%20%0ADo%20I%20have%20a%20domain%3F%20%0ATimeline%20%2F%20budget%3A%20%0A">Discuss a website</a>
+        </article>
+      </div>
+      <div class="svc-mini">
+        <div class="mini rv"><b class="h">UI/UX design</b><span>Clean screens and flows, designed before a line of code.</span></div>
+        <div class="mini rv"><b class="h">Play Store &amp; SEO growth</b><span>Listings, screenshots, keywords and helpful content.</span></div>
+        <div class="mini rv"><b class="h">Updates &amp; support</b><span>Bug fixes, new Android versions and new features after launch.</span></div>
+      </div>
+      <div class="svc-cta rv">
+        <p><b>Tell us what you need.</b> We will reply with a simple plan, a timeline and a free quote.</p>
+        <a class="btn" href="mailto:shadinotatech@gmail.com?subject=Project%20enquiry%20%E2%80%93%20free%20quote">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Get a free quote</a>
+      </div>
+    </div>
+  </section>
+
   <!-- STUDIO -->
   <section class="sec" id="studio">
     <div class="wrap">
@@ -500,7 +568,7 @@ footer{padding:64px 0 40px;margin-top:120px;border-top:1px solid var(--line)}
         <p>Simple Android apps for everyday work. Made with care in Khulna, Bangladesh.</p>
       </div>
       <div><h4>Apps</h4><a href="/cardcraft/">CardCraft</a><a href="https://play.google.com/store/apps/details?id=com.shadinota.smartid" target="_blank" rel="noopener">CardCraft on Play</a><a href="https://play.google.com/store/apps/details?id=com.shadinota.invoiceatlas" target="_blank" rel="noopener">InvoiceAtlas on Play</a><a href="/brightnook/">Brightnook for Firefox</a></div>
-      <div><h4>Resources</h4><a href="/blog/">Blog</a><a href="/blog/feed.xml">RSS feed</a></div>
+      <div><h4>Resources</h4><a href="#services">Services</a><a href="/blog/">Blog</a><a href="/blog/feed.xml">RSS feed</a></div>
       <div><h4>Legal</h4><a href="/privacy.html">CardCraft privacy</a><a href="/terms.html">CardCraft terms</a><a href="/invoiceatlas/privacy.html">InvoiceAtlas privacy</a><a href="/brightnook/privacy">Brightnook privacy</a></div>
       <div><h4>Contact</h4><a href="mailto:shadinotatech@gmail.com">Email us</a><a href="https://play.google.com/store/apps/developer?id=Shadinotatech" target="_blank" rel="noopener">Google Play</a></div>
     </div>

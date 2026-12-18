@@ -13,7 +13,7 @@ h1{font-size:28px;margin:0 0 4px;color:var(--acc)}h2{font-size:18px;margin:28px 
 p,li{color:var(--ink)}small{color:var(--ink2)}a{color:var(--acc)}
 </style></head><body><main>
 <h1>Brightnook Privacy Policy</h1>
-<small>Last updated: 15 December 2026 · <a href="privacy-bn">বাংলায় পড়ুন</a></small>
+<small>Last updated: 18 December 2026 · <a href="privacy-bn">বাংলায় পড়ুন</a></small>
 
 <p>Brightnook ("the extension") is a Firefox extension made by Shadinota Tech. It lets parents choose learning channels on YouTube and gives children a simple page where they can watch only those channels, with time limits and rewards set by the parent. This policy explains what happens to your information when you use it.</p>
 
@@ -21,7 +21,7 @@ p,li{color:var(--ink)}small{color:var(--ink2)}a{color:var(--acc)}
 <p>Brightnook has no account, no sign-in, no analytics and no tracking. We do not run a server that receives your data, and we cannot see anything you or your children do in the extension. We never sell or share any information, because we never receive any.</p>
 
 <h2>What is saved, and where</h2>
-<p>Everything is saved only inside your Firefox, in the extension's own storage on your computer. That includes:</p>
+<p>Everything is saved inside your Firefox, in the extension's own storage on your computer. That includes:</p>
 <ul>
 <li>the children's profiles you create (a nickname, a picture and their settings),</li>
 <li>the channels you allow, the list of recent videos from those channels, favourites and watch history,</li>
@@ -29,6 +29,9 @@ p,li{color:var(--ink)}small{color:var(--ink2)}a{color:var(--acc)}
 <li>your parent PIN, stored only as a salted one-way hash (PBKDF2), never as the PIN itself.</li>
 </ul>
 <p>If you remove the extension, Firefox deletes all of this. A backup file is created only when you press the backup button, and it is saved where you choose.</p>
+
+<h2>Firefox Sync (optional, off until you switch it on)</h2>
+<p>If a parent switches on "Same on every computer" in the settings, Brightnook keeps a copy of the children's profiles and rules, the allowed channels, the PIN hash, the prize shop, each child's coin and star totals and open prize requests in Firefox's sync storage. Firefox then carries it, encrypted, through <b>your own Firefox account</b> to your other computers signed in to that account. This is Mozilla's Firefox Sync service, handled under the <a href="https://www.mozilla.org/privacy/firefox/">Firefox Privacy Notice</a>; it never goes to us, and we cannot read it. Daily watch time, watch history and favourites are not synced. Switching it off stops sharing at once.</p>
 
 <h2>Connections to YouTube</h2>
 <p>To show videos, the extension connects only to YouTube, never to us:</p>
@@ -43,14 +46,14 @@ p,li{color:var(--ink)}small{color:var(--ink2)}a{color:var(--acc)}
 <p>If the parent turns on the guard, the extension checks whether a tab is opening youtube.com and sends it to the children's page instead, unless the parent has unlocked it with the PIN. It looks only at the web address of YouTube tabs at that moment. It does not record, store or send your browsing history.</p>
 
 <h2>Children</h2>
-<p>Brightnook is meant to be set up and managed by a parent or guardian. It does not ask children for any personal information, and no information about children ever leaves the computer. We do not knowingly collect personal information from children, as described in the US Children's Online Privacy Protection Act (COPPA) and similar laws, because the extension sends nothing to us at all.</p>
+<p>Brightnook is meant to be set up and managed by a parent or guardian. It does not ask children for any personal information, and no information about children is ever sent to us. Only if the parent switches on Firefox Sync does a copy travel, encrypted, to the parent's own other computers, as described above. We do not knowingly collect personal information from children, as described in the US Children's Online Privacy Protection Act (COPPA) and similar laws, because the extension sends nothing to us at all.</p>
 
 <h2>Links you choose to use</h2>
 <p>The parent area has buttons to share Brightnook, send us feedback or open our website. They open your own email app, WhatsApp, Facebook or browser, and only when you press them. Those services handle what you send under their own privacy policies. The children's page has no such links.</p>
 
 <h2>Permissions</h2>
 <ul>
-<li><b>Storage</b>: to save the settings and data listed above on your computer.</li>
+<li><b>Storage</b>: to save the settings and data listed above on your computer, and, only if you switch it on, in Firefox Sync.</li>
 <li><b>Alarms</b>: to refresh the channels' video lists a few times a day.</li>
 <li><b>Tabs and web requests on YouTube addresses</b>: for the website guard, the parent's channel finder, and so the embedded player can identify itself.</li>
 </ul>

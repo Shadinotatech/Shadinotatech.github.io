@@ -5,7 +5,7 @@
 <link rel="canonical" href="https://shadinotatech.com/brightnook/">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Brightnook – Safe Learning Videos for Kids on Firefox | Shadinota Tech</title>
-<meta name="description" content="A free Firefox add-on that gives children a calm video page with only the learning channels you choose, daily time limits, bedtime and a reward shop. No account, no tracking.">
+<meta name="description" content="A free Firefox add-on that gives children a calm video page with only the learning channels you choose, daily time limits, bedtime and a reward shop, the same on every computer at home. No account, no tracking.">
 <link rel="icon" href="img/icon-512.png">
 <meta property="og:title" content="Brightnook – Safe learning videos for kids">
 <meta property="og:description" content="Only the channels you choose, daily time limits and rewards for learning. Free for Firefox. No account, no tracking.">
@@ -44,6 +44,15 @@ nav.top{display:flex;align-items:center;justify-content:space-between;gap:16px;p
 /* hero */
 .hero{background:radial-gradient(900px 500px at 50% -60px,#ffe9c9 0%,rgba(255,233,201,0) 70%),linear-gradient(180deg,#fff7ea 0%,var(--cream) 55%,#fff 100%);padding-bottom:40px}
 .hero-in{text-align:center;padding:48px 0 0;display:flex;flex-direction:column;align-items:center;gap:20px}
+.newtag{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);color:var(--ink);font-size:13px;font-weight:600;padding:6px 14px 6px 6px;border-radius:999px;text-decoration:none}
+.newtag b{background:var(--orange);color:#fff;border-radius:999px;padding:3px 10px;font-size:12px}
+.newtag:hover{border-color:var(--orange)}
+.newgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px;text-align:left}
+.newcard{background:#fff;border-radius:24px;padding:26px;border:2px solid #ffd9b3;position:relative}
+.newcard .ic{width:50px;height:50px;border-radius:15px;display:flex;align-items:center;justify-content:center;font-size:26px;background:#fff0dc}
+.newcard h3{margin:14px 0 6px;font-size:19px}
+.newcard p{margin:0;color:var(--ink2);font-size:15px}
+.newcard .badge{position:absolute;top:18px;right:18px;background:var(--orange);color:#fff;font-size:11px;font-weight:700;padding:3px 9px;border-radius:999px;letter-spacing:.04em}
 .pill{display:inline-flex;align-items:center;gap:8px;background:var(--teal);color:#fff;font-size:13px;font-weight:600;padding:7px 14px;border-radius:999px}
 .hero h1{margin:0;font-weight:800;font-size:clamp(38px,6vw,70px);line-height:1.05;letter-spacing:-2px;max-width:900px}
 .hero h1 span{color:var(--orange)}
@@ -116,7 +125,7 @@ footer .links{display:flex;flex-wrap:wrap;gap:10px 26px;justify-content:center;m
 footer .links a{color:var(--ink);text-decoration:none}
 footer .big{font-family:'Plus Jakarta Sans';font-weight:800;font-size:clamp(70px,15vw,210px);line-height:.8;letter-spacing:-.06em;color:#f6eedf;margin-top:26px;white-space:nowrap;overflow:hidden}
 @media (max-width:900px){
-  .steps,.feats{grid-template-columns:1fr 1fr}
+  .steps,.feats,.newgrid{grid-template-columns:1fr 1fr}
   .split,.split.rev,.band{grid-template-columns:1fr}
   .split.rev .txt{order:0}
   .band{padding:36px 24px}
@@ -128,7 +137,7 @@ footer .big{font-family:'Plus Jakarta Sans';font-weight:800;font-size:clamp(70px
   .brand{font-size:19px}.brand img{width:34px;height:34px}
   .btn.small{padding:8px 14px;font-size:13px;min-height:38px}
   .pill{font-size:12px}
-  .steps,.feats{grid-template-columns:1fr}
+  .steps,.feats,.newgrid{grid-template-columns:1fr}
   .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
   .v .th{font-size:34px}.v p{font-size:13px}
   .ksearch{min-width:0}
@@ -156,6 +165,7 @@ footer .big{font-family:'Plus Jakarta Sans';font-weight:800;font-size:clamp(70px
     </nav>
 
     <div class="hero-in" id="top">
+      <a class="newtag" href="#new"><b>New</b>Version 1.4.2: same rules on every computer →</a>
       <span class="pill">Free · for Firefox on Windows, Mac and Linux</span>
       <h1>Learning videos your kids love, <span>on your terms</span></h1>
       <p class="lead">Brightnook gives children a calm video page with only the learning channels you choose. Set daily time limits and bedtime, and reward real learning with coins and stars.</p>
@@ -212,6 +222,20 @@ footer .big{font-family:'Plus Jakarta Sans';font-weight:800;font-size:clamp(70px
   </div>
 </section>
 
+<!-- ============ NEW IN 1.4.2 ============ -->
+<section class="sec" id="new" style="padding-top:0">
+  <div class="wrap center">
+    <p class="eyebrow">New in version 1.4.2</p>
+    <h2>Fresh this December</h2>
+    <p class="sub">Already using Brightnook? Firefox updates it for you, nothing to do.</p>
+    <div class="newgrid">
+      <div class="newcard"><span class="badge">NEW</span><div class="ic">💻</div><h3>Same on every computer</h3><p>Two computers at home? Switch on Firefox Sync and the children, rules, channels, PIN, prizes, coins and stars stay the same on both. Each computer still counts its own daily time.</p></div>
+      <div class="newcard"><span class="badge">NEW</span><div class="ic">⭐</div><h3>Stars turn into coins by themselves</h3><p>Choose automatic, and every set of stars becomes coins on its own. The star count keeps growing too, so children watch both their stars and coins go up.</p></div>
+      <div class="newcard"><span class="badge">NEW</span><div class="ic">🔐</div><h3>PIN every single time</h3><p>The lock button on the children's page always asks for your PIN, and opening the children's page locks the parent area at once.</p></div>
+    </div>
+  </div>
+</section>
+
 <!-- ============ FEATURES ============ -->
 <section class="sec" id="features" style="background:var(--cream)">
   <div class="wrap center">
@@ -225,7 +249,7 @@ footer .big{font-family:'Plus Jakarta Sans';font-weight:800;font-size:clamp(70px
       <div class="feat"><div class="ic" style="background:#fff7cc">🪙</div><h3>Coins, stars and prizes</h3><p>Children earn for watching what you mark and spend it in a reward shop you fill.</p></div>
       <div class="feat"><div class="ic" style="background:#fde6ee">📊</div><h3>Clear reports</h3><p>What each child watched, by day, subject and channel. Download as a spreadsheet.</p></div>
       <div class="feat"><div class="ic" style="background:#ece6ff">🔒</div><h3>YouTube stays locked</h3><p>Optional guard: youtube.com opens the children's page unless you unlock it with your PIN.</p></div>
-      <div class="feat"><div class="ic" style="background:#e3f3ef">👨‍👩‍👧</div><h3>Several children</h3><p>Each child gets a profile with their own age, languages, subjects and rules.</p></div>
+      <div class="feat"><div class="ic" style="background:#e3f3ef">👨‍👩‍👧</div><h3>Several children</h3><p>Each child gets a profile with their own age, languages, subjects and rules, on one computer or several.</p></div>
       <div class="feat"><div class="ic" style="background:#fff0dc">🗣️</div><h3>English and Bangla</h3><p>The whole app works in both languages, with Bangla and English learning channels.</p></div>
       <div class="feat"><div class="ic" style="background:#e6e9fb">🔈</div><h3>Gentle on ears</h3><p>Set a volume cap per child. No Shorts unless you switch them on, no comments.</p></div>
     </div>
@@ -243,6 +267,7 @@ footer .big{font-family:'Plus Jakarta Sans';font-weight:800;font-size:clamp(70px
         <li>Time watched and time left for each child</li>
         <li>Children can ask for more time or a new topic</li>
         <li>Block a single video or a whole channel</li>
+        <li>The children's lock button always asks for your PIN</li>
         <li>Steps to lock Firefox down so it can't be switched off</li>
       </ul>
     </div>
@@ -271,6 +296,7 @@ footer .big{font-family:'Plus Jakarta Sans';font-weight:800;font-size:clamp(70px
       <ul class="ticks">
         <li>Your own prizes: a treat, a park visit, or 20 extra minutes</li>
         <li>Coins are only taken when you hand the prize over</li>
+        <li>Stars can turn into coins by themselves, so both keep growing</li>
         <li>Daily caps so nobody binge-watches for coins</li>
       </ul>
     </div>
@@ -288,7 +314,7 @@ footer .big{font-family:'Plus Jakarta Sans';font-weight:800;font-size:clamp(70px
       <div>
         <p class="eyebrow" style="color:var(--sun)">Private by design</p>
         <h2>Your family's data stays at home</h2>
-        <p class="sub">Brightnook has no servers and no accounts. Everything is saved only inside your Firefox, and we never see what your children watch.</p>
+        <p class="sub">Brightnook has no servers and no accounts. Everything is saved inside your Firefox, and we never see what your children watch. If you switch on Firefox Sync, it travels encrypted through your own Firefox account to your other computers, never to us.</p>
         <ul class="ticks">
           <li>No sign-up, no analytics, no ads from us</li>
           <li>Videos play in YouTube's privacy-enhanced player</li>
@@ -297,7 +323,7 @@ footer .big{font-family:'Plus Jakarta Sans';font-weight:800;font-size:clamp(70px
         <p style="margin:22px 0 0"><a href="privacy" style="color:var(--sun);font-weight:700">Read the privacy policy →</a></p>
       </div>
       <div class="promise">
-        <div><span>🏠</span>Saved only on your computer</div>
+        <div><span>🏠</span>Saved on your own computers</div>
         <div><span>🙅</span>Nothing collected about children</div>
         <div><span>🔑</span>Parent area protected by your PIN</div>
         <div><span>🧾</span>Approved on Firefox Add-ons</div>
@@ -317,6 +343,7 @@ footer .big{font-family:'Plus Jakarta Sans';font-weight:800;font-size:clamp(70px
     <details><summary>Which browsers does it work on?</summary><p>Firefox on Windows, Mac and Linux. It is not available for Chrome, Edge or phones yet.</p></details>
     <details><summary>Does it block YouTube's ads?</summary><p>No. Videos play in YouTube's own player, and any ads YouTube shows are left as they are. Brightnook itself shows no ads.</p></details>
     <details><summary>Can my child just turn it off?</summary><p>The parent area is behind a PIN, and the YouTube guard sends youtube.com to the children's page. The settings page also shows how to lock Firefox so the add-on cannot be removed and private windows cannot be opened.</p></details>
+    <details><summary>We have two computers. Do I set everything up twice?</summary><p>No. Sign in to the same Firefox account on both, then switch on "Same on every computer" in Brightnook's settings. Children, rules, channels, PIN, prizes, coins and stars are shared through Firefox Sync. Daily watch time, history and favourites stay separate on each computer.</p></details>
     <details><summary>Which channels can I add?</summary><p>Start with ready-made packs of hand-checked learning channels in English and Bangla, or add any YouTube channel or playlist you trust. The parent area has a channel finder too.</p></details>
     <details><summary>Is Brightnook made by YouTube?</summary><p>No. Brightnook is an independent product by Shadinota Tech. It is not made, endorsed or approved by YouTube or Google.</p></details>
   </div>

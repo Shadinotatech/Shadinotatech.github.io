@@ -4,7 +4,7 @@ description: School ID card design for schools and madrasas: exact student field
 slug: school-id-card-design-guide
 date: 2026-11-19
 category: Design
-updated: 2026-12-14
+updated: 2026-12-19
 keywords: school id card design, student id card format, student id card template, madrasa id card, school id card back side, student id card fields
 ---
 
@@ -153,7 +153,7 @@ The same core layout works everywhere, with a few changes in the fields:
 | Validity | One school year | One school year | Two years (whole HSC cycle) or yearly | One academic year |
 | Extra | Pickup person list kept by the office, not printed | House colour optional | Library barcode | Bangla and English (sometimes Arabic) name |
 
-**Madrasa cards** need a little care with names and class labels. Alia madrasas use stages such as Ebtedayee, Dakhil and Alim; Qawmi madrasas often use the jamat name. Print the label the madrasa actually uses on its register, and if you add an Arabic name, test that the font joins letters correctly before printing a full batch. Photo backgrounds should be plain and light, the same as for any other card; follow the madrasa's own dress guidance for the photo.
+**Madrasa cards** need a little care with names and class labels. Alia madrasas use stages such as Ebtedayee, Dakhil and Alim; Qawmi madrasas often use the jamat name. Print the label the madrasa actually uses on its register, and if you add an Arabic name, test that the font joins letters correctly before printing a full batch. Photo backgrounds should be plain and light, the same as for any other card; follow the madrasa's own dress guidance for the photo. Our [madrasa ID card guide](/blog/madrasa-id-card/) has class label tables for Alia, Qawmi and Hifz sections, Arabic name tips and a residential-student layout.
 
 ## The yearly renewal workflow
 

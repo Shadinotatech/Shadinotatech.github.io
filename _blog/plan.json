@@ -489,15 +489,19 @@
     },
     {
       "n": 35,
-      "status": "todo",
+      "status": "published",
       "slug": "madrasa-id-card",
       "primary": "madrasa id card",
       "secondary": [
         "madrasa student id card",
-        "islamic school id card"
+        "madrasah id card",
+        "islamic school id card",
+        "qawmi madrasa id card",
+        "hifz student id card"
       ],
       "intent": "how-to",
-      "angle": "Fields (class/jamat, guardian), bilingual/Arabic names, modest photo guidance, low-cost printing."
+      "angle": "Fields (class/jamat, guardian), bilingual/Arabic names, modest photo guidance, low-cost printing.",
+      "published": "2026-12-19"
     }
   ]
 }

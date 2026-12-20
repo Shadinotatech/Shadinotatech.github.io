@@ -1,5 +1,5 @@
 {
-  "_about": "Keyword plan for the shadinotatech.com blog (CardCraft – ID Card Maker cluster). Research: 2026-11-15. Head terms like 'id card maker' are dominated by big tool pages (Canva, Fotor, Kittl, Pixlr), so the plan targets long-tail, practical 'how to' and spec queries where real product experience (A4 print sheets, 300 DPI, bulk Excel import, Bangladesh print market) gives an edge. Publish in order; set status to 'published' with the date and slug when done. Pillar = how-to-make-id-cards-on-your-phone; every cluster post links to the pillar and to 1-2 siblings.",
+  "_about": "Keyword plan for the shadinotatech.com blog (CardCraft – ID Card Maker cluster). Research: 2026-11-15. Head terms like 'id card maker' are dominated by big tool pages (Canva, Fotor, Kittl, Pixlr), so the plan targets long-tail, practical 'how to' and spec queries where real product experience (A4 print sheets, 300 DPI, bulk Excel import, Bangladesh print market) gives an edge. Publish in order; set status to 'published' with the date and slug when done. Pillar = how-to-make-id-cards-on-your-phone; every cluster post links to the pillar and to 1-2 siblings. Added posts 36-45 on 2026-12-20 (teacher, guard, volunteer, colour coding, temporary, contractor, intern, press, library, lamination).",
   "posts": [
     {
       "n": 1,
@@ -502,6 +502,149 @@
       "intent": "how-to",
       "angle": "Fields (class/jamat, guardian), bilingual/Arabic names, modest photo guidance, low-cost printing.",
       "published": "2026-12-19"
+    },
+    {
+      "n": 36,
+      "status": "published",
+      "slug": "teacher-id-card",
+      "primary": "teacher id card",
+      "secondary": [
+        "teacher id card design",
+        "school staff id card",
+        "faculty id card",
+        "teacher id card format",
+        "substitute teacher badge"
+      ],
+      "intent": "how-to",
+      "angle": "Staff fields, designation labels, role colours (teaching/support/temporary), substitutes and lost cards, A4 printing, Bangladesh school context.",
+      "published": "2026-12-20",
+      "keyword_research": "2026-12-20: Keyword Planner/Ahrefs/Trends not measured (no access to owner's computer in this cloud run); SERP checked via web search: top results are template galleries (template.net, Zazzle, Picsart), no field/role guide."
+    },
+    {
+      "n": 37,
+      "status": "todo",
+      "slug": "security-guard-id-card",
+      "primary": "security guard id card",
+      "secondary": [
+        "security guard badge",
+        "security company id card",
+        "guard id card design",
+        "security staff id card"
+      ],
+      "intent": "how-to",
+      "angle": "Fields for security firms and in-house guards, shift/post labels, high-visibility layout, licence number placement, night readability."
+    },
+    {
+      "n": 38,
+      "status": "todo",
+      "slug": "volunteer-id-card",
+      "primary": "volunteer id card",
+      "secondary": [
+        "volunteer badge",
+        "volunteer id card design",
+        "ngo volunteer card",
+        "event volunteer badge"
+      ],
+      "intent": "how-to",
+      "angle": "Temporary vs long-term volunteers, role colours, validity, emergency contact, bulk printing for drives and events."
+    },
+    {
+      "n": 39,
+      "status": "todo",
+      "slug": "id-card-color-coding",
+      "primary": "id card color coding",
+      "secondary": [
+        "color coded id badges",
+        "id badge colors meaning",
+        "access level colors",
+        "department color id card"
+      ],
+      "intent": "guide",
+      "angle": "Simple colour systems by role/department/access, colour-blind safe palettes, band + word rule, examples for schools, factories, hospitals."
+    },
+    {
+      "n": 40,
+      "status": "todo",
+      "slug": "temporary-id-card",
+      "primary": "temporary id card",
+      "secondary": [
+        "temporary employee id card",
+        "temporary badge",
+        "temporary staff pass",
+        "new joiner id card"
+      ],
+      "intent": "how-to",
+      "angle": "Day passes vs short-term cards, large end dates, numbering, issuing log, collecting back."
+    },
+    {
+      "n": 41,
+      "status": "todo",
+      "slug": "contractor-id-card",
+      "primary": "contractor id card",
+      "secondary": [
+        "contractor badge",
+        "vendor id card",
+        "third party staff id card",
+        "construction worker id card"
+      ],
+      "intent": "how-to",
+      "angle": "Fields for contractors/vendors, company vs agency name, site access dates, safety induction mark, factory/construction context."
+    },
+    {
+      "n": 42,
+      "status": "todo",
+      "slug": "intern-id-card",
+      "primary": "intern id card",
+      "secondary": [
+        "internship id card",
+        "intern badge",
+        "trainee id card",
+        "apprentice id card"
+      ],
+      "intent": "how-to",
+      "angle": "Intern-specific fields, supervisor name, internship dates, design differences from staff cards."
+    },
+    {
+      "n": 43,
+      "status": "todo",
+      "slug": "press-id-card",
+      "primary": "press id card",
+      "secondary": [
+        "media id card",
+        "journalist id card design",
+        "reporter id card",
+        "news agency id card"
+      ],
+      "intent": "how-to",
+      "angle": "A media house's own cards for its reporters: fields, designation, validity, verification QR; not government accreditation."
+    },
+    {
+      "n": 44,
+      "status": "todo",
+      "slug": "library-card-design",
+      "primary": "library card design",
+      "secondary": [
+        "library card template",
+        "library membership card",
+        "school library card",
+        "library card size"
+      ],
+      "intent": "how-to",
+      "angle": "Fields, barcode/QR member number, member categories, school vs public library, printing."
+    },
+    {
+      "n": 45,
+      "status": "todo",
+      "slug": "how-to-laminate-id-cards",
+      "primary": "how to laminate id card",
+      "secondary": [
+        "id card lamination",
+        "laminating pouch size for id card",
+        "laminate id card at home",
+        "hot vs cold lamination"
+      ],
+      "intent": "how-to",
+      "angle": "Pouch sizes (65×95 mm etc.), micron thickness, trimming margins, hot vs cold, BDT costs, common faults."
     }
   ]
 }

@@ -4,7 +4,7 @@ description: School ID card design for schools and madrasas: exact student field
 slug: school-id-card-design-guide
 date: 2026-11-19
 category: Design
-updated: 2026-12-19
+updated: 2026-12-20
 keywords: school id card design, student id card format, student id card template, madrasa id card, school id card back side, student id card fields
 ---
 
@@ -98,7 +98,7 @@ A few layout rules that work well with children's cards:
 
 ## What not to print on a student ID card
 
-Children's cards need stricter privacy than staff cards. A child might lose a card on the way home, and the finder could be anyone. The test for every field: if a stranger read this, would it help them find, follow or impersonate the child?
+Children's cards need stricter privacy than staff cards. A child might lose a card on the way home, and the finder could be anyone. The test for every field: if a stranger read this, would it help them find, follow or impersonate the child? (Staff cards follow different rules; our [teacher ID card guide](/blog/teacher-id-card/) covers designations, role colours and substitute cards.)
 
 | Do not print | Why | What to do instead |
 |---|---|---|

@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checkout (demo) — Loomhaus</title>
+<meta name="description" content="Demo checkout for the Loomhaus storefront. No payment is taken and nothing is sent. Built by Shadinota Tech.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f6f1e8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2325221e'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-family='Georgia,serif' font-size='20' fill='%23f6f1e8'%3EL%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/store.css">
+</head>
+<body>
+<div id="chrome-top"></div>
+<noscript><p class="noscript">This demo storefront needs JavaScript to show its products, cart and checkout.</p></noscript>
+
+<main id="main" class="wrap">
+  <p class="demo-banner" role="note"><strong>Demo — no payment is taken.</strong> This checkout is a front-end showcase: nothing you type leaves your browser, and no order is placed.</p>
+
+  <div id="co-empty" class="coll__empty" hidden>
+    <h1>Your bag is empty</h1>
+    <p>Add something to your bag to try the demo checkout.</p>
+    <a class="btn" href="collection.html">Shop all textiles</a>
+  </div>
+
+  <div class="co" id="co">
+    <form class="co__form" id="co-form" novalidate>
+      <nav class="crumbs" aria-label="Breadcrumb" style="padding-top:0"><ol><li><a href="index.html">Home</a></li><li><a href="collection.html">Shop</a></li><li aria-current="page">Checkout</li></ol></nav>
+      <h1 style="margin-top:10px">Checkout</h1>
+      <div class="err-summary" id="err-summary" role="alert" tabindex="-1" hidden></div>
+
+      <fieldset>
+        <legend>Contact</legend>
+        <div class="fields">
+          <div class="field">
+            <label for="f-email">Email</label>
+            <input type="email" id="f-email" name="email" autocomplete="email" required aria-describedby="f-email-err">
+            <p class="field__error" id="f-email-err"></p>
+          </div>
+          <div class="field">
+            <label for="f-phone">Phone <small>(optional, for delivery updates)</small></label>
+            <input type="tel" id="f-phone" name="phone" autocomplete="tel" aria-describedby="f-phone-err">
+            <p class="field__error" id="f-phone-err"></p>
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Shipping address</legend>
+        <div class="fields">
+          <div class="field field--half">
+            <label for="f-first">First name</label>
+            <input type="text" id="f-first" name="first" autocomplete="given-name" required aria-describedby="f-first-err">
+            <p class="field__error" id="f-first-err"></p>
+          </div>
+          <div class="field field--half">
+            <label for="f-last">Last name</label>
+            <input type="text" id="f-last" name="last" autocomplete="family-name" required aria-describedby="f-last-err">
+            <p class="field__error" id="f-last-err"></p>
+          </div>
+          <div class="field">
+            <label for="f-address">Address</label>
+            <input type="text" id="f-address" name="address" autocomplete="address-line1" required aria-describedby="f-address-err">
+            <p class="field__error" id="f-address-err"></p>
+          </div>
+          <div class="field">
+            <label for="f-address2">Apartment, suite <small>(optional)</small></label>
+            <input type="text" id="f-address2" name="address2" autocomplete="address-line2">
+          </div>
+          <div class="field field--half">
+            <label for="f-city">City</label>
+            <input type="text" id="f-city" name="city" autocomplete="address-level2" required aria-describedby="f-city-err">
+            <p class="field__error" id="f-city-err"></p>
+          </div>
+          <div class="field field--half">
+            <label for="f-zip">ZIP / postal code</label>
+            <input type="text" id="f-zip" name="zip" autocomplete="postal-code" required aria-describedby="f-zip-err">
+            <p class="field__error" id="f-zip-err"></p>
+          </div>
+          <div class="field">
+            <label for="f-country">Country</label>
+            <select id="f-country" name="country" autocomplete="country-name" required aria-describedby="f-country-err">
+              <option value="">Select a country</option>
+              <option>United States</option>
+              <option>Canada</option>
+              <option>United Kingdom</option>
+              <option>Australia</option>
+              <option>Germany</option>
+              <option>France</option>
+              <option>Netherlands</option>
+            </select>
+            <p class="field__error" id="f-country-err"></p>
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Delivery</legend>
+        <div>
+          <label class="radio-card"><input type="radio" name="method" value="standard" checked><span><b>Standard</b><small>3–5 working days</small></span><b id="ship-standard-price"></b></label>
+          <label class="radio-card"><input type="radio" name="method" value="express"><span><b>Express</b><small>1–2 working days</small></span><b id="ship-express-price"></b></label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Payment</legend>
+        <div class="pay-note"><strong>Demo — no payment is taken</strong>There are no card fields on purpose. In a live Shopify store this step hands over to Shopify Checkout.</div>
+      </fieldset>
+
+      <button type="submit" class="btn btn--block co__submit" id="co-submit">Place demo order</button>
+      <p class="demo-note">No payment is taken and no data is sent.</p>
+    </form>
+
+    <aside class="co__aside" aria-labelledby="sum-h">
+      <h2 id="sum-h">Order summary</h2>
+      <ul id="co-lines"></ul>
+      <dl class="sum" id="co-sum" aria-live="polite"></dl>
+      <p class="demo-note" id="co-code-note"></p>
+    </aside>
+  </div>
+
+  <section class="confirm" id="confirm" hidden aria-labelledby="confirm-h"></section>
+</main>
+
+<div id="chrome-bottom"></div>
+<script src="js/products.js"></script>
+<script src="js/art.js"></script>
+<script src="js/app.js"></script>
+<script src="js/checkout.js"></script>
+</body>
+</html>

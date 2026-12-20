@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, follow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Leadline · Lead &amp; client manager demo</title>
+<meta name="description" content="Leadline is a lightweight lead and client manager for small service businesses. A portfolio demo by Shadinota Tech that runs entirely in your browser.">
+<meta name="theme-color" content="#fafafa">
+<meta name="color-scheme" content="light dark">
+<script>
+  // Set the theme before first paint to avoid a flash.
+  (function () {
+    var t = null;
+    try { t = localStorage.getItem('leadline:theme'); } catch (e) {}
+    if (t !== 'light' && t !== 'dark') t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.dataset.theme = t;
+  })();
+</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23047857'/%3E%3Cpath d='M11 8v16h11' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<a class="skip" href="#view">Skip to content</a>
+<a class="banner" href="../../work/"><span><b>Demo</b> — data stays in your browser · <u>Built by Shadinota Tech</u></span></a>
+
+<div class="app">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#/dashboard" aria-label="Leadline home">
+      <svg width="24" height="24" viewBox="0 0 32 32" aria-hidden="true"><rect class="brand__mark" width="32" height="32" rx="8"/><path class="brand__cut" d="M11 8v16h11" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Leadline
+    </a>
+    <nav class="nav" id="nav" aria-label="Main"></nav>
+    <div class="sidebar__foot"><div class="me" id="me"></div></div>
+  </aside>
+  <div class="nav-backdrop" id="nav-backdrop"></div>
+
+  <div class="main" id="main">
+    <header class="topbar">
+      <button type="button" class="icon-btn" id="menu-btn" aria-label="Open navigation" aria-controls="sidebar" aria-expanded="false"></button>
+      <button type="button" class="search-trigger" id="search-btn" aria-label="Search or run a command" aria-keyshortcuts="Control+K Meta+K"><span>Search or jump to…</span><kbd><span data-kbd-mod>Ctrl</span> K</kbd></button>
+      <span class="topbar__spacer"></span>
+      <button type="button" class="icon-btn" id="theme-btn" aria-label="Toggle theme"></button>
+    </header>
+    <main id="view" tabindex="-1"></main>
+  </div>
+</div>
+
+<div class="toasts" id="toasts" aria-live="polite" aria-relevant="additions"></div>
+<noscript><p style="padding:24px">Leadline needs JavaScript to run.</p></noscript>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

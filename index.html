@@ -180,7 +180,7 @@ section.sec{padding:120px 0}
 @media (max-width:1000px){.bgrid{grid-template-columns:1fr}}
 
 /* services */
-.svc-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .svc{border:1px solid var(--line);border-radius:28px;padding:36px;background:linear-gradient(180deg,var(--card),var(--bg2));display:flex;flex-direction:column;gap:14px;position:relative;overflow:hidden;transition:border-color .3s}
 .svc:hover{border-color:var(--line2)}
 .svc:before{content:"";position:absolute;right:-80px;top:-80px;width:240px;height:240px;border-radius:50%;background:radial-gradient(circle,rgba(79,227,193,.14),transparent 70%);pointer-events:none}
@@ -193,7 +193,7 @@ section.sec{padding:120px 0}
 .svc-list svg{width:18px;height:18px;flex:none;margin-top:3px;color:var(--acc)}
 .svc .btn{align-self:flex-start;margin-top:auto}
 .svc-mini{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px}
-.mini{border:1px solid var(--line);border-radius:20px;padding:20px 22px;background:var(--card);display:flex;flex-direction:column;gap:6px}
+.mini{color:inherit;text-decoration:none;border:1px solid var(--line);border-radius:20px;padding:20px 22px;background:var(--card);display:flex;flex-direction:column;gap:6px}
 .mini b{font-size:17px}.mini span{color:var(--muted);font-size:14.5px}
 .svc-cta{margin-top:20px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;border:1px dashed var(--line2);border-radius:20px;padding:22px 26px}
 .svc-cta p{margin:0;color:var(--muted)}.svc-cta b{color:var(--fg)}
@@ -493,10 +493,23 @@ footer{padding:64px 0 40px;margin-top:120px;border-top:1px solid var(--line)}
           </ul>
           <a class="btn pri" href="mailto:shadinotatech@gmail.com?subject=Website%20project%20enquiry&body=Hi%20Shadinota%20Tech%2C%0A%0AI%20need%20a%20website%20for%3A%20%0APages%20%2F%20features%3A%20%0ADo%20I%20have%20a%20domain%3F%20%0ATimeline%20%2F%20budget%3A%20%0A">Discuss a website</a>
         </article>
+      <article class="svc rv">
+          <div class="svc-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></div>
+          <h3 class="h">Fix &amp; launch your AI-built app</h3>
+          <p>Built something with Claude, Cursor, Lovable or Bolt and it won't run or deploy? We get it working and live.</p>
+          <ul class="svc-list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m5 12 5 5 9-10"/></svg>Bug fixing and broken builds</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m5 12 5 5 9-10"/></svg>Database, sign-in and API keys set up safely</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m5 12 5 5 9-10"/></svg>Deploy to your own domain</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m5 12 5 5 9-10"/></svg>Publish Android apps on Google Play</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m5 12 5 5 9-10"/></svg>Clear notes on what was changed</li>
+          </ul>
+          <a class="btn pri" href="mailto:hello@shadinotatech.com?subject=Fix%20my%20AI-built%20app">Get it fixed</a>
+        </article>
       </div>
       <div class="svc-mini">
-        <div class="mini rv"><b class="h">UI/UX design</b><span>Clean screens and flows, designed before a line of code.</span></div>
-        <div class="mini rv"><b class="h">Play Store &amp; SEO growth</b><span>Listings, screenshots, keywords and helpful content.</span></div>
+        <a class="mini rv" href="https://designsraw.com/?ref=shadinotatech" target="_blank" rel="noopener"><b class="h">Logo &amp; brand design ↗</b><span>Logos, brand kits and social graphics by our design studio, DesignsRaw.</span></a>
+        <div class="mini rv"><b class="h">Google Play publishing</b><span>Your finished app set up, tested and published on Google Play.</span></div>
         <div class="mini rv"><b class="h">Updates &amp; support</b><span>Bug fixes, new Android versions and new features after launch.</span></div>
       </div>
       <div class="svc-cta rv">

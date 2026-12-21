@@ -3,6 +3,7 @@ title: Factory Worker ID Card: Format, Fields and Durable Printing
 description: Factory worker ID card guide: which fields to print, a garments card layout to scale, worker number sizes, durable printing and a workflow for new joiners and exits.
 slug: factory-worker-id-card
 date: 2026-11-30
+updated: 2026-12-21
 category: Industries
 keywords: factory worker id card, garments id card format, worker id card bangladesh, industrial id card, factory id card design, garment worker id card fields
 ---
@@ -117,7 +118,7 @@ A few rules make this layout work:
 | Probation or temporary | Orange | TEMPORARY | End of probation or contract |
 | Casual, contractor, security agency | Red | CONTRACTOR | Contract end date, printed on the card |
 
-Use the same colours on every unit and every year, and write the scheme on the guard post.
+Use the same colours on every unit and every year, and write the scheme on the guard post. If your factory employs its own guards, our [security guard ID card](/blog/security-guard-id-card/) guide covers their cards, night readability and what a guard card must not imitate.
 
 ## Worker numbers: make them readable and permanent
 

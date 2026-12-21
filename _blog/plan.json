@@ -522,7 +522,7 @@
     },
     {
       "n": 37,
-      "status": "todo",
+      "status": "published",
       "slug": "security-guard-id-card",
       "primary": "security guard id card",
       "secondary": [
@@ -532,7 +532,8 @@
         "security staff id card"
       ],
       "intent": "how-to",
-      "angle": "Fields for security firms and in-house guards, shift/post labels, high-visibility layout, licence number placement, night readability."
+      "angle": "Fields for security firms and in-house guards, shift/post labels, high-visibility layout, licence number placement, night readability.",
+      "published": "2026-12-21"
     },
     {
       "n": 38,

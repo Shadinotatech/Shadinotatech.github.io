@@ -3,6 +3,7 @@ title: NGO ID Card: Staff, Volunteer and Field Worker Card Guide
 description: How to design an NGO ID card for staff, volunteers and field workers: fields, colour codes, donor logos, a verification hotline, Bangla text and a print checklist.
 slug: ngo-id-card
 date: 2026-12-15
+updated: 2026-12-22
 category: Industries
 keywords: ngo id card, volunteer id card, field staff id card, ngo staff id card, ngo volunteer card, how to verify ngo worker
 ---
@@ -48,7 +49,7 @@ Decide the card types before you design anything. Most NGOs need four or five.
 
 The colours are only an example. What matters is that each type looks different from across a room, and that the label is a printed word, not just a colour, because colour-blind readers and faded prints both exist. For visitors, use a numbered pass system rather than a photo card; a simple paper pass and visitor log is enough.
 
-> **Tip:** Never let a volunteer card look like a staff card with a different word. Volunteers are usually not authorised to sign, collect documents or make promises on your behalf, and the people they meet should see that at a glance.
+> **Tip:** Never let a volunteer card look like a staff card with a different word. Volunteers are usually not authorised to sign, collect documents or make promises on your behalf, and the people they meet should see that at a glance. For event volunteers, role bands and printing a few hundred cards for a drive, see our [volunteer ID card guide](/blog/volunteer-id-card/).
 
 ## What should be on an NGO staff ID card?
 

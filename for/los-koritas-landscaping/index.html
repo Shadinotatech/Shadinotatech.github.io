@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Los Koritas Landscaping &amp; Lawn Care | Lawn Care in Ledbetter, KY</title>
+<meta name="description" content="Sample website made by Shadinota Tech for Los Koritas Landscaping &amp; Lawn Care.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,500..800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--a:#a3341f;--pine:#10281b;--moss:#2c5a35;--lime:#cdf24e;--bg:#eef3e2;--paper:#fbfdf5;--mut:#51644f;--line:#cfdabd;--d:'Bricolage Grotesque',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:'Figtree',system-ui,sans-serif;color:var(--pine);background:var(--bg);line-height:1.55;font-size:17px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+.w{max-width:1240px;margin:0 auto;padding:0 28px}
+h1,h2,h3{font-family:var(--d);font-stretch:82%;font-weight:800;letter-spacing:-.012em;line-height:1;text-wrap:balance}
+h2{font-size:clamp(38px,5.2vw,72px)}
+section{padding:104px 0}
+.sub{color:var(--mut);max-width:52ch;margin-top:18px;font-size:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;border-radius:12px;padding:15px 22px;font-weight:700;font-size:16px;white-space:nowrap;transition:transform .15s,background .15s}
+.btn:active{transform:scale(.97)}
+.lime{background:var(--lime);color:var(--pine)}.lime:hover{background:#dcff63}
+.glass{background:rgba(255,255,255,.14);color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.55)}.glass:hover{background:rgba(255,255,255,.24)}
+.ribbon{background:var(--lime);color:var(--pine);font-size:14px;font-weight:600;text-align:center;padding:8px 16px}
+
+/* hero */
+.hero{position:relative;min-height:min(900px,calc(100vh - 38px));display:flex;flex-direction:column;color:#fff;background:var(--pine) url('https://images.unsplash.com/photo-1738193830098-2d92352a1856?auto=format&fit=crop&w=2000&q=78') center 42%/cover;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(10,26,17,.72) 0,rgba(10,26,17,.12) 24%,rgba(10,26,17,.1) 38%,rgba(10,26,17,.86) 100%),linear-gradient(90deg,rgba(10,26,17,.55),transparent 62%)}
+header .w{display:flex;align-items:center;gap:28px;padding-top:22px;padding-bottom:22px}
+.logo{font-family:var(--d);font-stretch:85%;font-weight:800;font-size:22px;letter-spacing:-.02em;line-height:1.05;max-width:300px;text-wrap:balance}
+nav{margin-left:auto;display:flex;gap:28px;font-weight:600;font-size:16px}nav a{padding:6px 0;border-bottom:2px solid transparent}nav a:hover{border-color:var(--lime)}
+.hero .main{margin-top:auto;display:grid;grid-template-columns:1fr auto;gap:56px;align-items:end;padding-bottom:142px;width:100%}
+h1{font-size:clamp(52px,7.6vw,112px);line-height:.92;letter-spacing:-.018em}
+.hero p{font-size:20px;max-width:46ch;margin:22px 0 28px;color:#f0f6e6}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+/* yard sign */
+.sign{position:relative;width:330px;margin-bottom:6px;transform-origin:50% 130%;animation:plant .9s .25s both cubic-bezier(.2,1.3,.4,1)}
+@keyframes plant{from{transform:translateY(-60px) rotate(5deg);opacity:0}}
+.board{position:relative;z-index:1;background:var(--a);border:7px solid #fff;border-radius:10px;padding:26px 20px 22px;text-align:center;box-shadow:0 30px 50px -18px rgba(0,0,0,.6)}
+.board b{display:block;font-family:var(--d);font-stretch:78%;font-weight:800;font-size:32px;line-height:.98;letter-spacing:-.02em;text-wrap:balance}
+.board i{display:block;font-style:normal;font-weight:600;font-size:15px;margin:12px 0 14px;opacity:.95}
+.board a{display:block;background:#fff;color:var(--pine);border-radius:5px;font-family:var(--d);font-stretch:85%;font-weight:800;font-size:29px;letter-spacing:-.01em;padding:7px 4px}
+.sign::before,.sign::after{content:"";position:absolute;top:80%;height:120px;width:8px;background:linear-gradient(90deg,#fff,#aab3a5);border-radius:0 0 4px 4px}.sign::before{left:58px}.sign::after{right:58px}
+
+/* mow */
+.mow{padding:104px 0 0}
+.mowhead{display:flex;justify-content:space-between;align-items:end;gap:32px;flex-wrap:wrap;margin-bottom:34px}
+.meter{font-family:var(--d);font-weight:800;font-size:20px;display:flex;align-items:center;gap:16px}.meter button{background:none;border:0;border-bottom:2px solid var(--a);padding:2px 0;font-family:'Figtree';font-weight:700;font-size:16px}
+.field{position:relative;height:440px;overflow:hidden;cursor:none;touch-action:pan-y;background:#7fb33e}
+.field canvas{position:absolute;inset:0;width:100%;height:100%}
+.mower{position:absolute;left:0;top:0;width:104px;height:84px;margin:-42px 0 0 -52px;pointer-events:none;filter:drop-shadow(0 10px 8px rgba(0,0,0,.35))}
+.mower svg{width:100%;height:100%;display:block;transition:transform .2s}
+
+/* services */
+.serv{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:72px;align-items:start}
+.pic{position:sticky;top:28px;aspect-ratio:4/5;max-height:640px;width:100%;border-radius:20px;overflow:hidden;background:var(--moss)}
+.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity .5s,transform .9s}.pic img.on{opacity:1;transform:none}
+.pic small{position:absolute;left:16px;bottom:14px;background:rgba(10,26,17,.72);color:#fff;border-radius:8px;padding:5px 10px;font-size:13px}
+.rows{margin-top:36px;border-top:2px solid var(--pine)}
+.rowb{display:block;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:24px 0;transition:padding .25s}
+.rowb h3{font-size:clamp(26px,2.7vw,36px);display:flex;align-items:center;gap:16px}.rowb h3 svg{flex:none;color:var(--a)}
+.rowb p{color:var(--mut);max-width:50ch;padding:10px 0 0 42px}
+.rowb.on{padding-left:18px}.rowb.on h3{color:var(--a)}
+
+/* plan */
+.plan{background:var(--pine);color:#fff}
+.plan .sub{color:#c3d3bd}
+.pg{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:32px;margin-top:48px;align-items:stretch}
+.yard{border-radius:20px;overflow:hidden;background:#6fa63a;min-height:420px}.yard svg{display:block;width:100%;height:100%}
+.yard g,.yard rect,.yard path{transition:opacity .45s}
+#house{transition:transform .6s cubic-bezier(.3,1.2,.4,1);transform-origin:320px 215px}
+.stripes,.beds,.hedge{opacity:0}.leaves{opacity:1}.wild{opacity:1}
+.mowing .stripes,.bedson .beds,.hedgeon .hedge{opacity:1}.leafon .leaves,.mowing .wild,.hedgeon .rough,.bedson .weedy{opacity:0}
+.form{background:var(--paper);color:var(--pine);border-radius:20px;padding:30px;display:flex;flex-direction:column}
+.form h3{font-size:19px;letter-spacing:-.01em;font-stretch:92%;margin-bottom:11px}
+.seg{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;background:#e4ecd3;border-radius:12px;padding:4px;margin-bottom:24px}
+.seg button{border:0;background:none;border-radius:9px;padding:11px 4px;font-weight:600;font-size:15px;line-height:1.2}
+.seg button.on{background:var(--pine);color:#fff}
+.adds{display:grid;gap:8px;margin-bottom:22px}
+.adds label{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:12px;box-shadow:inset 0 0 0 1.5px var(--line);font-weight:600;font-size:16px;cursor:pointer}
+.adds label:has(:checked){box-shadow:inset 0 0 0 2px var(--a);background:color-mix(in srgb,var(--a) 8%,#fff)}
+.adds input{width:20px;height:20px;accent-color:var(--a)}.adds span{margin-left:auto;color:var(--mut);font-weight:500;font-size:15px}
+.tot{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-top:auto;padding-top:20px;border-top:2px solid var(--pine)}
+.tot b{display:block;font-family:var(--d);font-stretch:80%;font-weight:800;font-size:62px;line-height:.9;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.tot small{font-size:15px;color:var(--mut);display:block;min-height:23px}
+.abtn{background:var(--a);color:#fff}
+.note{font-size:14px;color:var(--mut);margin-top:14px}
+
+/* seasons */
+.months{display:grid;grid-template-columns:repeat(12,1fr);margin-top:44px;border-radius:14px;overflow:hidden}
+.months button{border:0;background:#dbe6c5;padding:20px 0;font-weight:700;font-size:16px;transition:background .3s,color .3s}
+.months button.in{background:var(--moss);color:#fff}.months button.now{box-shadow:inset 0 -6px 0 var(--lime)}
+.season{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:64px;margin-top:40px;align-items:start;min-height:150px}
+.season h3{font-size:clamp(34px,4vw,54px)}
+.season ul{list-style:none;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:14px 36px}
+.season li{padding-left:30px;position:relative;font-size:18px}.season li::before{content:"";position:absolute;left:2px;top:7px;width:14px;height:14px;border-radius:0 100% 0 100%;background:var(--a)}
+
+/* area */
+.area{padding-top:0}
+.ag{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:56px;align-items:center}
+.towns{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}.towns span{background:var(--paper);border-radius:10px;padding:10px 16px;font-weight:600;box-shadow:inset 0 0 0 1.5px var(--line)}
+.map{height:420px;border-radius:20px;overflow:hidden;background:#dbe6c5}.map iframe{width:100%;height:100%;border:0}
+
+.end{position:relative;color:#fff;padding:150px 0 220px;background:var(--pine) url('https://images.unsplash.com/photo-1558904541-efa843a96f01?auto=format&fit=crop&w=2000&q=75') center 70%/cover;isolation:isolate}
+.end::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(10,26,17,.72),rgba(10,26,17,.4))}
+.end h2{font-size:clamp(46px,7.4vw,104px);max-width:12ch}.end .cta{margin-top:34px}
+.end .foot{margin-top:70px;font-size:16px;display:flex;flex-wrap:wrap;gap:8px 28px;font-weight:600}
+
+/* welcome card */
+.demo{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:50;background:var(--paper);color:var(--pine);border-radius:16px;padding:14px 48px 14px 20px;width:min(920px,calc(100% - 24px));box-shadow:0 24px 60px -12px rgba(5,18,10,.6);display:grid;grid-template-columns:1fr auto;gap:4px 20px;align-items:center;animation:up .7s 1s both cubic-bezier(.2,.9,.3,1.1)}
+@keyframes up{from{transform:translate(-50%,150%)}}
+.demo b{display:block;font-size:17px;line-height:1.3}.demo span{font-size:15px;color:var(--mut)}.demo small{grid-column:1;font-size:13px;color:var(--mut)}.demo small a{font-weight:700;text-decoration:underline}
+.demo .btn{grid-row:1/3;grid-column:2;padding:13px 18px}.demo .x{position:absolute;right:8px;top:6px;width:34px;height:34px;border:0;background:none;font-size:24px;line-height:1;color:var(--mut)}
+.shot .demo,.shot .sign{animation:none}
+
+@media(max-width:940px){
+ nav{display:none}header .btn{margin-left:auto}
+ section{padding:76px 0}.mow{padding-top:76px}
+ .hero .main{grid-template-columns:1fr;gap:36px;padding-top:120px;padding-bottom:70px}.sign{width:min(300px,100%)}
+ .sign::before,.sign::after{height:74px}
+ .serv,.pg,.ag,.season{grid-template-columns:minmax(0,1fr);gap:32px}
+ .pic{position:relative;top:0;aspect-ratio:4/3}
+ .yard{min-height:0;aspect-ratio:640/430}.field{height:340px}
+}
+@media(max-width:620px){
+ .w{padding:0 18px}.logo{font-size:19px}header .btn{padding:12px 14px;font-size:15px}
+ .hero p{font-size:18px}.form{padding:20px}.months{grid-template-columns:repeat(6,1fr)}.season ul{grid-template-columns:1fr}
+ .rowb p{padding-left:0}.tot{flex-direction:column;align-items:stretch}.end{padding:100px 0 260px}
+ .demo{grid-template-columns:1fr;padding:14px 16px}.demo b{padding-right:28px}.demo span{display:none}.demo .btn{grid-row:auto;grid-column:1;margin-top:6px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="ribbon">Private preview made for <b>Los Koritas Landscaping &amp; Lawn Care</b>, Ledbetter, KY. December 22, 2026</div>
+
+<div class="hero">
+  <header><div class="w">
+    <a class="logo" href="#">Los Koritas Landscaping &amp; Lawn Care</a>
+    <nav><a href="#services">Services</a><a href="#plan">Plan your yard</a><a href="#seasons">Seasons</a><a href="#area">Area</a></nav>
+    <a class="btn lime" href="tel:+12705593087">Call (270) 559-3087</a>
+  </div></header>
+  <div class="w main">
+    <div>
+      <h1>The yard Ledbetter slows down for.</h1>
+      <p>Landscaping and lawn care for homes and businesses around Ledbetter and Paducah.</p>
+      <div class="cta"><a class="btn lime" href="#plan">Build my yard plan</a><a class="btn glass" href="#mow">Try the mower</a></div>
+    </div>
+    <div class="sign"><div class="board"><b>Los Koritas Landscaping &amp; Lawn Care</b><i>Landscaping and lawn care</i><a href="tel:+12705593087">(270) 559-3087</a></div></div>
+  </div>
+</div>
+
+<section class="mow" id="mow">
+  <div class="w mowhead">
+    <div><h2>Go on, take a pass.</h2><p class="sub">Move across the grass to mow it. The real one comes with edging and a clean driveway.</p></div>
+    <div class="meter"><span id="pct">0% mowed</span><button id="regrow">Let it grow back</button></div>
+  </div>
+  <div class="field" id="field" aria-label="Grass you can mow with your mouse or finger">
+    <canvas id="cut"></canvas><canvas id="tall"></canvas>
+    <div class="mower" id="mower"><svg viewBox="0 0 104 84"><g fill="#1a1f1b"><rect x="16" y="6" width="20" height="12" rx="4"/><rect x="66" y="6" width="20" height="12" rx="4"/><rect x="16" y="66" width="20" height="12" rx="4"/><rect x="66" y="66" width="20" height="12" rx="4"/></g><path d="M20 30H2M20 54H2M3 28v28" stroke="#1a1f1b" stroke-width="5" stroke-linecap="round" fill="none"/><rect x="14" y="13" width="82" height="58" rx="16" fill="#a3341f"/><rect x="22" y="20" width="66" height="44" rx="11" fill="#fff" opacity=".16"/><circle cx="56" cy="42" r="17" fill="#1a1f1b"/><circle cx="56" cy="42" r="8" fill="#cdf24e"/></svg></div>
+  </div>
+</section>
+
+<section id="services"><div class="w serv">
+  <div class="pic" id="pic"><img loading="lazy" src="https://images.unsplash.com/photo-1781797221329-c3d083ab6d99?auto=format&fit=crop&w=1000&h=1200&q=75" alt="Landscaping"><img loading="lazy" src="https://images.unsplash.com/photo-1779636489740-6077a4198be6?auto=format&fit=crop&w=1000&h=1200&q=75" alt="Mowing"><img loading="lazy" src="https://images.unsplash.com/photo-1777428762767-e3a797da389a?auto=format&fit=crop&w=1000&h=1200&q=75" alt="Mulch and pine straw"><img loading="lazy" src="https://images.unsplash.com/photo-1787094535228-b4861050479a?auto=format&fit=crop&w=1000&h=1200&q=75" alt="Hedges and shrubs"><img loading="lazy" src="https://images.unsplash.com/photo-1734303023491-db8037a21f09?auto=format&fit=crop&w=1000&h=1200&q=75" alt="Leaf and yard cleanup"><small>Sample photo. Yours goes here.</small></div>
+  <div><h2>What we take off your list.</h2><div class="rows" id="rows"><button class="rowb"><h3><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21v-7"/><path d="M12 3l6 8h-3l4 5H5l4-5H6z"/><path d="M4 21h16"/></svg>Landscaping</h3><p>New plants, beds and borders that fit your house and stay easy to keep.</p></button><button class="rowb"><h3><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="11" width="13" height="6" rx="2"/><circle cx="10" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="M8 13L3 4H1.5"/><path d="M12 11V8h5v3"/></svg>Mowing</h3><p>Even, straight cuts on a schedule that suits your yard, with clippings cleared off the walks.</p></button><button class="rowb"><h3><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20q10-6 20 0"/><path d="M12 16V8"/><path d="M12 11q-5 0-5-5 5 0 5 5zM12 9q0-5 5-5 0 5-5 5z"/></svg>Mulch and pine straw</h3><p>Beds cleaned out and covered fresh, so they look finished and hold fewer weeds.</p></button><button class="rowb"><h3><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="10" r="5"/><circle cx="16" cy="11" r="5"/><path d="M8 15v6M16 16v5M3 21h18"/></svg>Hedges and shrubs</h3><p>Shaped, thinned and hauled away, so nothing blocks your windows or walk.</p></button><button class="rowb"><h3><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 4C10 4 5 9 5 15c0 2 1 4 1 4s8 1 11-4c2-3 3-7 3-11z"/><path d="M3 22c2-6 6-10 11-12"/></svg>Leaf and yard cleanup</h3><p>Leaves, limbs and overgrowth gone, for one messy corner or the whole lot.</p></button></div></div>
+</div></section>
+
+<section class="plan" id="plan"><div class="w">
+  <h2>Build your yard plan.</h2>
+  <p class="sub">Pick what you need and watch the yard change. The estimate updates as you go.</p>
+  <div class="pg">
+    <div class="yard mowing" id="yard"><svg viewBox="0 0 640 430" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Top view of a yard that changes with your choices">
+      <defs><pattern id="st" width="64" height="64" patternUnits="userSpaceOnUse" patternTransform="rotate(18)"><rect width="32" height="64" fill="#8cc34b"/><rect x="32" width="32" height="64" fill="#79b03c"/></pattern>
+      <pattern id="wl" width="46" height="40" patternUnits="userSpaceOnUse"><path d="M8 16l3-9 3 9M30 34l3-10 3 10M34 13l2-6 2 6" stroke="#47752a" stroke-width="2.4" fill="none" stroke-linecap="round"/></pattern></defs>
+      <rect width="640" height="430" fill="#669a36"/><rect class="wild" width="640" height="430" fill="url(#wl)"/><rect class="stripes" width="640" height="430" fill="url(#st)"/>
+      <g class="rough" fill="#3f6a2b"><path d="M0 0h640v30l-22 10-18-12-26 14-20-14-30 12-24-12-26 16-22-14-34 10-20-12-28 14-26-14-30 12-24-12-28 14-22-14-32 12-20-14-30 14-26-12-24 12-28-14-24 12z"/></g>
+      <g class="hedge"><rect x="8" y="8" width="624" height="30" rx="13" fill="#2c5a2c"/><rect x="14" y="12" width="612" height="11" rx="5.500" fill="#457f3a"/></g>
+      <g id="house">
+        <path d="M388 300h74v150h-74z" fill="#c9ccc2"/><path d="M286 300h26v150h-26z" fill="#d9dbd1"/>
+        <g class="weedy" fill="#56822f"><ellipse cx="215" cy="313" rx="44" ry="15"/><ellipse cx="345" cy="312" rx="28" ry="13"/><ellipse cx="160" cy="215" rx="14" ry="46"/></g>
+        <g class="beds"><path d="M150 304h132v20q-66 16-132 0zM316 304h68v20q-34 12-68 0zM140 130h26v170h-26z" fill="#6b3f26"/><g fill="#2f6a33"><circle cx="172" cy="314" r="10"/><circle cx="212" cy="316" r="11"/><circle cx="252" cy="314" r="10"/><circle cx="350" cy="315" r="10"/><circle cx="152" cy="160" r="10"/><circle cx="152" cy="205" r="11"/><circle cx="152" cy="250" r="10"/></g><g fill="#ff6f8f"><circle cx="192" cy="317" r="5"/><circle cx="232" cy="318" r="5"/><circle cx="332" cy="315" r="5"/><circle cx="368" cy="315" r="5"/></g><g fill="#ffd84d"><circle cx="152" cy="182" r="5"/><circle cx="152" cy="228" r="5"/><circle cx="270" cy="318" r="4"/></g></g>
+        <rect x="172" y="136" width="306" height="168" fill="#0b1a10" opacity=".22" transform="translate(8 10)"/>
+        <path d="M168 130h210v174H168z" fill="#8b5a48"/><path d="M168 130l52 87h106l52-87z" fill="#a56d58"/><path d="M168 304l52-87h106l52 87z" fill="#79493a"/>
+        <path d="M368 158h112v146H368z" fill="#8b5a48"/><path d="M368 158l56 60 56-60z" fill="#a56d58"/><path d="M368 304l56-86 56 86z" fill="#79493a"/><rect x="240" y="166" width="22" height="22" fill="#5b3528"/>
+      </g>
+      <g><circle cx="558" cy="150" r="52" fill="#0b1a10" opacity=".2" transform="translate(7 9)"/><circle cx="558" cy="150" r="52" fill="#3f7a34"/><circle cx="546" cy="138" r="32" fill="#569743"/><circle cx="72" cy="340" r="44" fill="#0b1a10" opacity=".2" transform="translate(7 9)"/><circle cx="72" cy="340" r="44" fill="#3f7a34"/><circle cx="62" cy="330" r="27" fill="#569743"/></g>
+      <g class="leaves" id="leaves"></g>
+    </svg></div>
+    <div class="form">
+      <h3>Yard size</h3>
+      <div class="seg" data-k="size"><button class="on">Under ¼ acre</button><button>¼ to ½</button><button>½ to 1</button><button>Over 1 acre</button></div>
+      <h3>How often</h3>
+      <div class="seg" data-k="freq"><button class="on">Weekly</button><button>Every 2 weeks</button><button>One time</button></div>
+      <h3>Add to it</h3>
+      <div class="adds">
+        <label><input type="checkbox" value="leafon">Leaf and yard cleanup<span></span></label>
+        <label><input type="checkbox" value="bedson">Fresh mulch or pine straw<span></span></label>
+        <label><input type="checkbox" value="hedgeon">Hedge and shrub trim<span></span></label>
+      </div>
+      <div class="tot"><div><b id="price">$45</b><small>per visit, mowing and edging</small><small id="once"></small></div><a class="btn abtn" href="tel:+12705593087">Call to book</a></div>
+      <p class="note">Sample prices for this preview. The owner sets the real ones.</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="seasons"><div class="w">
+  <h2>What your yard needs, month by month.</h2>
+  <div class="months" id="months"></div>
+  <div class="season" id="season" aria-live="polite"></div>
+</div></section>
+
+<section class="area" id="area"><div class="w ag">
+  <div><h2>Ledbetter and the towns around it.</h2><div class="towns"><span>Ledbetter</span><span>Paducah</span><span>Smithland</span><span>Reidland</span><span>Calvert City</span><span>Benton</span></div><p class="sub">Not sure if you're in range? Call and ask.</p></div>
+  <div class="map"><iframe loading="lazy" title="Service area map" src="https://maps.google.com/maps?q=Ledbetter%2C%20KY&z=10&output=embed"></iframe></div>
+</div></section>
+
+<div class="end"><div class="w"><h2>Get your Saturday back.</h2><div class="cta"><a class="btn lime" href="tel:+12705593087">Call (270) 559-3087</a><a class="btn glass" href="#plan">Build my yard plan</a></div>
+<div class="foot"><span>Los Koritas Landscaping &amp; Lawn Care</span><span>Ledbetter, KY</span><span>(270) 559-3087</span></div></div></div>
+
+<div class="demo" id="demo"><button class="x" onclick="this.parentNode.remove()" aria-label="Close">×</button><div><b>Hi there, this preview was made just for Los Koritas Landscaping &amp; Lawn Care.</b><span>Like it? It can be live on your own domain within a week, with your photos and prices.</span></div><a class="btn lime" href="mailto:hello@shadinotatech.com?subject=Website%20for%20Los%20Koritas%20Landscaping%20%26%20Lawn%20Care">Reply to claim it</a><small>Private preview by <a href="https://shadinotatech.com/work/" target="_blank">Shadinota Tech</a>, not the official site of Los Koritas Landscaping &amp; Lawn Care.</small></div>
+
+<script>
+const SHOT=location.search.includes('shot'),CALM=SHOT||matchMedia('(prefers-reduced-motion:reduce)').matches,$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+if(SHOT)document.documentElement.classList.add('shot');
+
+/* mow the lawn */
+(()=>{const F=$('#field'),cut=$('#cut'),tall=$('#tall'),M=$('#mower'),R=46;let W,H,cells,done,px=null,py=null,user=false,vis=false,ax=0,row=0,dir=1,rot=0;
+const cx=cut.getContext('2d'),tx=tall.getContext('2d');
+function grow(){W=F.clientWidth;H=F.clientHeight;const D=Math.min(devicePixelRatio||1,2);[cut,tall].forEach(c=>{c.width=W*D;c.height=H*D});cx.setTransform(D,0,0,D,0,0);tx.setTransform(D,0,0,D,0,0);
+ for(let y=0,i=0;y<H;y+=H/5,i++){cx.fillStyle=i%2?'#7db53d':'#93cb4e';cx.fillRect(0,y,W,H/5+1)}
+ const small=W<700;cx.fillStyle='rgba(16,40,27,.82)';cx.textAlign='center';cx.textBaseline='middle';let fs=small?52:128;const T='See? Better already.';do{cx.font="800 "+fs+"px 'Bricolage Grotesque'";fs-=4}while(cx.measureText(T).width>W*.86);cx.fillText(T,W/2,H/2);
+ tx.globalCompositeOperation='source-over';tx.fillStyle='#3f7029';tx.fillRect(0,0,W,H);const n=W*H/(small?70:62),C=['#33611f','#4c8230','#5d9638','#6ba640','#2b541b'];
+ for(let i=0;i<n;i++){const x=Math.random()*W,y=Math.random()*H+8,h=12+Math.random()*20;tx.strokeStyle=C[i%5];tx.lineWidth=1.4+Math.random()*1.8;tx.beginPath();tx.moveTo(x,y);tx.quadraticCurveTo(x+Math.random()*6-3,y-h*.6,x+Math.random()*16-8,y-h);tx.stroke()}
+ tx.globalCompositeOperation='destination-out';tx.lineCap='round';tx.lineWidth=R*2;cells=new Set;done=0;px=py=null;ax=-60;row=0;dir=1;meter()}
+const GX=48,GY=10;function meter(){const p=Math.min(100,Math.round(cells.size/(GX*GY)*100));$('#pct').textContent=p>=97?'All done. Looks sharp.':p+'% mowed'}
+function go(x,y,track=true){if(px===null){px=x;py=y}tx.beginPath();tx.moveTo(px,py);tx.lineTo(x+.01,y);tx.stroke();
+ const d=Math.hypot(x-px,y-py);if(d>3)rot=Math.atan2(y-py,x-px)*180/Math.PI;
+ for(let k=0,s=Math.ceil(d/20)||1;k<=s;k++){const X=px+(x-px)*k/s,Y=py+(y-py)*k/s;for(let gx=Math.floor((X-R)/W*GX);gx<=(X+R)/W*GX;gx++)for(let gy=Math.floor((Y-R)/H*GY);gy<=(Y+R)/H*GY;gy++)if(gx>=0&&gx<GX&&gy>=0&&gy<GY)cells.add(gx*100+gy)}
+ px=x;py=y;M.style.transform=`translate(${x}px,${y}px)`;M.firstElementChild.style.transform=`rotate(${rot}deg)`;meter()}
+function at(e){const r=F.getBoundingClientRect();return[e.clientX-r.left,e.clientY-r.top]}
+F.addEventListener('pointerenter',e=>{user=true;px=null});F.addEventListener('pointerdown',e=>{user=true;px=null;go(...at(e))});F.addEventListener('pointermove',e=>{user=true;go(...at(e))});
+$('#regrow').onclick=()=>{user=false;grow()};
+const step=()=>H/5,rowY=()=>step()*(row+.5);
+let last=0;function auto(now=0){const dt=Math.min(120,now-last||16);last=now;if(vis&&!user&&row<5){ax+=dir*Math.max(320,W/3.4)*dt/1000;go(ax,rowY());if((dir>0&&ax>W+60)||(dir<0&&ax<-60)){row++;dir*=-1;px=null}}requestAnimationFrame(auto)}
+new IntersectionObserver(e=>vis=e[0].isIntersecting,{threshold:.35}).observe(F);
+const init=()=>{grow();if(CALM)for(row=0;row<3;row++){px=null;go(-60,rowY());go(row<2?W+60:W*.62,rowY())}},start=()=>{init();if(!CALM)auto()};
+(document.fonts?.load("800 90px 'Bricolage Grotesque'")||Promise.resolve()).then(start,start);
+let lw=innerWidth;addEventListener('resize',()=>{if(innerWidth!==lw){lw=innerWidth;init()}})})();
+
+/* services */
+$$('.rowb').forEach((r,i)=>{const f=()=>{$$('.rowb').forEach(x=>x.classList.toggle('on',x===r));$$('#pic img').forEach((m,j)=>m.classList.toggle('on',i===j))};r.onmouseenter=f;r.onfocus=f;r.onclick=f;if(!i)f()});
+
+/* plan */
+(()=>{const s={size:0,freq:0},V=[45,60,85,130],Q=[1,1.15,1.4],A={leafon:[90,140,210,320],bedson:[180,260,390,560],hedgeon:[85,120,170,240]},Y=$('#yard');let shown=45;
+let g='';const C=['#e07b2c','#c9482b','#e8b13a','#a8612a'];for(let i=0;i<64;i++){const x=(i*97+31)%640,y=48+(i*61+17)%375;if(x>150&&x<490&&y>120&&y<312)continue;g+=`<path d="M0-6q7 6 0 13q-7-7 0-13z" fill="${C[i%4]}" transform="translate(${x} ${y}) rotate(${i*47})"/>`}$('#leaves').innerHTML=g;
+function up(){const p=Math.round(V[s.size]*Q[s.freq]/5)*5;let o=0;$$('.adds input').forEach(c=>{const v=A[c.value][s.size];c.parentNode.querySelector('span').textContent='$'+v;Y.classList.toggle(c.value,c.checked);if(c.checked)o+=v});
+ $('#house').style.transform=`scale(${[1.12,.95,.78,.62][s.size]})`;$('#once').textContent=o?'plus $'+o+' one time for extras':'';
+ const a=shown,t=performance.now();shown=p;if(CALM){$('#price').textContent='$'+p;return}(function f(n){const k=Math.min(1,Math.max(0,(n-t)/350));$('#price').textContent='$'+Math.round(a+(p-a)*k);if(k<1&&shown===p)requestAnimationFrame(f)})(t)}
+$$('.seg').forEach(e=>[...e.children].forEach((b,i)=>b.onclick=()=>{[...e.children].forEach(x=>x.classList.toggle('on',x===b));s[e.dataset.k]=i;up()}));$$('.adds input').forEach(c=>c.onchange=up);$('.adds input[value=bedson]').checked=true;up()})();
+
+/* seasons */
+(()=>{const S=[['Winter','Quiet months, good prep.',['Clear leaves and fallen limbs','Prune shrubs while they rest','Edge beds and lay fresh cover','Book your spring mowing spot']],['Spring','Everything wakes up at once.',['First cut and clean edges','Mulch or pine straw in the beds','Catch weeds before they spread','Plant shrubs and flowers']],['Summer','Growth that will not wait.',['Mow on a steady schedule','Keep the cut high in the heat','Trim hedges and fence lines','Tidy beds and walkways']],['Fall','Set it up for next year.',['Leaf removal, start to finish','Overseed or patch thin spots','Final hedge trim','Last mow before the cold']]],N='Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' '),m=new Date().getMonth(),q=i=>Math.floor((i+1)%12/3);
+$('#months').innerHTML=N.map((n,i)=>`<button class="${i===m?'now':''}">${n}</button>`).join('');const B=[...$('#months').children];
+function show(i){const k=q(i);B.forEach((b,j)=>b.classList.toggle('in',q(j)===k));$('#season').innerHTML=`<div><h3>${S[k][0]}</h3><p class="sub">${S[k][1]}</p></div><ul>${S[k][2].map(x=>`<li>${x}</li>`).join('')}</ul>`}
+B.forEach((b,i)=>{b.onclick=()=>show(i);b.onmouseenter=()=>show(i)});show(m)})();
+</script>
+</body>
+</html>

@@ -3,6 +3,7 @@ title: ID Card Security Features: Low-Cost Ways to Stop Fake Cards
 description: Which ID card security features a school, office or factory can actually afford: holograms, signatures, colour codes, UV ink and QR checks, with costs and a 10-second check.
 slug: id-card-security-features-small-organizations
 date: 2026-12-13
+updated: 2026-12-23
 category: Guides
 keywords: id card security features, prevent fake id cards, hologram id card, holographic overlay id card, tamper evident id card, how to check if an id card is fake
 ---
@@ -87,7 +88,7 @@ A check digit is one extra digit calculated from the others. It catches typing m
 
 ### Colour-coding
 
-Give each role, department or academic year a colour band or background. A guard at the production floor knows that only blue cards go in; a teacher sees at once that a yellow card is from last year's batch. If you print a new colour each year, last year's card is obvious from across the room.
+Give each role, department or academic year a colour band or background. A guard at the production floor knows that only blue cards go in; a teacher sees at once that a yellow card is from last year's batch. If you print a new colour each year, last year's card is obvious from across the room. Our [ID card colour coding guide](/blog/id-card-color-coding/) gives a colour-blind safe palette with contrast figures and ready-made schemes.
 
 ### A fine background pattern
 

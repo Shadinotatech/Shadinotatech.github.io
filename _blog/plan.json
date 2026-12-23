@@ -553,7 +553,7 @@
     },
     {
       "n": 39,
-      "status": "todo",
+      "status": "published",
       "slug": "id-card-color-coding",
       "primary": "id card color coding",
       "secondary": [
@@ -563,7 +563,8 @@
         "department color id card"
       ],
       "intent": "guide",
-      "angle": "Simple colour systems by role/department/access, colour-blind safe palettes, band + word rule, examples for schools, factories, hospitals."
+      "angle": "Simple colour systems by role/department/access, colour-blind safe palettes, band + word rule, examples for schools, factories, hospitals.",
+      "published": "2026-12-23"
     },
     {
       "n": 40,

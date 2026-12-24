@@ -3,6 +3,7 @@ title: Visitor Pass Template and System: Numbering, Colours, Return
 description: Set up a visitor pass system that works on paper: reusable vs daily passes, what to print, numbering, colour and date coding, a visitor log and returns.
 slug: visitor-pass-template-and-system
 date: 2026-11-25
+updated: 2026-12-24
 category: Workflows
 keywords: visitor pass, visitor id card, visitor badge template, temporary id card, visitor pass system, visitor log book
 ---
@@ -39,6 +40,8 @@ There are two basic designs, and many sites use both.
 | Best for | Offices, schools, factory gates with steady traffic | Exam days, parents' days, audits, events, very busy lobbies |
 
 A simple decision rule (our own): if fewer than about 50 visitors come on a normal day, reusable numbered passes plus a log are enough. For days with hundreds of visitors (admission week, a buyer audit, sports day), print dated daily passes so you do not need to recover every one.
+
+Staff who forgot their card, new joiners and casual workers are not visitors: give them a [temporary ID card or day badge](/blog/temporary-id-card/) from a separate range instead.
 
 > **Tip:** Make the two systems look completely different (for example white passes with a blue band vs yellow daily passes), so guards never mix them up.
 

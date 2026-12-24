@@ -568,7 +568,7 @@
     },
     {
       "n": 40,
-      "status": "todo",
+      "status": "published",
       "slug": "temporary-id-card",
       "primary": "temporary id card",
       "secondary": [
@@ -578,7 +578,8 @@
         "new joiner id card"
       ],
       "intent": "how-to",
-      "angle": "Day passes vs short-term cards, large end dates, numbering, issuing log, collecting back."
+      "angle": "Day passes vs short-term cards, large end dates, numbering, issuing log, collecting back.",
+      "published": "2026-12-24"
     },
     {
       "n": 41,

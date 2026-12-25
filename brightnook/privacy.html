@@ -13,7 +13,7 @@ h1{font-size:28px;margin:0 0 4px;color:var(--acc)}h2{font-size:18px;margin:28px 
 p,li{color:var(--ink)}small{color:var(--ink2)}a{color:var(--acc)}
 </style></head><body><main>
 <h1>Brightnook Privacy Policy</h1>
-<small>Last updated: 24 December 2026 · <a href="privacy-bn">বাংলায় পড়ুন</a></small>
+<small>Last updated: 25 December 2026 · <a href="privacy-bn">বাংলায় পড়ুন</a></small>
 
 <p>Brightnook ("the extension") is a Firefox extension made by Shadinota Tech. It lets parents choose learning channels on YouTube and gives children a simple page where they can watch only those channels, with time limits and rewards set by the parent. This policy explains what happens to your information when you use it.</p>
 
@@ -24,7 +24,7 @@ p,li{color:var(--ink)}small{color:var(--ink2)}a{color:var(--acc)}
 <p>Everything is saved inside your Firefox, in the extension's own storage on your computer. That includes:</p>
 <ul>
 <li>the children's profiles you create (a nickname, a picture and their settings),</li>
-<li>the channels you allow, the list of recent videos from those channels, favourites and watch history,</li>
+<li>the channels and single videos you allow, subjects you make yourself, the list of recent videos from those channels, favourites and watch history,</li>
 <li>what a child gives or notes after a video: stars, ticked sentences and anything they write,</li>
 <li>time used each day, reports, coins, stars, shop prizes and requests,</li>
 <li>your parent PIN, stored only as a salted one-way hash (PBKDF2), never as the PIN itself.</li>
@@ -32,12 +32,12 @@ p,li{color:var(--ink)}small{color:var(--ink2)}a{color:var(--acc)}
 <p>If you remove the extension, Firefox deletes all of this. A backup file is created only when you press the backup button, and it is saved where you choose.</p>
 
 <h2>Firefox Sync (optional, off until you switch it on)</h2>
-<p>If a parent switches on "Same on every computer" in the settings, Brightnook keeps a copy of the children's profiles and rules, the allowed channels, the PIN hash, the prize shop, each child's coin and star totals and open prize requests in Firefox's sync storage. Firefox then carries it, encrypted, through <b>your own Firefox account</b> to your other computers signed in to that account. This is Mozilla's Firefox Sync service, handled under the <a href="https://www.mozilla.org/privacy/firefox/">Firefox Privacy Notice</a>; it never goes to us, and we cannot read it. Daily watch time, watch history, favourites, video ratings and notes are not synced. Switching it off stops sharing at once.</p>
+<p>If a parent switches on "Same on every computer" in the settings, Brightnook keeps a copy of the children's profiles and rules, the allowed channels and videos, your own subjects, the PIN hash, the prize shop, each child's coin and star totals and open prize requests in Firefox's sync storage. Firefox then carries it, encrypted, through <b>your own Firefox account</b> to your other computers signed in to that account. This is Mozilla's Firefox Sync service, handled under the <a href="https://www.mozilla.org/privacy/firefox/">Firefox Privacy Notice</a>; it never goes to us, and we cannot read it. Daily watch time, watch history, favourites, video ratings and notes are not synced. Switching it off stops sharing at once.</p>
 
 <h2>Connections to YouTube</h2>
 <p>To show videos, the extension connects only to YouTube, never to us:</p>
 <ul>
-<li>It reads the public video lists (RSS feeds) of the channels you allowed, and YouTube's public oEmbed service when you add a channel. These requests contain only channel or video IDs.</li>
+<li>It reads the public video lists (RSS feeds) of the channels you allowed, and YouTube's public oEmbed service or the channel's own page when you add a channel or a video. These requests contain only the channel's or video's ID or address.</li>
 <li>Thumbnails are loaded from YouTube's image server (i.ytimg.com).</li>
 <li>Videos play in YouTube's privacy-enhanced player (youtube-nocookie.com). The player identifies itself to YouTube as Brightnook, as YouTube asks embedded players to do.</li>
 </ul>

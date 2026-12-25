@@ -3,6 +3,7 @@ title: Temporary ID Card: Design, Numbering and Return System
 description: Temporary ID card guide for new joiners, casual staff and forgotten badges: what to print, a big end date, numbering, an issue log and how to get every card back.
 slug: temporary-id-card
 date: 2026-12-24
+updated: 2026-12-25
 category: Workflows
 keywords: temporary id card, temporary employee id card, temporary badge, temporary staff pass, new joiner id card, temporary id card format
 ---
@@ -31,7 +32,7 @@ Typical holders:
 - **Casual, seasonal and short-contract staff**: extra hands in a garment factory during peak season, exam-period invigilators in a school, harvest-time workers, fair or election-season staff.
 - **Probationers**, where you prefer to print the permanent card only after confirmation.
 - **Staff who forgot or lost their card**, who need a same-day badge to get through the gate.
-- **Interns, trainees and contractors** on short placements, if you do not run a separate card type for them.
+- **Interns and trainees** on short placements, if you do not run a separate card type for them. People employed by another company, such as agency guards or construction crews, are better served by a [contractor ID card](/blog/contractor-id-card/) that names their employer.
 
 Visitors are different. A visitor is a guest who is escorted or limited to public areas, and should get a visitor pass with no staff privileges. We cover that in our [visitor pass system guide](/blog/visitor-pass-template-and-system/). Mixing visitors and temporary staff on the same card is how strangers end up with staff access.
 

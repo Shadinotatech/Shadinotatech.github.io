@@ -583,7 +583,7 @@
     },
     {
       "n": 41,
-      "status": "todo",
+      "status": "published",
       "slug": "contractor-id-card",
       "primary": "contractor id card",
       "secondary": [
@@ -593,7 +593,9 @@
         "construction worker id card"
       ],
       "intent": "how-to",
-      "angle": "Fields for contractors/vendors, company vs agency name, site access dates, safety induction mark, factory/construction context."
+      "angle": "Fields for contractors/vendors, company vs agency name, site access dates, safety induction mark, factory/construction context.",
+      "published": "2026-12-25",
+      "keyword_data": "not measured (built-in browser unavailable in cloud run, 2026-12-25)"
     },
     {
       "n": 42,

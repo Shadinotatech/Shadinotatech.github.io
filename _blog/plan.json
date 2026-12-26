@@ -599,7 +599,7 @@
     },
     {
       "n": 42,
-      "status": "todo",
+      "status": "published",
       "slug": "intern-id-card",
       "primary": "intern id card",
       "secondary": [
@@ -609,7 +609,9 @@
         "apprentice id card"
       ],
       "intent": "how-to",
-      "angle": "Intern-specific fields, supervisor name, internship dates, design differences from staff cards."
+      "angle": "Intern-specific fields, supervisor name, internship dates, design differences from staff cards.",
+      "published": "2026-12-26",
+      "keyword_data": "not measured (built-in browser / owner's computer unavailable in cloud run, 2026-12-26); SERP via web search: university/hospital badge policy pages (NIH, Duke, Dartmouth, UTHealth), template galleries (Template.net), no practical guide on intern card fields, validity or issue routine."
     },
     {
       "n": 43,

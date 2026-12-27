@@ -615,7 +615,7 @@
     },
     {
       "n": 43,
-      "status": "todo",
+      "status": "published",
       "slug": "press-id-card",
       "primary": "press id card",
       "secondary": [
@@ -625,7 +625,8 @@
         "news agency id card"
       ],
       "intent": "how-to",
-      "angle": "A media house's own cards for its reporters: fields, designation, validity, verification QR; not government accreditation."
+      "angle": "A media house's own cards for its reporters: fields, designation, validity, verification QR; not government accreditation.",
+      "published": "2026-12-27"
     },
     {
       "n": 44,

@@ -3,6 +3,7 @@ title: Event Badge Design: Sizes, Font Sizes and a Layout That Works
 description: Event badge design that people can read across a room: badge sizes in mm and inches, name font sizes, colour-coded roles, QR check-in and A4 print layouts.
 slug: event-badge-design-and-sizes
 date: 2026-11-24
+updated: 2026-12-27
 category: Design
 keywords: event badge design, name badge size, conference badge font size, 4x3 badge, event badge template, qr code on event badge
 ---
@@ -124,6 +125,8 @@ Colour-coding lets security, volunteers and speakers recognise each other at a g
 | Exhibitor / sponsor | Grey or black | EXHIBITOR |
 
 Two rules matter more than the exact colours. First, **always print the word as well**: about 1 in 12 men has some form of colour vision deficiency, and red–green confusion is the most common. Second, **limit yourself to five or six colours**. Beyond that, people stop remembering what each one means. Brief the volunteers and the security desk with a one-page legend.
+
+A MEDIA badge only says the person may enter your event. At the accreditation desk, ask journalists for their outlet's own [press ID card](/blog/press-id-card/) or an assignment letter before you print one.
 
 For access control (backstage, VIP lounge, exam hall), add a large letter or symbol to the band, such as **A** for all-access. A guard reads a letter faster than a colour shade under dim lighting.
 

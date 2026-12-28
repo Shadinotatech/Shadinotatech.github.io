@@ -630,7 +630,7 @@
     },
     {
       "n": 44,
-      "status": "todo",
+      "status": "published",
       "slug": "library-card-design",
       "primary": "library card design",
       "secondary": [
@@ -640,7 +640,8 @@
         "library card size"
       ],
       "intent": "how-to",
-      "angle": "Fields, barcode/QR member number, member categories, school vs public library, printing."
+      "angle": "Fields, barcode/QR member number, member categories, school vs public library, printing.",
+      "published": "2026-12-28"
     },
     {
       "n": 45,

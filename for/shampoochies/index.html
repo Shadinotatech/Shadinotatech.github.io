@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Shampoochies | Dog grooming in Hinesville, GA</title>
+<meta name="description" content="Sample website made by Shadinota Tech for Shampoochies.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DynaPuff:wght@500;600;700&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--a:#a83a8c;--ink:#1c2030;--mut:#5a6072;--bg:#fff;--soft:color-mix(in srgb,var(--a) 9%,#fff);--tile:color-mix(in srgb,var(--a) 24%,#fff);--grout:color-mix(in srgb,var(--a) 7%,#fff);--sun:#ffc94d;--d:'DynaPuff','Trebuchet MS',sans-serif}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:86px}
+body{font:17px/1.6 'Hanken Grotesk',system-ui,sans-serif;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,svg,canvas{display:block;max-width:100%}a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.w{width:min(1220px,100% - 44px);margin-inline:auto}
+h1,h2,h3{font-family:var(--d);font-weight:700;line-height:1.04;letter-spacing:-.015em;text-wrap:balance}
+h2{font-size:clamp(36px,4.9vw,64px);margin-bottom:14px}
+.sub{color:var(--mut);font-size:19px;max-width:560px;margin-bottom:44px}
+section{padding:112px 0}
+.ribbon{background:var(--ink);color:#fff;font-size:13.5px;text-align:center;padding:8px 14px}.ribbon b{color:var(--sun)}
+nav{position:sticky;top:0;z-index:40;background:#fff}
+nav .w{display:flex;align-items:center;gap:28px;height:70px}
+.logo{font:700 22px/1.1 var(--d);text-decoration:none;margin-right:auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding:4px 0}
+nav ul{display:flex;gap:26px;list-style:none;padding:0;font-weight:600;font-size:15.5px}nav ul a{text-decoration:none}nav ul a:hover{color:var(--a)}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:15px 25px;border-radius:99px;font-weight:700;text-decoration:none;border:0;background:var(--a);color:#fff;white-space:nowrap;transition:transform .18s cubic-bezier(.3,1.6,.6,1)}
+.btn:hover{transform:scale(1.04)}.btn:active{transform:scale(.97)}
+.btn.o{background:#fff;color:var(--ink)}nav .btn{padding:10px 18px;font-size:15px}
+
+/* hero: a tiled wall and a dog in the tub */
+.hero{position:relative;overflow:hidden;background-color:var(--tile);background-image:linear-gradient(var(--grout) 5px,transparent 5px),linear-gradient(90deg,var(--grout) 5px,transparent 5px);background-size:86px 86px;background-position:50% 0}
+.hero .w{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:10px;height:min(720px,calc(100vh - 106px));min-height:600px}
+.ht{align-self:center;padding:30px 0 50px}
+h1{font-size:clamp(46px,5.7vw,82px);margin-bottom:20px}
+.lead{font-size:19px;line-height:1.55;max-width:460px;margin-bottom:28px;font-weight:500}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.stage{position:relative;min-width:0}
+#dog{position:absolute;inset:0;width:100%;height:100%;cursor:grab;touch-action:pan-y}#dog:active{cursor:grabbing}
+.tools{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);display:flex;align-items:center;gap:14px;background:#fff;border-radius:99px;padding:8px 9px 8px 20px;font-weight:600;font-size:15px;white-space:nowrap}
+.tools button.g{background:var(--ink);color:#fff;border:0;border-radius:99px;padding:9px 17px;font-weight:700}
+.coat{display:flex;gap:5px}.coat button{width:30px;height:30px;border-radius:50%;border:3px solid #fff;background:var(--c);box-shadow:0 0 0 1.5px #1c203026}.coat button[aria-pressed=true]{box-shadow:0 0 0 3px var(--ink)}
+
+/* services on a line of bandanas */
+.line{background:var(--soft);padding:0 0 62px;overflow:hidden}
+.line .w{display:flex;justify-content:space-between;gap:12px;position:relative}
+.line .w:before{content:"";position:absolute;left:-60vw;right:-60vw;top:0;height:7px;background:var(--ink)}
+.bd{position:relative;flex:1;height:132px;padding:26px 8px 0;text-align:center;font:600 17px/1.12 var(--d);color:#fff;background:var(--b);clip-path:polygon(0 0,100% 0,53% 97%,50% 100%,47% 97%);transform-origin:50% 0;animation:sw 4.5s ease-in-out infinite alternate}
+.bd span{display:block;max-width:118px;margin:auto}
+.bd:nth-child(even){animation-delay:-2.2s;animation-duration:5.4s}
+@keyframes sw{from{transform:rotate(-2.5deg)}to{transform:rotate(2.500deg)}}
+
+/* services */
+.wall{display:grid;grid-template-columns:repeat(12,1fr);gap:46px 26px}
+.sc{grid-column:span 4}.sc:nth-child(1){grid-column:span 7}.sc:nth-child(2){grid-column:span 5}.sc:nth-child(6){grid-column:1/-1;display:grid;grid-template-columns:1.25fr 1fr;gap:34px;align-items:center}
+.sc .ph{height:290px;border-radius:32px;overflow:hidden;background:var(--soft)}.sc:nth-child(-n+2) .ph{height:400px}.sc:nth-child(6) .ph{height:330px}
+.sc img{width:100%;height:100%;object-fit:cover;transition:transform .7s}.sc:hover img{transform:scale(1.04)}.num,.sc h3 svg{display:none}
+.sc h3{font-size:27px;margin:20px 0 7px}.sc p{color:var(--mut);max-width:440px}.sc:nth-child(6) h3{font-size:38px}
+
+/* sample price */
+#price{background:var(--a);color:#fff}#price .sub{color:#fff;opacity:.9}
+.sizes{display:grid;grid-template-columns:.7fr .8fr .95fr 1.1fr 1.3fr;align-items:end;border-bottom:7px solid #fff}
+.sz{border:0;background:none;color:#fff;padding:0 6px;display:flex;flex-direction:column;align-items:center;opacity:.5;transition:opacity .2s}.sz:hover{opacity:.8}.sz[aria-pressed=true]{opacity:1}
+.sz svg{width:var(--s);height:auto;overflow:visible;transform-origin:50% 100%;transition:transform .3s cubic-bezier(.3,1.8,.6,1)}.sz[aria-pressed=true] svg{transform:scale(1.06)}
+.szl{display:grid;grid-template-columns:.7fr .8fr .95fr 1.1fr 1.3fr;text-align:center;font-weight:700;padding-top:13px;line-height:1.3}.szl small{display:block;font-weight:500;font-size:14px}
+.pg{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:56px;margin-top:52px;align-items:start}
+.pg h3{font-size:21px;margin:0 0 12px}.opt{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:30px}
+.opt button{border:2px solid #ffffff80;background:none;color:#fff;border-radius:99px;padding:10px 18px;font-weight:600}.opt button:hover{border-color:#fff}.opt button[aria-pressed=true]{background:#fff;color:var(--ink);border-color:#fff}
+.tag{background:#fff;color:var(--ink);border-radius:36px;padding:34px 34px 30px;text-align:center}
+.tag small{font-weight:600;font-size:15.5px;color:var(--mut)}.tag .p{font:700 clamp(46px,5vw,66px)/1.05 var(--d);margin:4px 0 20px;white-space:nowrap}
+.bar{display:flex;height:42px;border-radius:99px;overflow:hidden;font-weight:700;font-size:13.5px;color:var(--ink)}.bar i{font-style:normal;display:grid;place-items:center;overflow:hidden;white-space:nowrap;transition:flex .4s}
+.tm{margin:11px 0 22px;font-weight:600}.tag .btn{width:100%}.fine{font-size:13.5px;line-height:1.5;margin-top:14px;color:var(--mut)}
+
+/* gallery */
+.gal{display:flex;gap:22px;align-items:flex-start}.gal figure{flex:1;min-width:0}.gal figure:nth-child(even){margin-top:54px}
+.gal img{width:100%;height:390px;object-fit:cover;border-radius:999px}.gal figcaption{text-align:center;font:600 19px/1.2 var(--d);margin-top:16px}
+
+/* steps */
+#how{background:var(--soft)}
+.st{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+.st div{position:relative;padding-top:92px;counter-increment:s}.st{counter-reset:s}
+.st div:before{content:counter(s);position:absolute;top:0;left:0;width:72px;height:72px;border-radius:50%;background:var(--sun);display:grid;place-items:center;font:700 33px/1 var(--d)}
+.st h3{font-size:27px;margin-bottom:8px}.st p{color:var(--mut)}
+
+.ag{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:56px;align-items:center}
+.towns{display:flex;flex-wrap:wrap;gap:10px}.towns span{font:600 18px/1 var(--d);background:var(--soft);border-radius:99px;padding:13px 19px}
+.map{height:430px;border-radius:36px;overflow:hidden}.map iframe{width:100%;height:100%;border:0}
+
+.end{position:relative;text-align:center;padding:120px 0 190px;background-color:var(--tile);background-image:linear-gradient(var(--grout) 5px,transparent 5px),linear-gradient(90deg,var(--grout) 5px,transparent 5px);background-size:86px 86px;background-position:50% 0}
+.end h2{font-size:clamp(44px,7.4vw,104px);margin-bottom:32px}.end .cta{justify-content:center}.end .btn{font-size:19px;padding:18px 30px}
+.foot{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 26px;margin-top:46px;font-weight:600;font-size:15.5px}
+
+.demo{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:60;width:min(880px,100% - 24px);background:#fff;color:var(--ink);border-radius:24px;box-shadow:0 18px 50px #1c203047;padding:16px 50px 14px 24px;display:grid;grid-template-columns:1fr auto;gap:4px 18px;align-items:center}
+.demo b{display:block;font-size:17px;line-height:1.3}.demo span{font-size:14.5px;color:var(--mut)}.demo .btn{padding:11px 18px;font-size:15px}
+.demo small{grid-column:1/-1;font-size:12.5px;color:var(--mut)}.demo .x{position:absolute;right:8px;top:6px;border:0;background:none;font-size:26px;line-height:1;color:var(--mut);width:40px;height:40px}
+.shot .demo{display:none}.shot *{animation:none!important;transition:none!important}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media(max-width:1000px){nav ul{display:none}.line .w{flex-wrap:wrap;justify-content:center}.bd{flex:0 0 31%}.sc:nth-child(n){grid-column:span 6;display:block}.sc:nth-child(n) .ph{height:280px}.sc:nth-child(6) h3{font-size:27px}}
+@media(max-width:860px){section{padding:78px 0}.hero .w{grid-template-columns:minmax(0,1fr);height:auto;gap:0}.ht{padding:38px 0 0}.stage{height:480px;margin-inline:-22px}.pg,.ag,.st{grid-template-columns:minmax(0,1fr);gap:34px}.gal{overflow-x:auto;margin-inline:-22px;padding:0 22px 8px;scroll-snap-type:x mandatory}.gal figure{flex:0 0 62%;scroll-snap-align:center}.gal figure:nth-child(even){margin-top:0}.gal img{height:320px}}
+@media(max-width:560px){body{font-size:16px}.logo{font-size:18px}nav .btn{padding:9px 14px;font-size:14px}nav .w{gap:12px}.cta .btn{flex:1 1 100%}.sc:nth-child(n){grid-column:1/-1}.line{padding-bottom:40px}.bd{flex:0 0 46%;height:120px;font-size:16px}.szl{font-size:14px}.szl small{font-size:12px}.sz{padding:0 2px}.tag{padding:28px 20px}.map{height:300px}.tools{gap:9px;padding-left:12px;font-size:14px;bottom:14px}.tools>span{display:none}.demo{grid-template-columns:1fr;padding-right:40px}.demo span{display:none}.demo .btn{justify-self:start;margin-top:5px;padding:9px 15px}.end{padding-bottom:230px}}
+</style>
+</head>
+<body>
+<div class="ribbon">Private preview made for <b>Shampoochies</b>, Hinesville, GA. December 28, 2026</div>
+<nav><div class="w"><a class="logo" href="#top">Shampoochies</a><ul><li><a href="#work">Services</a></li><li><a href="#price">Price</a></li><li><a href="#how">How it works</a></li><li><a href="#area">Area</a></li></ul><a class="btn" href="tel:+19124326675">(912) 432-6675</a></div></nav>
+
+<header class="hero" id="top"><div class="w">
+  <div class="ht"><h1>The dog salon that parks at your door.</h1><p class="lead">A mobile pet grooming van that brings the shop to you in Hinesville, Midway and Ludowici.</p><div class="cta"><a class="btn" href="tel:+19124326675">Call (912) 432-6675</a><a class="btn o" href="#price">See a sample price</a></div></div>
+  <div class="stage"><canvas id="dog" role="img" aria-label="A shaggy dog in a bath tub. Drag over the fur to groom it."></canvas>
+    <div class="tools"><span id="msg">Half done. Brush the rest.</span><div class="coat" id="coat"><button style="--c:#efe2c9" aria-label="Cream coat" aria-pressed="true"></button><button style="--c:#cf9145" aria-label="Golden coat" aria-pressed="false"></button><button style="--c:#6d4a36" aria-label="Chocolate coat" aria-pressed="false"></button><button style="--c:#a4abb5" aria-label="Silver coat" aria-pressed="false"></button></div><button class="g" id="all">Finish the groom</button></div></div>
+</div></header>
+
+<div class="line"><div class="w" id="line"><div class="bd"><span>Full groom</span></div><div class="bd"><span>Bath and dry</span></div><div class="bd"><span>Nails</span></div><div class="bd"><span>De‑shedding</span></div><div class="bd"><span>Face and feet</span></div><div class="bd"><span>Puppies</span></div></div></div>
+
+<section id="work"><div class="w"><h2>From nose to tail</h2><p class="sub">What Shampoochies can do for your dog.</p><div class="wall"><article class="sc rv"><div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1719464454959-9cf304ef4774?auto=format&fit=crop&w=900&h=563&q=75" alt="Full groom"><span class="num">01</span></div><div class="tx"><h3><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>Full groom</h3><p>Bath, blow-out, haircut, nails and ears, all in one visit.</p></div></article><article class="sc rv"><div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1647002380358-fc70ed2f04e0?auto=format&fit=crop&w=900&h=563&q=75" alt="Bath and blow-out"><span class="num">02</span></div><div class="tx"><h3><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>Bath and blow-out</h3><p>A proper wash, a warm dry and a good brush, without the haircut.</p></div></article><article class="sc rv"><div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1734777491553-aa413c4d025b?auto=format&fit=crop&w=900&h=563&q=75" alt="Nails and paws"><span class="num">03</span></div><div class="tx"><h3><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>Nails and paws</h3><p>Nails trimmed and the fur between the pads tidied up.</p></div></article><article class="sc rv"><div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1788126448001-f3b9f753b2fa?auto=format&fit=crop&w=900&h=563&q=75" alt="De-shedding"><span class="num">04</span></div><div class="tx"><h3><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>De-shedding</h3><p>Loose undercoat brushed out before it lands on your couch.</p></div></article><article class="sc rv"><div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1779628048017-0fc2f4dcdb74?auto=format&fit=crop&w=900&h=563&q=75" alt="Face and feet tidy"><span class="num">05</span></div><div class="tx"><h3><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>Face and feet tidy</h3><p>For the weeks in between, when the fringe has won.</p></div></article><article class="sc rv"><div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1597603413826-cd1c06b05222?auto=format&fit=crop&w=900&h=563&q=75" alt="Puppy's first groom"><span class="num">06</span></div><div class="tx"><h3><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>Puppy's first groom</h3><p>Slow and gentle, so grooming never becomes a scary thing.</p></div></article></div></div></section>
+
+<section id="price"><div class="w"><h2>How big is your buddy?</h2><p class="sub">Pick a size and a coat. You'll see a sample price and how long the groom takes.</p>
+  <div class="sizes" id="sizes"></div><div class="szl"><span>Tiny<small>to 15 lb</small></span><span>Small<small>to 30 lb</small></span><span>Medium<small>to 50 lb</small></span><span>Large<small>to 80 lb</small></span><span>Giant<small>over 80 lb</small></span></div>
+  <div class="pg"><div><h3>Coat</h3><div class="opt" id="oc"></div><h3>How tangled?</h3><div class="opt" id="ot"></div><h3>Add</h3><div class="opt" id="ox" style="margin-bottom:0"></div></div>
+  <div class="tag" aria-live="polite"><small>Sample price</small><div class="p" id="pr"></div><div class="bar" id="bar"></div><p class="tm" id="tm"></p><a class="btn" href="tel:+19124326675">Call for a real quote</a><p class="fine">Prices and times here are samples only. Shampoochies sets the real ones for the live site.</p></div></div>
+</div></section>
+
+<section><div class="w"><h2>Fresh out of the tub</h2><p class="sub">Sample photos for now. Your own happy customers go here.</p>
+  <div class="gal"><figure><img loading="lazy" alt="White dog with a round haircut and a little tie" src="https://images.unsplash.com/photo-1772437883387-8076cf660c65?auto=format&fit=crop&w=600&h=800&q=75"><figcaption>Dressed for dinner</figcaption></figure><figure><img loading="lazy" alt="Happy dog wearing a green bandana" src="https://images.unsplash.com/photo-1678153184494-1f6fc14a673d?auto=format&fit=crop&w=600&h=800&q=75"><figcaption>Bandana earned</figcaption></figure><figure><img loading="lazy" alt="White pomeranian with a fluffy coat" src="https://images.unsplash.com/photo-1790560815376-938b747ee9f1?auto=format&fit=crop&w=600&h=800&q=75"><figcaption>Maximum fluff</figcaption></figure><figure><img loading="lazy" alt="Small terrier with a fresh trim" src="https://images.unsplash.com/photo-1605197161470-d0261cac6767?auto=format&fit=crop&w=600&h=800&q=75"><figcaption>Can see again</figcaption></figure></div>
+</div></section>
+
+<section id="how"><div class="w"><h2>Your dog never leaves home.</h2><p class="sub">No car ride and no waiting room.</p><div class="st"><div><h3>Pick a day</h3><p>Say what kind of dog you have and where you live.</p></div><div><h3>We pull up outside</h3><p>The bath, the dryer and the table all come with us.</p></div><div><h3>Clean dog at the door</h3><p>Brushed, trimmed, smelling good and very pleased about it.</p></div></div></div></section>
+
+<section id="area"><div class="w ag"><div><h2>On the road around Hinesville</h2><p class="sub">Not sure if you are on the route? Just ask.</p><div class="towns"><span>Hinesville</span><span>Midway</span><span>Allenhurst</span><span>Walthourville</span><span>Ludowici</span><span>Richmond Hill</span></div></div>
+  <div class="map"><iframe loading="lazy" title="Map of the area" src="https://maps.google.com/maps?q=Hinesville%2C%20GA&z=10&output=embed"></iframe></div></div></section>
+
+<div class="end"><div class="w"><h2>Someone needs a bath.</h2><div class="cta"><a class="btn" href="tel:+19124326675">Call (912) 432-6675</a><a class="btn o" href="#price">See a sample price</a></div><div class="foot"><span>Shampoochies</span><span>Hinesville, GA</span><span>(912) 432-6675</span></div></div></div>
+
+<div class="demo" id="demo"><button class="x" onclick="this.parentNode.remove()" aria-label="Close">×</button><div><b>Hi there, this preview was made just for Shampoochies.</b><span>Like it? It can be live on your own domain within a week, with your photos and prices.</span></div><a class="btn" href="mailto:stechlook@gmail.com?subject=Website%20for%20Shampoochies">Reply to claim it</a><small>Private preview by <a href="https://shadinotatech.com/work/" target="_blank">Shadinota Tech</a>, not the official site of Shampoochies.</small></div>
+
+<script>
+const SHOT=location.search.includes('shot'),CALM=matchMedia('(prefers-reduced-motion:reduce)').matches,$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+if(SHOT)document.documentElement.classList.add('shot');
+const NAME=$('.logo').textContent.trim(),A=getComputedStyle(document.documentElement).getPropertyValue('--a').trim();
+['var(--a)','#e8573f','#2b6f9e','#e39a12','#3d8a5f','#8a4f9e'].forEach((c,i)=>{const b=$$('.bd')[i];if(b)b.style.setProperty('--b',c)});
+
+/* the dog: about 3,000 hairs, each one shaggy (g=0) or groomed (g=1) */
+const cv=$('#dog'),cx=cv.getContext('2d'),COATS=[['#efe2c9','#9a8161'],['#cf9145','#7b5a35'],['#6d4a36','#4c3b30'],['#a4abb5','#77705f']];
+let coat=0,H=[],foam=[],S=1,ox=0,oy=0,W=0,HH=0,wrap=0,raf=0;
+let sd=7;const R=()=>(sd=(sd*16807)%2147483647)/2147483647,N=()=>R()+R()-1,mix=(a,b,t)=>a+(b-a)*t;
+const rgb=h=>[1,3,5].map(i=>parseInt(h.substr(i,2),16));
+function hair(l,x,y,dir,long,short,sh){H.push({l,x,y,d:dir,m:dir+N()*1.15,L:long*(.6+R()*.7),s:short*(.75+R()*.5),v:(R()-.5)*.3+(sh||0),k:N()*.9,g:x>0?1:0,w:3+R()*2.4})}
+function fill(l,n,ex,ey,rx,ry,rot,f){for(let i=0;i<n;i++){const a=R()*6.283,r=Math.sqrt(R()),px=Math.cos(a)*rx*r,py=Math.sin(a)*ry*r,x=ex+px*Math.cos(rot)-py*Math.sin(rot),y=ey+px*Math.sin(rot)+py*Math.cos(rot);f(l,x,y,r)}}
+const out=(x,y,cx0,cy0,dn)=>Math.atan2((y-cy0)+dn,(x-cx0));
+fill(0,850,0,235,165,150,0,(l,x,y)=>hair(l,x,y,out(x,y,0,120,150),66,27,-.05));
+fill(1,1000,0,0,136,122,0,(l,x,y)=>hair(l,x,y,out(x,y,0,10,x*x/500+18),60,24));
+[-1,1].forEach(s=>fill(2,340,s*138,22,40,92,s*-.16,(l,x,y)=>hair(l,x,y,out(x,y,s*112,-120,90),70,26,-.13)));
+fill(3,360,0,52,70,42,0,(l,x,y)=>hair(l,x,y,out(x,y,0,30,34),50,17,.09));
+fill(4,210,0,-62,92,30,0,(l,x,y)=>hair(l,x,y,1.571+x/-190+(x<0?.25:-.25)*-1,104,24,.05));
+fill(5,150,-100,268,37,20,0,(l,x,y)=>hair(l,x,y,1.571+N()*.4,26,13,.04));fill(5,150,100,268,37,20,0,(l,x,y)=>hair(l,x,y,1.571+N()*.4,26,13,.04));
+H.sort((a,b)=>a.l-b.l||(b.y-a.y));H.forEach(h=>h.t=h.g);
+const Lr=[0,1,2,3,4,5].map(l=>H.filter(h=>h.l===l));
+const avg=(a,f)=>{let s=0,n=0;for(const h of a)if(!f||f(h)){s+=h.g;n++}return n?s/n:0};
+function col(g,v){const c=rgb(COATS[coat][0]),d=rgb(COATS[coat][1]);return'rgb('+c.map((x,i)=>Math.max(0,Math.min(255,Math.round(mix(d[i],x,g)*(1+v))))).join()+')'}
+function strands(a){cx.lineCap='round';for(const h of a){const g=h.g,len=mix(h.L,h.s,g),d=mix(h.m,h.d,g),k=h.k*(1-g*.7),x2=h.x+Math.cos(d)*len,y2=h.y+Math.sin(d)*len+(1-g)*10,mx=h.x+Math.cos(d+k)*len*.55,my=h.y+Math.sin(d+k)*len*.55;cx.strokeStyle=col(g,h.v+(1-g)*h.k*.12);cx.lineWidth=mix(h.w*1.15,h.w,g);cx.beginPath();cx.moveTo(h.x,h.y);cx.quadraticCurveTo(mx,my,x2,y2);cx.stroke()}}
+function ell(x,y,rx,ry,r,c){cx.fillStyle=c;cx.beginPath();cx.ellipse(x,y,rx,ry,r||0,0,7);cx.fill()}
+function halfEll(x,y,rx,ry,r,v){const l=avg(H,h=>h.x<0),q=avg(H,h=>h.x>=0),gr=cx.createLinearGradient(-60,0,60,0);gr.addColorStop(0,col(l,v));gr.addColorStop(1,col(q,v));ell(x,y,rx,ry,r,gr)}
+function rr(x,y,w,h,r){cx.beginPath();cx.roundRect(x,y,w,h,r)}
+function nameLines(){if(NAME.length<=16)return[NAME];const w=NAME.split(' ');let best=[NAME],bl=99;for(let i=1;i<w.length;i++){const a=w.slice(0,i).join(' '),b=w.slice(i).join(' '),m=Math.max(a.length,b.length);if(m<bl){bl=m;best=[a,b]}}return best}
+function draw(){
+  raf=0;const dpr=Math.min(2,devicePixelRatio||1);if(cv.width!==Math.round(W*dpr)||cv.height!==Math.round(HH*dpr)){cv.width=Math.round(W*dpr);cv.height=Math.round(HH*dpr)}
+  cx.setTransform(1,0,0,1,0,0);cx.clearRect(0,0,cv.width,cv.height);cx.setTransform(dpr*S,0,0,dpr*S,dpr*ox,dpr*oy);
+  const all=avg(H),done=all>.93;
+  // foam behind
+  for(let i=0;i<13;i++)ell(-292+i*48.5,268-Math.sin(i*2.1)*13,37+Math.sin(i*4.3)*9,35,0,i%2?'#fff':'#f1f5fb');
+  halfEll(0,240,158,150,0,-.2);strands(Lr[0]);
+  halfEll(0,2,132,120,0,-.16);strands(Lr[1]);
+  halfEll(-138,24,36,90,.16,-.26);halfEll(138,24,36,90,-.16,-.26);strands(Lr[2]);
+  // eyes
+  [-1,1].forEach(s=>{ell(s*50,-14,19,20,0,'#17141a');ell(s*50+6,-21,6.500,7,0,'#fff');ell(s*50-6,-7,3,3,0,'#ffffffa0')});
+  halfEll(0,50,64,38,0,-.02);strands(Lr[3]);
+  strands(Lr[4]);
+  if(done){ell(0,84,17,22,0,'#ef7f8b');cx.strokeStyle='#d5606f';cx.lineWidth=3;cx.beginPath();cx.moveTo(0,74);cx.lineTo(0,96);cx.stroke()}
+  cx.strokeStyle='#2a2126';cx.lineWidth=5;cx.lineCap='round';cx.beginPath();cx.moveTo(0,42);cx.lineTo(0,62);cx.moveTo(-30,64);cx.quadraticCurveTo(-14,80,0,62);cx.quadraticCurveTo(14,80,30,64);cx.stroke();
+  cx.fillStyle='#1d181c';cx.beginPath();cx.moveTo(-26,20);cx.quadraticCurveTo(0,8,26,20);cx.quadraticCurveTo(24,40,0,47);cx.quadraticCurveTo(-24,40,-26,20);cx.fill();ell(-9,21,7,3.500,-.2,'#ffffff80');
+  if(wrap>0){cx.save();cx.translate(0,158);cx.scale(wrap,wrap);cx.fillStyle=A;cx.strokeStyle='#00000030';cx.lineWidth=3;[-1,1].forEach(s=>{cx.beginPath();cx.moveTo(0,0);cx.bezierCurveTo(s*26,-46,s*92,-46,s*84,0);cx.bezierCurveTo(s*92,46,s*26,46,0,0);cx.fill();cx.stroke();cx.beginPath();cx.moveTo(s*20,0);cx.lineTo(s*56,-8);cx.moveTo(s*20,5);cx.lineTo(s*52,12);cx.stroke()});rr(-17,-19,34,38,12);cx.fill();cx.stroke();cx.restore()}
+  // tub
+  cx.fillStyle='#fff';cx.beginPath();cx.moveTo(-292,300);cx.lineTo(292,300);cx.bezierCurveTo(286,470,250,560,190,600);cx.lineTo(-190,600);cx.bezierCurveTo(-250,560,-286,470,-292,300);cx.fill();
+  cx.fillStyle='#1c203010';cx.fillRect(-291,304,582,15);
+  cx.fillStyle='#fff';rr(-316,276,632,34,17);cx.fill();cx.fillStyle='#1c20300d';rr(-316,296,632,14,7);cx.fill();
+  const ln=nameLines();let fs=ln.length>1?44:54;cx.textAlign='center';cx.textBaseline='middle';do{cx.font='700 '+fs+"px DynaPuff, 'Trebuchet MS', sans-serif";fs-=1}while(fs>18&&Math.max(...ln.map(t=>cx.measureText(t).width))>484);
+  cx.fillStyle=A;ln.forEach((t,i)=>cx.fillText(t,0,(ln.length>1?387:380)+(i-(ln.length-1)/2)*(fs+7)));
+  // paws on the rim
+  halfEll(-100,272,38,22,0,-.08);halfEll(100,272,38,22,0,-.08);strands(Lr[5]);
+  cx.strokeStyle='#2a212670';cx.lineWidth=3.500;[-100,100].forEach(x=>[-12,12].forEach(o=>{cx.beginPath();cx.moveTo(x+o,282);cx.lineTo(x+o,294);cx.stroke()}));
+  for(const b of foam){cx.globalAlpha=Math.min(1,b.a);ell(b.x,b.y,b.r,b.r,0,'#ffffffb8');cx.strokeStyle='#ffffff';cx.lineWidth=2;cx.stroke();ell(b.x-b.r*.35,b.y-b.r*.35,b.r*.22,b.r*.22,0,'#fff')}cx.globalAlpha=1;
+}
+const need=()=>{if(!raf)raf=requestAnimationFrame(step)};
+function step(){let mv=false;for(const h of H)if(Math.abs(h.t-h.g)>.004){h.g+=(h.t-h.g)*.2;mv=true}else h.g=h.t;
+  foam=foam.filter(b=>(b.a-=.016)>0&&(b.y-=b.u,b.x+=Math.sin(b.y/16)*.8,true));const full=avg(H)>.93,to=full?1:0;if(Math.abs(wrap-to)>.01){wrap+=(to-wrap)*.17;mv=true}else wrap=to;
+  draw();if(mv||foam.length)need();else say()}
+function say(){const p=avg(H);$('#msg').textContent=p>.93?'Good dog. All done.':p>.62?'Nearly there.':p<.12?'Oh no. Mud.':'Half done. Brush the rest.';$('#all').textContent=p>.93?'Muddy again':'Finish the groom'}
+function brush(x,y,r){let n=0;for(const h of H){if(h.t<1&&(h.x-x)**2+(h.y+14-y)**2<r*r){h.t=1;n++}}if(n>3&&!CALM&&foam.length<46)for(let i=0;i<Math.min(3,n/8);i++)foam.push({x:x+N()*40,y:y+N()*30,r:6+R()*15,a:1.1,u:.7+R()*1.2});if(n)need()}
+function size(){W=cv.clientWidth;HH=cv.clientHeight;S=Math.min(W/672,HH/(innerWidth<=860?745:720));ox=W/2;oy=HH-S*(innerWidth<=860?565:520);if(raf){cancelAnimationFrame(raf);raf=0}draw()}
+let last=null,mine=false;const at=e=>{const b=cv.getBoundingClientRect();return[(e.clientX-b.left-ox)/S,(e.clientY-b.top-oy)/S]};
+cv.onpointerdown=e=>{mine=true;last=at(e);brush(...last,58)};
+cv.onpointermove=e=>{if(!last&&e.pointerType!=='mouse')return;const p=at(e);if(last){const q=last,n=Math.ceil(Math.hypot(p[0]-q[0],p[1]-q[1])/28);for(let i=1;i<=n;i++)brush(mix(q[0],p[0],i/n),mix(q[1],p[1],i/n),58);last=p;mine=true}};
+addEventListener('pointerup',()=>last=null);addEventListener('pointercancel',()=>last=null);
+$('#all').onclick=()=>{mine=true;if(avg(H)>.93){H.forEach(h=>h.t=0);need();return}if(CALM){H.forEach(h=>h.t=1);return need()}let y=-200;const t=setInterval(()=>{for(let x=-190;x<=190;x+=70)brush(x,y,56);y+=34;if(y>330){clearInterval(t);H.forEach(h=>h.t=1);need()}},55)};
+$$('#coat button').forEach((b,i)=>b.onclick=()=>{coat=i;$$('#coat button').forEach(x=>x.setAttribute('aria-pressed',x===b));need()});
+size();addEventListener('resize',size);if(document.fonts)Promise.all([document.fonts.load("700 40px DynaPuff"),document.fonts.ready]).then(size);
+
+/* sample price */
+const DOG='<svg style="--s:SZ" viewBox="0 0 120 92" fill="currentColor" aria-hidden="true"><path d="M8 40Q-2 22 8 12q5-3 7 2-2 12 7 20h44q8-2 12-12 3-14 16-15 9-1 13 7l10 4q4 2 2 7-3 8-14 8-4 1-5 8-1 14-8 18v31q0 4-4 4h-7q-3 0-3-4V68H38v20q0 4-4 4h-7q-3 0-3-4V66Q12 60 14 44q-4 0-6-4z"/><path d="M88 8q-10 2-11 15-1 10 5 11 6 0 8-9 2-10-2-17z" fill="var(--a)" stroke="currentColor" stroke-width="3"/><circle cx="100" cy="17" r="2.600" fill="var(--a)"/></svg>';
+const base=[55,68,82,104,132],mins=[50,60,75,95,120],C=[['Short',.82,.75],['Wavy',1,1],['Double coat',1.12,1.2],['Doodle or curly',1.28,1.35]],T=[['Smooth',0,0],['A few knots',10,12],['Matted',28,30]],X=[['Teeth brushing',10,5],['Nail grinding',10,8],['De-shedding',18,15],['Flea bath',15,10]];
+let z=1,c=3,t=0,xs=new Set();
+$('#sizes').innerHTML=['34%','50%','64%','78%','90%'].map((s,i)=>`<button class="sz" aria-label="${['Tiny','Small','Medium','Large','Giant'][i]} dog" aria-pressed="${i===z}">${DOG.replace('SZ',s)}</button>`).join('');
+const mk=(id,a,on)=>{$(id).innerHTML=a.map((o,i)=>`<button aria-pressed="false">${o[0]}</button>`).join('');$$(id+' button').forEach((b,i)=>b.onclick=()=>{on(i);calc()})};
+mk('#oc',C,i=>c=i);mk('#ot',T,i=>t=i);mk('#ox',X,i=>xs.has(i)?xs.delete(i):xs.add(i));$$('.sz').forEach((b,i)=>b.onclick=()=>{z=i;calc()});
+function calc(){
+  const p=(q,f)=>$$(q).forEach((b,i)=>b.setAttribute('aria-pressed',f(i)));p('.sz',i=>i===z);p('#oc button',i=>i===c);p('#ot button',i=>i===t);p('#ox button',i=>xs.has(i));
+  let $p=base[z]*C[c][1]+T[t][1],m=mins[z]*C[c][2],ex=0;xs.forEach(i=>{$p+=X[i][1];ex+=X[i][2]});const r=v=>Math.round(v/5)*5;$('#pr').textContent='$'+r($p)+' to $'+r($p*1.18);
+  const parts=[['Bath',m*.27,'#bfe3f5'],['Dry',m*.28,'#ffe3a3'],['Brush',m*.12+T[t][2],'#f7c4b4'],['Trim',m*.33,'#cfe6c4']];if(ex)parts.push(['Extras',ex+6,'#ddcdf0']);
+  $('#bar').innerHTML=parts.map(q=>`<i style="flex:${q[1].toFixed(1)};background:${q[2]}">${q[0]}</i>`).join('');const M=r(m+T[t][2]+ex);$('#tm').textContent='About '+(M>=60?Math.floor(M/60)+' hr '+(M%60?M%60+' min':''):M+' min')+' with your dog';
+}
+calc();
+</script>
+</body>
+</html>

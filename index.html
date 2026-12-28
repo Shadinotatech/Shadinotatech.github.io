@@ -404,10 +404,6 @@ footer{padding:64px 0 40px;margin-top:120px;border-top:1px solid var(--line)}
           </div>
         </article>
 
-        <!-- Coming-soon apps are hidden from the page until they are live on Google Play.
-             To show one again, move its <article> out of this <template>. -->
-        <template id="coming-soon-apps">
-        
         <!-- ===== APP: Jar Cannon ===== -->
         <article class="app rv" style="--tint:rgba(233,193,106,.26)">
           <div class="app-vis">
@@ -418,20 +414,25 @@ footer{padding:64px 0 40px;margin-top:120px;border-top:1px solid var(--line)}
             <div class="app-top">
               <img src="/jar-cannon/img/icon.webp" alt="Jar Cannon icon" width="64" height="64">
               <div><h3 class="h">Jar Cannon</h3><span class="tag">Bubble shooter &amp; colour sort puzzle · Android</span></div>
-              <span class="status">Coming soon</span>
+              <span class="status live">Live</span>
             </div>
             <p>Aim a golden lotus cannon in a night garden, pop glowing bubbles and catch their colours in glass jars. Fill, pour and sort before your shots run out.</p>
             <ul class="feats"><li>One-finger aim</li><li>Garden Shop</li><li>Seasons &amp; festivals</li><li>Monthly league</li><li>English &amp; Bangla</li><li>Plays offline</li></ul>
             <div class="app-actions">
-              <!-- When it's live: change this span to a link to https://play.google.com/store/apps/details?id=com.shadinotatech.jarcannon -->
-              <span class="play soon" aria-label="Jar Cannon on Google Play — coming soon">
+              <a class="play" href="https://play.google.com/store/apps/details?id=com.shadinotatech.jarcannon" target="_blank" rel="noopener" aria-label="Get Jar Cannon on Google Play">
                 <svg viewBox="0 0 24 24"><path fill="#4fe3c1" d="M3.6 1.8 13.3 11.5 3.6 21.2c-.3-.2-.5-.6-.5-1V2.8c0-.4.2-.8.5-1Z"/><path fill="#8b9cff" d="m16.6 8.2-3.3 3.3-9.7-9.7c.4-.3 1-.3 1.5 0l11.5 6.4Z"/><path fill="#fff" d="m16.6 14.8-11.5 6.4c-.5.3-1.1.3-1.5 0l9.7-9.7 3.3 3.3Z"/><path fill="#a1a1aa" d="m20.3 12.9-3.7 1.9-3.3-3.3 3.3-3.3 3.7 2c.9.5.9 1.8 0 2.7Z"/></svg>
-                <span><small>Coming soon on</small><strong>Google Play</strong></span></span>
+                <span><small>Get it on</small><strong>Google Play</strong></span></a>
               <a class="btn sm" href="/jar-cannon/">Learn more</a>
               <a class="txtlink" href="/jar-cannon/privacy.html">Privacy policy</a>
             </div>
           </div>
         </article>
+
+        <!-- Coming-soon apps are hidden from the page until they are live on Google Play.
+             To show one again, move its <article> out of this <template>. -->
+        <template id="coming-soon-apps">
+        
+
 
         </template>
 

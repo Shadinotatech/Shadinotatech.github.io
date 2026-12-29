@@ -5,6 +5,7 @@ slug: intern-id-card
 date: 2026-12-26
 category: Workflows
 keywords: intern id card, internship id card, intern badge, trainee id card, apprentice id card, intern id card format
+image_alt: A laughing young intern jumps on a giant ID card with skateboard wheels, with pencils and sticky notes flying around
 ---
 
 <div class="keytakeaways" markdown="1">

@@ -5,6 +5,7 @@ slug: press-id-card
 date: 2026-12-27
 category: Industries
 keywords: press id card, media id card, journalist id card design, reporter id card, news agency id card, press card
+image_alt: An ID card on a black lanyard hangs under stage lights, surrounded by microphones and cameras
 ---
 
 <div class="keytakeaways" markdown="1">

@@ -6,6 +6,7 @@ date: 2026-12-24
 updated: 2026-12-26
 category: Workflows
 keywords: temporary id card, temporary employee id card, temporary badge, temporary staff pass, new joiner id card, temporary id card format
+image_alt: Two tiny office workers pull a rope to peel off a calendar sheet with an ID card on it
 ---
 
 <div class="keytakeaways" markdown="1">

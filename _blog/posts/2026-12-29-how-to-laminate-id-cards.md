@@ -5,6 +5,7 @@ slug: how-to-laminate-id-cards
 date: 2026-12-29
 category: Printing
 keywords: how to laminate id card, id card lamination, laminating pouch size for id card, laminate id card at home, hot vs cold lamination, id card pouch micron
+image_alt: Two tiny workers on a hanging platform push a red roller up a giant ID card, sealing it under clear glossy film
 ---
 
 <div class="keytakeaways" markdown="1">

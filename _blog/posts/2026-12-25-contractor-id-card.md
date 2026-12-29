@@ -5,6 +5,7 @@ slug: contractor-id-card
 date: 2026-12-25
 category: Workflows
 keywords: contractor id card, contractor badge, vendor id card, third party staff id card, construction worker id card, contractor id card format
+image_alt: A yellow tower crane lowers a giant ID card onto a steel building while three small builders guide it in
 ---
 
 <div class="keytakeaways" markdown="1">

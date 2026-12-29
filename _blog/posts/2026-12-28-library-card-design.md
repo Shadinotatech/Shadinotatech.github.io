@@ -5,6 +5,7 @@ slug: library-card-design
 date: 2026-12-28
 category: Design
 keywords: library card design, library card template, library membership card, school library card, library card size, library barcode number
+image_alt: A library card rises out of a giant open book like a paper pop-up while a tiny reader climbs a ladder leaning on it
 ---
 
 <div class="keytakeaways" markdown="1">

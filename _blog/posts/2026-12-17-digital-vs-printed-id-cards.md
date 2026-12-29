@@ -5,6 +5,7 @@ slug: digital-vs-printed-id-cards
 date: 2026-12-17
 category: Guides
 keywords: digital id card vs physical, digital employee id, id card on phone, digital id card for students, printed vs digital id card, mobile id card
+image_alt: An ID card rises out of a glowing phone screen while a tiny technician pushes a cube of light
 ---
 
 <div class="keytakeaways" markdown="1">

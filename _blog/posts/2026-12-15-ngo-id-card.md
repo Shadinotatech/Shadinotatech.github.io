@@ -6,6 +6,7 @@ date: 2026-12-15
 updated: 2026-12-22
 category: Industries
 keywords: ngo id card, volunteer id card, field staff id card, ngo staff id card, ngo volunteer card, how to verify ngo worker
+image_alt: Many hands lift a field worker's ID card together above green rice fields at sunrise
 ---
 
 <div class="keytakeaways" markdown="1">

@@ -5,6 +5,7 @@ slug: bilingual-id-card-bangla-english
 date: 2026-12-11
 category: Design
 keywords: bangla id card, bilingual id card, id card in bangla, bangla font for id card, bangla and english id card, unicode bangla font
+image_alt: A green ID card with a Bangla name and English details stands where an orange and a blue ribbon meet, with two tiny friends sliding down the ribbons
 ---
 
 <div class="keytakeaways" markdown="1">

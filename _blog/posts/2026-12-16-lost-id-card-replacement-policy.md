@@ -5,6 +5,7 @@ slug: lost-id-card-replacement-policy
 date: 2026-12-16
 category: Workflows
 keywords: lost id card, id card replacement, duplicate id card, lost id card policy, id card replacement fee, what to do if you lose your work id card
+image_alt: Three tiny rescuers in yellow raincoats pull an ID card back with ropes before it slips into a street drain in the rain
 ---
 
 <div class="keytakeaways" markdown="1">

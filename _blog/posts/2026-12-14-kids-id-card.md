@@ -5,6 +5,7 @@ slug: kids-id-card
 date: 2026-12-14
 category: Guides
 keywords: kids id card, kindergarten id card, child id card for school, child safety id card, preschool id card, child emergency id card
+image_alt: A play group ID card with a teddy bear picture floats down under a striped fabric parachute with a plush teddy bear holding its edge
 ---
 
 <div class="keytakeaways" markdown="1">

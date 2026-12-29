@@ -6,6 +6,7 @@ date: 2026-12-13
 updated: 2026-12-23
 category: Guides
 keywords: id card security features, prevent fake id cards, hologram id card, holographic overlay id card, tamper evident id card, how to check if an id card is fake
+image_alt: A tiny detective shines a torch on a dark ID card with fine gold lines while a blank copy behind it shatters like glass
 ---
 
 <div class="keytakeaways" markdown="1">

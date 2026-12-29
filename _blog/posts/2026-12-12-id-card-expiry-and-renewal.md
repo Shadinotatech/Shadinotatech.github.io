@@ -6,6 +6,7 @@ date: 2026-12-12
 updated: 2026-12-16
 category: Workflows
 keywords: id card validity date, id card expiry date, id card expiration date, id card renewal process, how long are employee id cards valid, valid until date on id card
+image_alt: An ID card stands in desert sand beside a giant hourglass while the wind blows sand away and a tiny worker carries a brass gear
 ---
 
 <div class="keytakeaways" markdown="1">

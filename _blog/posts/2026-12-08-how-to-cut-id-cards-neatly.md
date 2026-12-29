@@ -6,6 +6,7 @@ date: 2026-12-08
 updated: 2026-12-29
 category: Printing
 keywords: how to cut id cards, id card corner cutter, paper trimmer for id cards, rounded corner id card, laminate before or after cutting, id card die cutter
+image_alt: A tiny craftsman rides a rotary cutter along the edge of a giant ID card on a green cutting mat
 ---
 
 <div class="keytakeaways" markdown="1">

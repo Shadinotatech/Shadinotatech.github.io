@@ -5,6 +5,11 @@ Reads _blog/posts/*.md (front matter + Markdown) and writes:
   blog/<slug>/index.html, blog/<slug>/og.png, blog/index.html, blog/feed.xml,
   sitemap.xml, and the "From the blog" block on index.html.
 
+Feature images: put a finished 1200x630 JPG at blog/<slug>/<slug>.jpg and add
+"image_alt: ..." to the post's front matter. The build then uses it at the top of
+the article, in every card and as og:image. This script only reads that file and
+never writes it. Posts without one keep the title card (og.png).
+
 Usage:  python3 _blog/build.py          (run from anywhere)
 Needs:  pip install markdown pillow
 """
@@ -89,7 +94,21 @@ def words(md_text):
 
 
 def fmt_date(d):
-    return dt.date.fromisoformat(d).strftime("%-d %B %Y")
+    day = dt.date.fromisoformat(d)
+    return f"{day.day} {day.strftime('%B %Y')}"
+
+
+def has_feature(p):
+    return (OUT / p["slug"] / f"{p['slug']}.jpg").is_file()
+
+
+def image_name(p):
+    return f"{p['slug']}.jpg" if has_feature(p) else "og.png"
+
+
+def image_alt(p):
+    """Alt text for a feature image. Title cards only repeat the title, so theirs stays empty."""
+    return html.escape(p.get("image_alt") or p["title"]) if has_feature(p) else ""
 
 # ---------------------------------------------------------------- OG image
 
@@ -264,14 +283,16 @@ CTA_HTML = f"""<aside class="cta" aria-label="CardCraft app">
 
 def card(p):
     return f"""<a class="pcard" href="/blog/{p['slug']}/">
-<img src="/blog/{p['slug']}/og.png" alt="" loading="lazy" width="1200" height="630">
+<img src="/blog/{p['slug']}/{image_name(p)}" alt="{image_alt(p)}" loading="lazy" width="1200" height="630">
 <div class="pb"><span class="c">{html.escape(p['category'])}</span><h3 class="h">{html.escape(p['title'])}</h3>
 <p>{html.escape(p['description'])}</p><span class="d">{fmt_date(p['date'])} · {p['minutes']} min read</span></div></a>"""
 
 
 def post_page(p, related):
     url = f"{SITE}/blog/{p['slug']}/"
-    og = f"{url}og.png"
+    og = f"{url}{image_name(p)}"
+    hero = f"""
+<figure style="margin:32px 0 0"><img src="/blog/{p['slug']}/{image_name(p)}" alt="{image_alt(p)}" width="1200" height="630" fetchpriority="high" style="display:block;width:100%;border-radius:20px;border:1px solid var(--line)"></figure>""" if has_feature(p) else ""
     body = p["html"]
     # inline CTA marker or after the 3rd h2
     if "<!-- cta -->" in body:
@@ -308,7 +329,7 @@ def post_page(p, related):
 <header class="post-head"><span class="cat">{html.escape(p['category'])}</span>
 <h1 class="h">{html.escape(p['title'])}</h1>
 <p class="lede">{html.escape(p['description'])}</p>
-<div class="meta"><span>By {AUTHOR}</span><span><time datetime="{p['date']}">{fmt_date(p['date'])}</time>{upd}</span><span>{p['minutes']} min read</span></div></header>
+<div class="meta"><span>By {AUTHOR}</span><span><time datetime="{p['date']}">{fmt_date(p['date'])}</time>{upd}</span><span>{p['minutes']} min read</span></div></header>{hero}
 <div class="layout">
 <article class="prose">{body}
 {CTA_HTML if '<aside class="cta"' not in body else ''}
@@ -365,7 +386,7 @@ def home_block(posts):
     start, end = "<!-- BLOG:START -->", "<!-- BLOG:END -->"
     if start not in s:
         return
-    cards = "".join(f"""<a class="bcard rv" href="/blog/{p['slug']}/"><img src="/blog/{p['slug']}/og.png" alt="" width="1200" height="630"><div><span>{html.escape(p['category'])} · {p['minutes']} min</span><h3 class="h">{html.escape(p['title'])}</h3></div></a>""" for p in posts[:3])
+    cards = "".join(f"""<a class="bcard rv" href="/blog/{p['slug']}/"><img src="/blog/{p['slug']}/{image_name(p)}" alt="{image_alt(p)}" width="1200" height="630"><div><span>{html.escape(p['category'])} · {p['minutes']} min</span><h3 class="h">{html.escape(p['title'])}</h3></div></a>""" for p in posts[:3])
     block = f"""{start}
   <section class="sec" id="blog" style="padding-top:0">
     <div class="wrap">
@@ -400,7 +421,7 @@ def main():
         others.sort(key=lambda o: (o["category"] != p["category"], o["date"] < p["date"]))
         d = OUT / p["slug"]
         d.mkdir(parents=True, exist_ok=True)
-        if not (d / "og.png").exists() or os.environ.get("REBUILD_OG"):
+        if not has_feature(p) and (not (d / "og.png").exists() or os.environ.get("REBUILD_OG")):
             make_og(p["title"], p["category"], d / "og.png")
         (d / "index.html").write_text(post_page(p, others[:3]), encoding="utf-8")
     OUT.mkdir(exist_ok=True)

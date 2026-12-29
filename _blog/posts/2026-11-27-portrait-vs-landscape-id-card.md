@@ -5,6 +5,7 @@ slug: portrait-vs-landscape-id-card
 date: 2026-11-27
 category: Design
 keywords: portrait vs landscape id card, vertical id card, horizontal id card, id card orientation, vertical vs horizontal badge, slot punch position
+image_alt: A man pushes a balance scale with an upright ID card on a lanyard in one pan and a sideways ID card with a wallet in the other
 ---
 
 <div class="keytakeaways" markdown="1">

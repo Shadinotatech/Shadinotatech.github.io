@@ -5,6 +5,7 @@ slug: id-card-color-coding
 date: 2026-12-23
 category: Design
 keywords: id card color coding, color coded id badges, id badge colors meaning, access level colors, department color id card, colour blind safe id badge
+image_alt: Blue, red and green paint pours from three buckets and turns into three ID cards in the same colours while a tiny painter slides down the blue stream
 ---
 
 <div class="keytakeaways" markdown="1">

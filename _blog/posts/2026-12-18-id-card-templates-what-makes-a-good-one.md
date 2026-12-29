@@ -5,6 +5,7 @@ slug: id-card-templates-what-makes-a-good-one
 date: 2026-12-18
 category: Design
 keywords: id card template, free id card template, editable id card template, id card template size, printable id card template, id card template for word
+image_alt: The claw of an arcade machine lifts one glowing ID card out of a pile of blank cards while a tiny player holds the joystick
 ---
 
 <div class="keytakeaways" markdown="1">

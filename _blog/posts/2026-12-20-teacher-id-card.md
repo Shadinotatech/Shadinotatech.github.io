@@ -5,6 +5,7 @@ slug: teacher-id-card
 date: 2026-12-20
 category: Industries
 keywords: teacher id card, teacher id card design, school staff id card, faculty id card, teacher id card format, substitute teacher badge
+image_alt: An ID card bursts out of a green school blackboard in a cloud of coloured chalk dust while a tiny teacher draws with a giant chalk
 ---
 
 <div class="keytakeaways" markdown="1">

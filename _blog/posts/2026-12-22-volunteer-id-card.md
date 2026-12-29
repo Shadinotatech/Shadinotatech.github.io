@@ -5,6 +5,7 @@ slug: volunteer-id-card
 date: 2026-12-22
 category: Industries
 keywords: volunteer id card, volunteer badge, volunteer id card design, event volunteer badge, ngo volunteer card, volunteer id card format
+image_alt: Two ID cards on orange and teal lanyards fly down to a crowd of raised hands while a tiny volunteer swings on the ribbon
 ---
 
 <div class="keytakeaways" markdown="1">

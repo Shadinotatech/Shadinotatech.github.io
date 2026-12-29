@@ -5,6 +5,7 @@ slug: security-guard-id-card
 date: 2026-12-21
 category: Industries
 keywords: security guard id card, security guard badge, security company id card, guard id card design, security staff id card, security guard id card bangladesh
+image_alt: A giant ID card stands in the rain at night, lit by the torch of a small watchman with a dog in a yellow raincoat
 ---
 
 <div class="keytakeaways" markdown="1">

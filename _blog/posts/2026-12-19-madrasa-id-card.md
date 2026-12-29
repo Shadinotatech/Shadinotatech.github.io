@@ -5,6 +5,7 @@ slug: madrasa-id-card
 date: 2026-12-19
 category: Industries
 keywords: madrasa id card, madrasa student id card, madrasah id card, islamic school id card, qawmi madrasa id card, hifz student id card
+image_alt: An ID card floats in a green and gold pointed arch in morning light, with star-shaped tiles, lanterns and white paper birds around it
 ---
 
 <div class="keytakeaways" markdown="1">

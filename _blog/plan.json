@@ -1,5 +1,5 @@
 {
-  "_about": "Keyword plan for the shadinotatech.com blog (CardCraft – ID Card Maker cluster). Research: 2026-11-15. Head terms like 'id card maker' are dominated by big tool pages (Canva, Fotor, Kittl, Pixlr), so the plan targets long-tail, practical 'how to' and spec queries where real product experience (A4 print sheets, 300 DPI, bulk Excel import, Bangladesh print market) gives an edge. Publish in order; set status to 'published' with the date and slug when done. Pillar = how-to-make-id-cards-on-your-phone; every cluster post links to the pillar and to 1-2 siblings. Added posts 36-45 on 2026-12-20 (teacher, guard, volunteer, colour coding, temporary, contractor, intern, press, library, lamination).",
+  "_about": "Keyword plan for the shadinotatech.com blog (CardCraft – ID Card Maker cluster). Research: 2026-11-15. Head terms like 'id card maker' are dominated by big tool pages (Canva, Fotor, Kittl, Pixlr), so the plan targets long-tail, practical 'how to' and spec queries where real product experience (A4 print sheets, 300 DPI, bulk Excel import, Bangladesh print market) gives an edge. Publish in order; set status to 'published' with the date and slug when done. Pillar = how-to-make-id-cards-on-your-phone; every cluster post links to the pillar and to 1-2 siblings. Added posts 36-45 on 2026-12-20 (teacher, guard, volunteer, colour coding, temporary, contractor, intern, press, library, lamination). Added posts 46-75 on 2026-12-29: each primary keyword or a close variant appears in Google autocomplete; search volumes not measured, check them before writing.",
   "posts": [
     {
       "n": 1,
@@ -657,6 +657,426 @@
       "intent": "how-to",
       "angle": "Pouch sizes (65×95 mm etc.), micron thickness, trimming margins, hot vs cold, BDT costs, common faults.",
       "published": "2026-12-29"
+    },
+    {
+      "n": 46,
+      "status": "todo",
+      "slug": "how-to-make-id-card-in-word",
+      "primary": "how to make id card in word",
+      "secondary": [
+        "make id card in ms word",
+        "id card word format",
+        "how to make id card in word step by step",
+        "create id card template in word"
+      ],
+      "intent": "how-to",
+      "angle": "Exact page and table settings for a CR80 card in Word, locking the photo box, mail merge from Excel and why photos do not merge by themselves, printing at 100%. Honest limit: when Word stops being practical and an ID card app is faster."
+    },
+    {
+      "n": 47,
+      "status": "todo",
+      "slug": "gym-membership-card-design",
+      "primary": "gym membership card design",
+      "secondary": [
+        "gym membership card",
+        "gym id card",
+        "gym membership card template",
+        "gym trainer id card"
+      ],
+      "intent": "how-to",
+      "angle": "Member card and trainer card side by side: member number, plan, start and expiry date, photo to stop card sharing, sweat-proof finish, rules for the back. Builds on the general membership card post, does not repeat it."
+    },
+    {
+      "n": 48,
+      "status": "todo",
+      "slug": "admit-card-design",
+      "primary": "admit card design",
+      "secondary": [
+        "exam admit card",
+        "admit card design for school",
+        "admit card format",
+        "admit card design in ms word"
+      ],
+      "intent": "how-to",
+      "angle": "A school's own exam admit card: fields, roll and seat number, exam schedule table, instructions, signature, how many fit on A4, checking against the student ID card at the door. Not for public board or government exam cards."
+    },
+    {
+      "n": 49,
+      "status": "todo",
+      "slug": "driver-id-card",
+      "primary": "driver id card",
+      "secondary": [
+        "driver id card format",
+        "driver id card design",
+        "school bus driver id card",
+        "bus driver id badge"
+      ],
+      "intent": "how-to",
+      "angle": "A company's or school's card for its own drivers: fields, vehicle type, emergency number, licence expiry kept in the register and not copied as a licence, bigger name for passengers. Clear line: this is not a driving licence and must not look like one."
+    },
+    {
+      "n": 50,
+      "status": "todo",
+      "slug": "id-card-background-design",
+      "primary": "id card background design",
+      "secondary": [
+        "id card background",
+        "id card background color",
+        "id card background png",
+        "id card background image"
+      ],
+      "intent": "how-to",
+      "angle": "How to choose a background that keeps text readable: contrast figures, light areas behind text, pattern strength in percent, image size in pixels at 300 DPI with bleed, five safe recipes and five that fail in print."
+    },
+    {
+      "n": 51,
+      "status": "todo",
+      "slug": "hotel-staff-id-card",
+      "primary": "hotel staff id card",
+      "secondary": [
+        "hotel id card",
+        "hotel employee id card format",
+        "hotel staff id card design",
+        "hotel name badge"
+      ],
+      "intent": "how-to",
+      "angle": "Two items for hotels: guest-facing name badge and back-of-house photo card. Fields by department (front desk, housekeeping, kitchen, security), first name only in front of guests, languages, lost cards and master keys kept apart."
+    },
+    {
+      "n": 52,
+      "status": "todo",
+      "slug": "employee-id-card-policy",
+      "primary": "employee id card policy",
+      "secondary": [
+        "id card policy for employees sample",
+        "employee id card rules and regulations",
+        "id card terms and conditions",
+        "id badge policy"
+      ],
+      "intent": "template",
+      "angle": "Ready-to-copy one-page policy: who gets a card, wearing it, lost card, forgotten card, sharing, return on leaving, privacy. Short and long version, plus what to print on the back. Links to the lost card and renewal posts; note to check local labour law."
+    },
+    {
+      "n": 53,
+      "status": "todo",
+      "slug": "barcode-on-id-card",
+      "primary": "barcode id card",
+      "secondary": [
+        "employee id card with barcode",
+        "employee id barcode",
+        "barcode size for id card",
+        "barcode vs qr code id card"
+      ],
+      "intent": "how-to",
+      "angle": "Which barcode for an ID number (Code 128 and Code 39 compared), width worked out for a 7-digit number, height, quiet zone, printing at 300 DPI, testing with a cheap USB scanner, where it fits on the card. QR has its own post: compare briefly and link."
+    },
+    {
+      "n": 54,
+      "status": "todo",
+      "slug": "delivery-man-id-card",
+      "primary": "delivery man id card",
+      "secondary": [
+        "delivery id card",
+        "courier id card",
+        "delivery id card template",
+        "delivery rider id card"
+      ],
+      "intent": "how-to",
+      "angle": "For small courier companies and shops with their own riders: fields a customer can check at the door, verification phone or QR, photo size, rain-proof card, when a rider leaves. Own company only, never another courier's brand."
+    },
+    {
+      "n": 55,
+      "status": "todo",
+      "slug": "sports-player-id-card",
+      "primary": "player id card",
+      "secondary": [
+        "player id card design",
+        "sports id card",
+        "player id card template",
+        "player identity card"
+      ],
+      "intent": "how-to",
+      "angle": "School and club tournaments: team, jersey number, age group, date of birth check, validity for one event, team-sheet match, printing a squad of 15 on two A4 sheets, holder rules during play."
+    },
+    {
+      "n": 56,
+      "status": "todo",
+      "slug": "id-card-hole-punch-guide",
+      "primary": "id card hole punch",
+      "secondary": [
+        "id card slot punch",
+        "id card hole punch size",
+        "id card hole punch machine",
+        "id card hole puncher"
+      ],
+      "intent": "buying guide",
+      "angle": "Slot size and distance from the edge from punch makers' data, drawn to scale, where the slot goes on portrait and landscape cards, keeping logo and photo clear, hand punch vs stapler punch vs desktop, laminated cards that split and how to avoid it."
+    },
+    {
+      "n": 57,
+      "status": "todo",
+      "slug": "restaurant-staff-id-card",
+      "primary": "restaurant id card",
+      "secondary": [
+        "restaurant staff id card design",
+        "restaurant employee id card",
+        "cafe staff id card",
+        "restaurant manager id card"
+      ],
+      "intent": "how-to",
+      "angle": "Dining room badge vs kitchen card: first name, role, what to do where lanyards are not allowed near food, washable finish, trainee label, small-cafe version with five people."
+    },
+    {
+      "n": 58,
+      "status": "todo",
+      "slug": "id-card-paper-type-and-gsm",
+      "primary": "id card paper type",
+      "secondary": [
+        "best paper for id card printing",
+        "id card paper gsm",
+        "id card paper name",
+        "id card paper size"
+      ],
+      "intent": "buying guide",
+      "angle": "Table of paper and sheet types (250 to 300 gsm card, glossy photo paper, synthetic, PVC and dragon sheets): thickness, printer type, laminating, water, price ranges checked on the day. Decision table by number of cards and budget."
+    },
+    {
+      "n": 59,
+      "status": "todo",
+      "slug": "construction-worker-id-card",
+      "primary": "construction worker id card",
+      "secondary": [
+        "construction id card",
+        "construction id card design",
+        "construction worker id card format",
+        "site id card"
+      ],
+      "intent": "how-to",
+      "angle": "A company's own site card: trade, blood group, emergency phone, safety training date, helmet or lanyard placement, dust-proof holder, daily labour. Differs from the contractor card post: own workers and site safety, not outside firms."
+    },
+    {
+      "n": 60,
+      "status": "todo",
+      "slug": "make-id-card-in-canva",
+      "primary": "how to make id card in canva",
+      "secondary": [
+        "make id card in canva",
+        "how to make bulk id card in canva",
+        "how to make student id card in canva",
+        "id card size in canva"
+      ],
+      "intent": "how-to",
+      "angle": "Exact custom size with bleed, safe zone guides, bulk create from a sheet and its current limits checked on the day, download settings for print, A4 layout problem and ways around it. Fair comparison with an app made for ID cards."
+    },
+    {
+      "n": 61,
+      "status": "todo",
+      "slug": "hostel-id-card",
+      "primary": "hostel id card",
+      "secondary": [
+        "hostel id card format",
+        "hostel id card design",
+        "hostel warden id card",
+        "student hostel id card"
+      ],
+      "intent": "how-to",
+      "angle": "Resident card and warden card: room and bed number kept changeable, meal plan, in and out times on the back, guardian phone, night gate check, separate colour from the college card, year-end return."
+    },
+    {
+      "n": 62,
+      "status": "todo",
+      "slug": "id-card-bleed-size",
+      "primary": "id card bleed size",
+      "secondary": [
+        "id card bleed",
+        "id card safe zone",
+        "cr80 bleed size",
+        "id card size with bleed in pixels"
+      ],
+      "intent": "reference",
+      "angle": "One table: trim, bleed and safe zone in mm, inches and pixels at 300 and 600 DPI for 1.6 mm and 3 mm bleed, with a drawing to scale, white-edge problem explained, how to check a file before printing."
+    },
+    {
+      "n": 63,
+      "status": "todo",
+      "slug": "photographer-id-card",
+      "primary": "photographer id card",
+      "secondary": [
+        "photographer id card design",
+        "photographer id card template",
+        "event photographer badge",
+        "freelance photographer id card"
+      ],
+      "intent": "how-to",
+      "angle": "A studio's or freelancer's own card: studio name, portfolio QR, event-day pass vs yearly card, what it does not give you (no press or official access), portrait layout that shows style."
+    },
+    {
+      "n": 64,
+      "status": "todo",
+      "slug": "id-card-printing-business",
+      "primary": "id card printing business",
+      "secondary": [
+        "id card printing business plan",
+        "pvc card printing business",
+        "pvc id card printing business",
+        "id card making business"
+      ],
+      "intent": "guide",
+      "angle": "Starting small from a print shop or home in Bangladesh or India: three setups with cost lists from current listings, cost per card worked out, pricing method, order form, delivery days, checking who orders, refusing fake and government IDs. No income promises."
+    },
+    {
+      "n": 65,
+      "status": "todo",
+      "slug": "student-pick-up-card",
+      "primary": "student pick up card",
+      "secondary": [
+        "parent pick up card",
+        "student pick up card template",
+        "school pickup authorization card",
+        "kindergarten pick up card"
+      ],
+      "intent": "how-to",
+      "angle": "A card for the adult who collects the child: child's code and class, adult's photo and relation, valid term, number of cards per family, gate routine, lost card, what not to print about the child."
+    },
+    {
+      "n": 66,
+      "status": "todo",
+      "slug": "event-staff-badge",
+      "primary": "event staff badge",
+      "secondary": [
+        "event staff badge design",
+        "event staff badge template",
+        "crew id card",
+        "event team badge"
+      ],
+      "intent": "how-to",
+      "angle": "Badges for the people who run the event: crew, stage, security, vendor, media; big role word, zone letters, day colours, readable at 3 metres (letter height worked out), back with radio channel and duty phone. Not the guest badge post."
+    },
+    {
+      "n": 67,
+      "status": "todo",
+      "slug": "pharmacy-id-card",
+      "primary": "pharmacy id card",
+      "secondary": [
+        "pharmacy id card design",
+        "pharmacy id card template",
+        "pharmacist id card",
+        "medical shop id card"
+      ],
+      "intent": "how-to",
+      "angle": "Shop staff card for a pharmacy: who is the pharmacist and who is an assistant, registration number only if real and current, first name for customers, clean layout, easy-to-wipe card. Not a licence."
+    },
+    {
+      "n": 68,
+      "status": "todo",
+      "slug": "id-card-logo-size-and-placement",
+      "primary": "id card logo",
+      "secondary": [
+        "id card logo size",
+        "id card logo png",
+        "id card logo design",
+        "school logo on id card"
+      ],
+      "intent": "how-to",
+      "angle": "How big a logo should be on a CR80 card in mm and pixels, file type and transparent PNG, light and dark versions, long horizontal logos, two logos (school and board or partner), keeping the slot hole away. Before and after drawings."
+    },
+    {
+      "n": 69,
+      "status": "todo",
+      "slug": "shop-staff-id-card",
+      "primary": "shop id card",
+      "secondary": [
+        "shop id card design",
+        "store id card",
+        "shop id card format",
+        "retail staff id card"
+      ],
+      "intent": "how-to",
+      "angle": "Showrooms, supermarkets and small shops: name and role customers can read, sales staff vs cashier vs store room, counter number, trainee, seasonal staff cards, one-page set for a shop of eight."
+    },
+    {
+      "n": 70,
+      "status": "todo",
+      "slug": "salon-membership-card",
+      "primary": "salon membership card",
+      "secondary": [
+        "salon membership card design",
+        "salon membership card ideas",
+        "salon membership card terms and conditions",
+        "beauty parlour membership card"
+      ],
+      "intent": "how-to",
+      "angle": "Member levels, visit stamps or number, validity, what benefits to print and what to keep off, ready-to-copy terms for the back, matching appointment card, small-batch printing."
+    },
+    {
+      "n": 71,
+      "status": "todo",
+      "slug": "id-card-request-form",
+      "primary": "id card request form",
+      "secondary": [
+        "id card request form template",
+        "id card application form",
+        "id card data collection form",
+        "id card information form"
+      ],
+      "intent": "template",
+      "angle": "Copy-ready form for staff and students: which fields to ask, photo rules, consent line, checking spelling with a signed proof, turning answers into an Excel list with the right column names, what not to collect."
+    },
+    {
+      "n": 72,
+      "status": "todo",
+      "slug": "alumni-id-card",
+      "primary": "alumni id card",
+      "secondary": [
+        "alumni card",
+        "alumni id card design",
+        "alumni association id card",
+        "university alumni card"
+      ],
+      "intent": "how-to",
+      "angle": "For associations and reunions: batch and department, lifetime or yearly validity, member number, photo then or now, benefits only if agreed, reunion-day badge on the same design."
+    },
+    {
+      "n": 73,
+      "status": "todo",
+      "slug": "sales-representative-id-card",
+      "primary": "sales representative id card",
+      "secondary": [
+        "sales executive id card",
+        "sales executive id card design",
+        "sales person id card",
+        "marketing executive id card"
+      ],
+      "intent": "how-to",
+      "angle": "For people who visit shops and homes: territory, verification phone, photo, validity of 6 to 12 months, no commission or cash rules on the card, what a customer should check, card back when they leave."
+    },
+    {
+      "n": 74,
+      "status": "todo",
+      "slug": "club-and-association-id-card",
+      "primary": "association id card",
+      "secondary": [
+        "club id card design",
+        "society id card format",
+        "association id card design",
+        "club id card template"
+      ],
+      "intent": "how-to",
+      "angle": "Clubs, societies, unions and housing committees: member vs committee card, post and term of office, member number, yearly renewal without a new design, who signs, member list. Own members only, no official-looking seals."
+    },
+    {
+      "n": 75,
+      "status": "todo",
+      "slug": "name-badge-vs-id-card",
+      "primary": "name badge vs id card",
+      "secondary": [
+        "name badge vs name tag",
+        "id vs badge",
+        "types of name badges",
+        "staff name badge size"
+      ],
+      "intent": "comparison",
+      "angle": "Clear difference in a table: purpose, fields, size, photo, material, cost, who sees it. Decision chart for office, shop, school, hospital and event, and when you need both. Common badge sizes in mm."
     }
   ]
 }

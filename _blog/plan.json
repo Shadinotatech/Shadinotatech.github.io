@@ -645,7 +645,7 @@
     },
     {
       "n": 45,
-      "status": "todo",
+      "status": "published",
       "slug": "how-to-laminate-id-cards",
       "primary": "how to laminate id card",
       "secondary": [
@@ -655,7 +655,8 @@
         "hot vs cold lamination"
       ],
       "intent": "how-to",
-      "angle": "Pouch sizes (65×95 mm etc.), micron thickness, trimming margins, hot vs cold, BDT costs, common faults."
+      "angle": "Pouch sizes (65×95 mm etc.), micron thickness, trimming margins, hot vs cold, BDT costs, common faults.",
+      "published": "2026-12-29"
     }
   ]
 }

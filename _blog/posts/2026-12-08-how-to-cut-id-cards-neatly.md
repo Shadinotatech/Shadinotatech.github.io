@@ -3,7 +3,7 @@ title: How to Cut ID Cards Neatly: Tools, Cut Order and Round Corners
 description: How to cut ID cards neatly: the right tools for each budget, the cut order for an A4 sheet, when to laminate, the sealed edge that stops peeling, and R3 corners.
 slug: how-to-cut-id-cards-neatly
 date: 2026-12-08
-updated: 2026-12-09
+updated: 2026-12-29
 category: Printing
 keywords: how to cut id cards, id card corner cutter, paper trimmer for id cards, rounded corner id card, laminate before or after cutting, id card die cutter
 ---
@@ -143,7 +143,7 @@ Work backwards from the finished card. For a 3 mm sealed edge on every side:
 
 For a 2 mm seal, the paper is 81.6 × 50 mm. Design the card at the reduced size you chose (CardCraft lets you set a custom size in mm), print, cut the paper cards out, then place them in an A4 pouch with at least 12 mm between them (or one per card-size pouch). After laminating, trim each card to 85.6 × 54 mm. Remember the safe zone still applies inside the smaller paper card.
 
-Card-size pouches are sold in **54 × 86 mm** and **65 × 95 mm** (for example Fellowes and GBC, often 125 micron). The 65 × 95 mm pouch leaves room to trim down to an exact CR80 card with a sealed edge, as in the diagram above.
+Card-size pouches are sold in **54 × 86 mm** and **65 × 95 mm** (for example Fellowes and GBC, often 125 micron). The 65 × 95 mm pouch leaves room to trim down to an exact CR80 card with a sealed edge, as in the diagram above. For choosing pouch thickness, laminator settings and fixing bubbles, see our step-by-step guide on [how to laminate ID cards](/blog/how-to-laminate-id-cards/).
 
 ### Trim only when the pouch is cool
 

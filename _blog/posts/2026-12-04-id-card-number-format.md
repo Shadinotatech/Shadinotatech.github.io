@@ -6,6 +6,7 @@ date: 2026-12-04
 updated: 2026-12-06
 category: Guides
 keywords: employee id number format, how to create employee id numbers, employee id examples, student id number format, id card numbering, check digit
+image_alt: A detective turns a giant brass lock beside an ID card with number 20487, with the words Crack the Number
 ---
 
 <div class="keytakeaways" markdown="1">

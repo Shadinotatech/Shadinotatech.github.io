@@ -6,6 +6,7 @@ date: 2026-11-24
 updated: 2026-12-27
 category: Design
 keywords: event badge design, name badge size, conference badge font size, 4x3 badge, event badge template, qr code on event badge
+image_alt: Balloons lift a giant speaker badge above a festival crowd, beside the words Be Seen in stage lights
 ---
 
 <div class="keytakeaways" markdown="1">

@@ -6,6 +6,7 @@ date: 2026-11-22
 updated: 2026-12-10
 category: Printing
 keywords: pvc id card printing, pvc id card printing at home, inkjet pvc card, a4 pvc sheet id card, pvc id card price in bangladesh, dragon sheet id card
+image_alt: A PVC ID card splashes out of a water tray on a kitchen table with a home printer behind, beside the words PVC at Home
 ---
 
 <div class="keytakeaways" markdown="1">

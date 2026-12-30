@@ -6,6 +6,7 @@ date: 2026-11-26
 updated: 2026-12-18
 category: Design
 keywords: id card design ideas, id card color combination, modern id card design, id card background, id card layout, id card colour scheme
+image_alt: A peacock on a stage with a tail made of eight different ID card designs, beside the words 8 Ways to Stand Out
 ---
 
 <div class="keytakeaways" markdown="1">

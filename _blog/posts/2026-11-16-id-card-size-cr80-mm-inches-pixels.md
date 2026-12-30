@@ -6,6 +6,7 @@ date: 2026-11-16
 updated: 2026-11-24
 category: Design
 keywords: id card size in pixels, cr80 card size, standard id card size in mm, id card size 300 dpi, cr79 cr100 size, id card bleed and safe zone
+image_alt: Surveyors measure a giant ID card with a yellow tape in the desert, beside the words How Big Is It
 ---
 
 <div class="keytakeaways" markdown="1">

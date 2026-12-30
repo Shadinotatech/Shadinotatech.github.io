@@ -5,6 +5,7 @@ slug: how-to-make-id-card-in-word
 date: 2026-12-30
 category: Guides
 keywords: how to make id card in word, make id card in ms word, id card word format, create id card template in word, word mail merge id card with photo, id card size in word
+image_alt: A finished ID card springs out of an open key on a giant keyboard while an office worker jumps, beside the words Word to Card
 ---
 
 <div class="keytakeaways" markdown="1">

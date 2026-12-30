@@ -5,6 +5,7 @@ slug: id-card-holder-and-lanyard-guide
 date: 2026-12-09
 category: Buying guides
 keywords: id card holder size, badge holder size, lanyard id card, id card holder types, badge reel, breakaway lanyard
+image_alt: A tailor on a ladder compares a leather holder with a giant ID card in a boutique, beside the words Find the Right Fit
 ---
 
 <div class="keytakeaways" markdown="1">

@@ -6,6 +6,7 @@ date: 2026-11-29
 updated: 2026-12-17
 category: Design
 keywords: qr code on id card, id card with qr code, barcode on id card, id card verification, qr code size on id card, qr code for staff attendance
+image_alt: Tiny builders with cranes and cubes work around the back of an ID card with a QR code, beside the words Scan Me Right
 ---
 
 <div class="keytakeaways" markdown="1">

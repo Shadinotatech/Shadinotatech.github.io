@@ -6,6 +6,7 @@ date: 2026-12-07
 updated: 2026-12-11
 category: Design
 keywords: id card font size, best font for id card, id card typography, font size for name on id card, minimum font size for printing, bangla font for id card
+image_alt: A small crew holds up a giant magnifying glass with the words Can You Read It, next to a clear ID card
 ---
 
 <div class="keytakeaways" markdown="1">

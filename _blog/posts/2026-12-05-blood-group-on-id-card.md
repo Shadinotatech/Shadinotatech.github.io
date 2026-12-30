@@ -5,6 +5,7 @@ slug: blood-group-on-id-card
 date: 2026-12-05
 category: Guides
 keywords: blood group on id card, emergency contact on id card, medical info on id card, blood group format, blood group in bangla, blood group verification
+image_alt: A glass red drop hangs beside an ID card that shows blood group O-, with the words One Line Saves Time
 ---
 
 <div class="keytakeaways" markdown="1">

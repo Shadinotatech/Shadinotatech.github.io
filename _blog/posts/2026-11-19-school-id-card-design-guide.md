@@ -6,6 +6,7 @@ date: 2026-11-19
 category: Design
 updated: 2026-12-20
 keywords: school id card design, student id card format, student id card template, madrasa id card, school id card back side, student id card fields
+image_alt: School children run to a giant student ID card between two gate pillars, beside the words Ready for School
 ---
 
 <div class="keytakeaways" markdown="1">

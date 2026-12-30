@@ -5,6 +5,7 @@ slug: coaching-center-id-card
 date: 2026-12-03
 category: Industries
 keywords: coaching center id card, coaching student id card, tuition id card, batch id card, coaching institute id card, coaching centre id card
+image_alt: Students climb a pencil ladder up a stack of books to a coaching center ID card, beside the words One Card One Batch
 ---
 
 <div class="keytakeaways" markdown="1">

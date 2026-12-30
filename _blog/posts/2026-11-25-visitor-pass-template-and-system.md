@@ -6,6 +6,7 @@ date: 2026-11-25
 updated: 2026-12-24
 category: Workflows
 keywords: visitor pass, visitor id card, visitor badge template, temporary id card, visitor pass system, visitor log book
+image_alt: A visitor pass opens like a door in an office reception while a visitor looks up, beside the words Who Is Visiting
 ---
 
 <div class="keytakeaways" markdown="1">

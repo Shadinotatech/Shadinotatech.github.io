@@ -6,6 +6,7 @@ date: 2026-11-15
 updated: 2026-12-08
 category: Printing
 keywords: how to print id cards on a4 paper, how many id cards on a4 sheet, print id card at home, id card a4 layout, double sided id card printing
+image_alt: A printer sends out an A4 sheet with ten ID cards while a man rides on top, beside the words Print 10 at Once
 ---
 
 <div class="keytakeaways" markdown="1">

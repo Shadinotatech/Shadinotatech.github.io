@@ -6,6 +6,7 @@ date: 2026-11-18
 category: Design
 updated: 2026-12-07
 keywords: employee id card design, what to include on employee id card, staff id card format, office id card, employee id card back side, employee badge privacy
+image_alt: A crane and a small crew add a photo, blood group and barcode to an employee ID card, beside the words What Goes on It
 ---
 
 <div class="keytakeaways" markdown="1">

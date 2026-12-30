@@ -5,6 +5,7 @@ slug: university-id-card-design
 date: 2026-12-02
 category: Design
 keywords: university id card, college id card, college id card format, student id card university, university id card validity, university student id number format
+image_alt: A university ID card stands like a gate on a stone bridge to a campus, beside the words Campus Pass
 ---
 
 <div class="keytakeaways" markdown="1">

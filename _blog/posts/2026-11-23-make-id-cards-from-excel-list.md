@@ -6,6 +6,7 @@ date: 2026-11-23
 category: Workflows
 updated: 2026-12-30
 keywords: id card from excel data, bulk id card maker, id card csv import, mass id card printing, id card mail merge, excel to id card
+image_alt: A worker surfs down a waterfall of spreadsheet cells towards a finished ID card, beside the words List to Cards
 ---
 
 <div class="keytakeaways" markdown="1">

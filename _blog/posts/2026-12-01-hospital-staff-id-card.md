@@ -5,6 +5,7 @@ slug: hospital-staff-id-card
 date: 2026-12-01
 category: Industries
 keywords: hospital id card, hospital staff id card, doctor id card, nurse id badge, medical staff id card, hospital id badge colour coding
+image_alt: A staff nurse ID card hangs from a giant stethoscope in a hospital lobby, beside the words Who Is on Duty
 ---
 
 <div class="keytakeaways" markdown="1">

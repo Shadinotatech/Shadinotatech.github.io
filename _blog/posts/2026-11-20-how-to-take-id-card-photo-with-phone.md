@@ -5,6 +5,7 @@ slug: how-to-take-id-card-photo-with-phone
 date: 2026-11-20
 category: Photos
 keywords: how to take id card photo, id card photo background, id photo tips, passport size photo for id card, id card photo size in pixels, id photo with phone
+image_alt: A photographer takes a phone photo and the light turns it into a finished ID card, beside the words Smile Click Done
 ---
 
 <div class="keytakeaways" markdown="1">

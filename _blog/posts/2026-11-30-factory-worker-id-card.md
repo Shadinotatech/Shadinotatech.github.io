@@ -6,6 +6,7 @@ date: 2026-11-30
 updated: 2026-12-21
 category: Industries
 keywords: factory worker id card, garments id card format, worker id card bangladesh, industrial id card, factory id card design, garment worker id card fields
+image_alt: Welding sparks bounce off a giant factory worker ID card with two workers in front, beside the words Built for Work
 ---
 
 <div class="keytakeaways" markdown="1">

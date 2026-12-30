@@ -5,6 +5,7 @@ slug: transparent-signature-for-id-card
 date: 2026-11-28
 category: Design
 keywords: transparent signature for id card, how to make signature transparent, signature png for id card, authorized signature on id card, signature size on id card, remove white background from signature
+image_alt: A calligrapher rides a giant fountain pen next to an ID card back with a clean signature, beside the words Sign It Clean
 ---
 
 <div class="keytakeaways" markdown="1">

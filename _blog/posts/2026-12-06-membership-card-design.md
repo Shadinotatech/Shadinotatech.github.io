@@ -6,6 +6,7 @@ date: 2026-12-06
 updated: 2026-12-28
 category: Design
 keywords: membership card design, club membership card, membership card template, member id card, membership card renewal, membership card size
+image_alt: A doorman bows to a black and gold membership card rising from a velvet envelope, beside the words Join the Club
 ---
 
 <div class="keytakeaways" markdown="1">

@@ -6,6 +6,7 @@ date: 2026-11-21
 category: Design
 updated: 2026-12-12
 keywords: back side of id card, id card back design, id card back side text, if found return id card text, id card terms and conditions, id card back side in bangla
+image_alt: The front and the back of one ID card turn in a ring of light above an acrobat, beside the words Flip It Over
 ---
 
 <div class="keytakeaways" markdown="1">

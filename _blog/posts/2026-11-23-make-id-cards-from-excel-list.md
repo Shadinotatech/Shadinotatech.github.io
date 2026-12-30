@@ -4,6 +4,7 @@ description: Make ID cards from Excel data without retyping: the column layout, 
 slug: make-id-cards-from-excel-list
 date: 2026-11-23
 category: Workflows
+updated: 2026-12-30
 keywords: id card from excel data, bulk id card maker, id card csv import, mass id card printing, id card mail merge, excel to id card
 ---
 
@@ -174,7 +175,7 @@ In [CardCraft](/cardcraft/), step 4 is importing an Excel or CSV file, step 5 is
 
 The method above uses a dedicated ID card tool. Two desktop routes are also common:
 
-- **Word mail merge.** Fine for text-only badges: set up a label sheet, connect the Excel list and insert merge fields. Photos are harder: Word needs a nested `INCLUDEPICTURE` field that points to each image's full file path, and the pictures often need a manual refresh (F9) before they show. See Microsoft's notes on the [IncludePicture field](https://support.microsoft.com/en-au/word/field-codes-includepicture-field).
+- **Word mail merge.** Fine for text-only badges: set up a label sheet, connect the Excel list and insert merge fields. Photos are harder: Word needs a nested `INCLUDEPICTURE` field that points to each image's full file path, and the pictures often need a manual refresh (F9) before they show. See Microsoft's notes on the [IncludePicture field](https://support.microsoft.com/en-au/word/field-codes-includepicture-field). Our step-by-step guide on [how to make an ID card in Word](/blog/how-to-make-id-card-in-word/) gives the exact label settings and the photo field that works.
 - **Design software data merge** (InDesign, Illustrator variables, Inkscape extensions, Canva-style bulk create). Powerful if you already use the software, but you set the card size, bleed and A4 imposition yourself.
 
 All routes need the same clean sheet.

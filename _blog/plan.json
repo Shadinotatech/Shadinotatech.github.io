@@ -1,1084 +1,1084 @@
 {
- "_about": "Keyword plan for the shadinotatech.com blog (CardCraft – ID Card Maker cluster). Research: 2026-11-15. Head terms like 'id card maker' are dominated by big tool pages (Canva, Fotor, Kittl, Pixlr), so the plan targets long-tail, practical 'how to' and spec queries where real product experience (A4 print sheets, 300 DPI, bulk Excel import, Bangladesh print market) gives an edge. Publish in order; set status to 'published' with the date and slug when done. Pillar = how-to-make-id-cards-on-your-phone; every cluster post links to the pillar and to 1-2 siblings. Added posts 36-45 on 2026-12-20 (teacher, guard, volunteer, colour coding, temporary, contractor, intern, press, library, lamination). Added posts 46-75 on 2026-12-29: each primary keyword or a close variant appears in Google autocomplete; search volumes not measured, check them before writing.",
- "posts": [
-  {
-   "n": 1,
-   "status": "published",
-   "slug": "how-to-print-id-cards-on-a4-paper",
-   "primary": "how to print id cards on a4 paper",
-   "secondary": [
-    "how many id cards on a4 sheet",
-    "print id card at home",
-    "id card a4 layout",
-    "duplex id card printing"
-   ],
-   "intent": "how-to",
-   "angle": "Exact A4 math for CR80 (10-up vs 8-up), margins, cut marks, 100% scale, front/back alignment, paper/PVC sheet choices, cutting. Diagram of A4 layout.",
-   "published": "2026-11-15"
-  },
-  {
-   "n": 2,
-   "status": "published",
-   "slug": "id-card-size-cr80-mm-inches-pixels",
-   "primary": "id card size in pixels",
-   "secondary": [
-    "cr80 card size",
-    "standard id card size in mm",
-    "id card size 300 dpi",
-    "cr79 cr100 size"
-   ],
-   "intent": "reference",
-   "angle": "One definitive size table (mm/in/px at 300 and 600 DPI), corner radius, thickness, bleed and safe zone, portrait vs landscape, badge sizes (4x3, 3R, 4R, A6).",
-   "published": "2026-11-16"
-  },
-  {
-   "n": 3,
-   "status": "published",
-   "slug": "how-to-make-id-cards-on-your-phone",
-   "primary": "how to make id card on mobile",
-   "secondary": [
-    "id card maker app",
-    "id card maker for android",
-    "make id card with photo on phone"
-   ],
-   "intent": "pillar how-to",
-   "angle": "PILLAR. End-to-end workflow on a phone: plan fields, photos, template, data import, print/export, quality checks. Links to every cluster post.",
-   "published": "2026-11-17"
-  },
-  {
-   "n": 4,
-   "status": "published",
-   "slug": "employee-id-card-design-what-to-include",
-   "primary": "employee id card design",
-   "secondary": [
-    "what to include on employee id card",
-    "staff id card format",
-    "office id card"
-   ],
-   "intent": "how-to",
-   "angle": "Front vs back field checklist, hierarchy, privacy (what NOT to print), examples by company size.",
-   "published": "2026-11-18"
-  },
-  {
-   "n": 5,
-   "status": "published",
-   "slug": "school-id-card-design-guide",
-   "primary": "school id card design",
-   "secondary": [
-    "student id card format",
-    "student id card template",
-    "madrasa id card"
-   ],
-   "intent": "how-to",
-   "angle": "Fields for students (class, section, roll, guardian phone, blood group), age-appropriate privacy, yearly renewal workflow for schools and madrasas.",
-   "published": "2026-11-19"
-  },
-  {
-   "n": 6,
-   "status": "published",
-   "slug": "how-to-take-id-card-photo-with-phone",
-   "primary": "how to take id card photo",
-   "secondary": [
-    "id card photo background",
-    "id photo tips",
-    "passport size photo for id card"
-   ],
-   "intent": "how-to",
-   "angle": "Lighting, plain background, framing, head size ratio, batch photo day for a whole school/office, common rejects.",
-   "published": "2026-11-20"
-  },
-  {
-   "n": 7,
-   "status": "published",
-   "slug": "what-to-put-on-the-back-of-an-id-card",
-   "primary": "back side of id card",
-   "secondary": [
-    "id card back design",
-    "id card back side text",
-    "if found return id card text",
-    "id card terms and conditions",
-    "id card back side in bangla"
-   ],
-   "intent": "how-to",
-   "angle": "Ready-to-copy back-side text blocks (if found, terms, emergency, validity), layout tips.",
-   "published": "2026-11-21"
-  },
-  {
-   "n": 8,
-   "status": "published",
-   "slug": "pvc-id-card-printing-at-home",
-   "primary": "pvc id card printing",
-   "secondary": [
-    "inkjet pvc card",
-    "a4 pvc sheet id card",
-    "pvc id card price in bangladesh",
-    "pvc id card printing at home",
-    "dragon sheet id card"
-   ],
-   "intent": "how-to/commercial",
-   "angle": "Inkjet PVC cards vs A4 PVC/'dragon' sheets vs laminated paper vs card printers; cost per card; Bangladesh price ranges.",
-   "published": "2026-11-22"
-  },
-  {
-   "n": 9,
-   "status": "published",
-   "slug": "make-id-cards-from-excel-list",
-   "primary": "id card from excel data",
-   "secondary": [
-    "bulk id card maker",
-    "id card csv import",
-    "mass id card printing"
-   ],
-   "intent": "how-to",
-   "angle": "Preparing a clean spreadsheet (column names, ID numbers, photo filenames), import, bulk photos, checking errors.",
-   "published": "2026-11-23"
-  },
-  {
-   "n": 10,
-   "status": "published",
-   "slug": "event-badge-design-and-sizes",
-   "primary": "event badge design",
-   "secondary": [
-    "name badge size",
-    "conference badge font size",
-    "4x3 badge",
-    "event badge template",
-    "qr code on event badge"
-   ],
-   "intent": "how-to",
-   "angle": "Name-first hierarchy, readable font sizes, badge sizes, color-coding attendee types, QR check-in.",
-   "published": "2026-11-24"
-  },
-  {
-   "n": 11,
-   "status": "published",
-   "slug": "visitor-pass-template-and-system",
-   "primary": "visitor pass",
-   "secondary": [
-    "visitor id card",
-    "visitor badge template",
-    "temporary id card",
-    "visitor pass system",
-    "visitor log book"
-   ],
-   "intent": "how-to",
-   "angle": "Reusable vs daily passes, numbering, color/date coding, return process, what to print.",
-   "published": "2026-11-25"
-  },
-  {
-   "n": 12,
-   "status": "published",
-   "slug": "id-card-design-ideas",
-   "primary": "id card design ideas",
-   "secondary": [
-    "id card color combination",
-    "modern id card design",
-    "id card background",
-    "id card layout"
-   ],
-   "intent": "inspiration",
-   "angle": "Practical design patterns (header band, side stripe, photo-left, full art background) with contrast/readability rules.",
-   "published": "2026-11-26"
-  },
-  {
-   "n": 13,
-   "status": "published",
-   "slug": "portrait-vs-landscape-id-card",
-   "primary": "portrait vs landscape id card",
-   "secondary": [
-    "vertical id card",
-    "horizontal id card",
-    "id card orientation"
-   ],
-   "intent": "comparison",
-   "angle": "When each works (lanyard vs clip vs wallet), layout implications, holders.",
-   "published": "2026-11-27"
-  },
-  {
-   "n": 14,
-   "status": "published",
-   "slug": "transparent-signature-for-id-card",
-   "primary": "transparent signature for id card",
-   "secondary": [
-    "how to make signature transparent",
-    "signature png for id card",
-    "authorized signature on id card"
-   ],
-   "intent": "how-to",
-   "angle": "Capture signature on paper with phone, remove background, size and placement on card.",
-   "published": "2026-11-28"
-  },
-  {
-   "n": 15,
-   "status": "published",
-   "slug": "qr-code-on-id-card",
-   "primary": "qr code on id card",
-   "secondary": [
-    "barcode on id card",
-    "id card with qr code",
-    "id card verification"
-   ],
-   "intent": "how-to",
-   "angle": "What to encode (and not), size for reliable scanning, placement, privacy.",
-   "published": "2026-11-29"
-  },
-  {
-   "n": 16,
-   "status": "published",
-   "slug": "factory-worker-id-card",
-   "primary": "factory worker id card",
-   "secondary": [
-    "garments id card format",
-    "worker id card bangladesh",
-    "industrial id card"
-   ],
-   "intent": "how-to",
-   "angle": "RMG/factory needs: worker ID numbering, section/line, blood group, large readable numbers, durable printing, turnover workflow.",
-   "published": "2026-11-30"
-  },
-  {
-   "n": 17,
-   "status": "published",
-   "slug": "hospital-staff-id-card",
-   "primary": "hospital id card",
-   "secondary": [
-    "doctor id card",
-    "nurse id badge",
-    "medical staff id card"
-   ],
-   "intent": "how-to",
-   "angle": "Role colors, large role labels, infection-control friendly holders, privacy.",
-   "published": "2026-12-01"
-  },
-  {
-   "n": 18,
-   "status": "published",
-   "slug": "university-id-card-design",
-   "primary": "university id card",
-   "secondary": [
-    "college id card",
-    "college id card format",
-    "student id card university"
-   ],
-   "intent": "how-to",
-   "angle": "Session/batch, department, validity per academic year, library/exam uses.",
-   "published": "2026-12-02"
-  },
-  {
-   "n": 19,
-   "status": "published",
-   "slug": "coaching-center-id-card",
-   "primary": "coaching center id card",
-   "secondary": [
-    "coaching student id card",
-    "tuition id card",
-    "batch id card",
-    "coaching institute id card"
-   ],
-   "intent": "how-to",
-   "angle": "Batch/course fields, cheap fast printing, fee-paid validity tricks.",
-   "published": "2026-12-03"
-  },
-  {
-   "n": 20,
-   "status": "published",
-   "slug": "id-card-number-format",
-   "primary": "employee id number format",
-   "secondary": [
-    "how to create employee id numbers",
-    "student roll number system",
-    "id card numbering"
-   ],
-   "intent": "how-to",
-   "angle": "Numbering schemes (year+dept+serial), check digits, avoiding personal data in IDs.",
-   "published": "2026-12-04"
-  },
-  {
-   "n": 21,
-   "status": "published",
-   "slug": "blood-group-on-id-card",
-   "primary": "blood group on id card",
-   "secondary": [
-    "emergency contact on id card",
-    "medical info id card"
-   ],
-   "intent": "how-to",
-   "angle": "Why it's common in Bangladesh/South Asia, accuracy, consent, placement.",
-   "published": "2026-12-05"
-  },
-  {
-   "n": 22,
-   "status": "published",
-   "slug": "membership-card-design",
-   "primary": "membership card design",
-   "secondary": [
-    "club membership card",
-    "membership card template",
-    "member id card"
-   ],
-   "intent": "how-to",
-   "angle": "Clubs, associations, gyms: member number, validity, renewal stickers vs reprint.",
-   "published": "2026-12-06",
-   "keyword_research": "2026-12-06: Keyword Planner/Ahrefs/Trends not measured (built-in browser unreachable from cloud run); SERP checked via web search: Canva/Template.net/Dribbble galleries and vendor blogs (WildApricot, Glue Up, Plastic Printers) with no specs, numbering or renewal guidance."
-  },
-  {
-   "n": 23,
-   "status": "published",
-   "published": "2026-12-07",
-   "slug": "id-card-font-size-and-readability",
-   "primary": "id card font size",
-   "secondary": [
-    "best font for id card",
-    "id card typography"
-   ],
-   "intent": "how-to",
-   "angle": "Minimum sizes in pt/mm at CR80, font choices, contrast, long names, Bangla script.",
-   "keyword_research": "2026-12-07: Keyword Planner/Ahrefs/Trends not measured (built-in browser unreachable from cloud run); SERP checked via web search: InstantCard, customlanyard.net and business-card guides (MOO, Vistaprint) plus scraped 'font for id card' pages; none give mm conversions, reading distance, contrast ratios or Bangla sizing."
-  },
-  {
-   "n": 24,
-   "status": "published",
-   "slug": "how-to-cut-id-cards-neatly",
-   "primary": "how to cut id cards",
-   "secondary": [
-    "id card corner cutter",
-    "paper trimmer for id cards",
-    "rounded corner id card"
-   ],
-   "intent": "how-to",
-   "angle": "Tools by budget, cut marks, corner rounding, lamination order.",
-   "published": "2026-12-08",
-   "keyword_research": "2026-12-08: Keyword Planner/Ahrefs/Trends not measured (built-in browser not reachable from cloud run); SERP checked via web search: mostly product listings, no full workflow guide."
-  },
-  {
-   "n": 25,
-   "status": "published",
-   "slug": "id-card-holder-and-lanyard-guide",
-   "primary": "id card holder size",
-   "secondary": [
-    "lanyard id card",
-    "id card holder types",
-    "badge reel"
-   ],
-   "intent": "buying guide",
-   "angle": "Holder sizes for CR80/badges, hole punch placement, lanyard safety (breakaway for schools).",
-   "published": "2026-12-09"
-  },
-  {
-   "n": 26,
-   "status": "published",
-   "slug": "id-card-printer-vs-a4-printing-cost",
-   "primary": "id card printer price",
-   "secondary": [
-    "id card printer price in bangladesh",
-    "cost per id card",
-    "id card printer vs inkjet",
-    "is an id card printer worth it"
-   ],
-   "intent": "commercial",
-   "angle": "Break-even math: card printer vs A4 inkjet vs print shop, by number of cards per year.",
-   "published": "2026-12-10"
-  },
-  {
-   "n": 27,
-   "status": "published",
-   "slug": "bilingual-id-card-bangla-english",
-   "primary": "bangla id card",
-   "secondary": [
-    "bilingual id card",
-    "id card in bangla",
-    "bangla font for id card",
-    "bangla and english id card",
-    "unicode bangla font"
-   ],
-   "intent": "how-to",
-   "angle": "Fonts, field order, mixing scripts cleanly, name spelling consistency.",
-   "published": "2026-12-11",
-   "research_note": "2026-12-11: volume/KD not measured (cloud run, no browser). SERP for 'bangla id card' is dominated by NID/government pages; article targets organisation cards and states it does not cover NID."
-  },
-  {
-   "n": 28,
-   "status": "published",
-   "slug": "id-card-expiry-and-renewal",
-   "primary": "id card validity date",
-   "secondary": [
-    "id card expiry",
-    "id card renewal process"
-   ],
-   "intent": "how-to",
-   "angle": "Choosing validity periods, tracking expiring cards, renewal day workflow.",
-   "published": "2026-12-12"
-  },
-  {
-   "n": 29,
-   "status": "published",
-   "slug": "id-card-security-features-small-organizations",
-   "primary": "id card security features",
-   "secondary": [
-    "prevent fake id cards",
-    "hologram id card"
-   ],
-   "intent": "how-to",
-   "angle": "Affordable anti-copy measures for schools/SMEs: hologram overlays, microtext, signatures, QR verification.",
-   "published": "2026-12-13"
-  },
-  {
-   "n": 30,
-   "status": "published",
-   "slug": "kids-id-card",
-   "primary": "kids id card",
-   "secondary": [
-    "kindergarten id card",
-    "child id card for school"
-   ],
-   "intent": "how-to",
-   "angle": "Safety-first fields (guardian contact, no home address), durable, breakaway lanyards.",
-   "published": "2026-12-14"
-  },
-  {
-   "n": 31,
-   "status": "published",
-   "slug": "ngo-id-card",
-   "primary": "ngo id card",
-   "secondary": [
-    "volunteer id card",
-    "field staff id card"
-   ],
-   "intent": "how-to",
-   "angle": "Field staff verification, project/donor branding, volunteers vs staff.",
-   "published": "2026-12-15"
-  },
-  {
-   "n": 32,
-   "status": "published",
-   "slug": "lost-id-card-replacement-policy",
-   "primary": "lost id card",
-   "secondary": [
-    "id card replacement",
-    "duplicate id card"
-   ],
-   "intent": "how-to",
-   "angle": "Simple policy template, deactivation, reprint marking, fees.",
-   "published": "2026-12-16"
-  },
-  {
-   "n": 33,
-   "status": "published",
-   "slug": "digital-vs-printed-id-cards",
-   "primary": "digital id card vs physical",
-   "secondary": [
-    "digital employee id",
-    "id card on phone"
-   ],
-   "intent": "comparison",
-   "angle": "When printed still wins (low connectivity, factories, schools), hybrid approach.",
-   "published": "2026-12-17"
-  },
-  {
-   "n": 34,
-   "status": "published",
-   "slug": "id-card-templates-what-makes-a-good-one",
-   "primary": "id card template",
-   "secondary": [
-    "free id card template",
-    "editable id card template"
-   ],
-   "intent": "commercial/inspiration",
-   "angle": "Checklist to judge a template (safe zones, field flexibility, both orientations), mistakes.",
-   "published": "2026-12-18"
-  },
-  {
-   "n": 35,
-   "status": "published",
-   "slug": "madrasa-id-card",
-   "primary": "madrasa id card",
-   "secondary": [
-    "madrasa student id card",
-    "madrasah id card",
-    "islamic school id card",
-    "qawmi madrasa id card",
-    "hifz student id card"
-   ],
-   "intent": "how-to",
-   "angle": "Fields (class/jamat, guardian), bilingual/Arabic names, modest photo guidance, low-cost printing.",
-   "published": "2026-12-19"
-  },
-  {
-   "n": 36,
-   "status": "published",
-   "slug": "teacher-id-card",
-   "primary": "teacher id card",
-   "secondary": [
-    "teacher id card design",
-    "school staff id card",
-    "faculty id card",
-    "teacher id card format",
-    "substitute teacher badge"
-   ],
-   "intent": "how-to",
-   "angle": "Staff fields, designation labels, role colours (teaching/support/temporary), substitutes and lost cards, A4 printing, Bangladesh school context.",
-   "published": "2026-12-20",
-   "keyword_research": "2026-12-20: Keyword Planner/Ahrefs/Trends not measured (no access to owner's computer in this cloud run); SERP checked via web search: top results are template galleries (template.net, Zazzle, Picsart), no field/role guide."
-  },
-  {
-   "n": 37,
-   "status": "published",
-   "slug": "security-guard-id-card",
-   "primary": "security guard id card",
-   "secondary": [
-    "security guard badge",
-    "security company id card",
-    "guard id card design",
-    "security staff id card"
-   ],
-   "intent": "how-to",
-   "angle": "Fields for security firms and in-house guards, shift/post labels, high-visibility layout, licence number placement, night readability.",
-   "published": "2026-12-21"
-  },
-  {
-   "n": 38,
-   "status": "published",
-   "slug": "volunteer-id-card",
-   "primary": "volunteer id card",
-   "secondary": [
-    "volunteer badge",
-    "volunteer id card design",
-    "ngo volunteer card",
-    "event volunteer badge"
-   ],
-   "intent": "how-to",
-   "angle": "Temporary vs long-term volunteers, role colours, validity, emergency contact, bulk printing for drives and events.",
-   "published": "2026-12-22",
-   "keyword_research": "2026-12-22: Keyword Planner/Ahrefs/Trends not measured (no access to owner's computer in this cloud run); SERP checked via web search: top results are template galleries (Visme, Zazzle, Template.net), single-organisation application pages (MND Association, Age UK, BC Emergency Management) and card-system vendors; no guide on badge vs card, role labels, validity or bulk printing."
-  },
-  {
-   "n": 39,
-   "status": "published",
-   "slug": "id-card-color-coding",
-   "primary": "id card color coding",
-   "secondary": [
-    "color coded id badges",
-    "id badge colors meaning",
-    "access level colors",
-    "department color id card"
-   ],
-   "intent": "guide",
-   "angle": "Simple colour systems by role/department/access, colour-blind safe palettes, band + word rule, examples for schools, factories, hospitals.",
-   "published": "2026-12-23"
-  },
-  {
-   "n": 40,
-   "status": "published",
-   "slug": "temporary-id-card",
-   "primary": "temporary id card",
-   "secondary": [
-    "temporary employee id card",
-    "temporary badge",
-    "temporary staff pass",
-    "new joiner id card"
-   ],
-   "intent": "how-to",
-   "angle": "Day passes vs short-term cards, large end dates, numbering, issuing log, collecting back.",
-   "published": "2026-12-24"
-  },
-  {
-   "n": 41,
-   "status": "published",
-   "slug": "contractor-id-card",
-   "primary": "contractor id card",
-   "secondary": [
-    "contractor badge",
-    "vendor id card",
-    "third party staff id card",
-    "construction worker id card"
-   ],
-   "intent": "how-to",
-   "angle": "Fields for contractors/vendors, company vs agency name, site access dates, safety induction mark, factory/construction context.",
-   "published": "2026-12-25",
-   "keyword_data": "not measured (built-in browser unavailable in cloud run, 2026-12-25)"
-  },
-  {
-   "n": 42,
-   "status": "published",
-   "slug": "intern-id-card",
-   "primary": "intern id card",
-   "secondary": [
-    "internship id card",
-    "intern badge",
-    "trainee id card",
-    "apprentice id card"
-   ],
-   "intent": "how-to",
-   "angle": "Intern-specific fields, supervisor name, internship dates, design differences from staff cards.",
-   "published": "2026-12-26",
-   "keyword_data": "not measured (built-in browser / owner's computer unavailable in cloud run, 2026-12-26); SERP via web search: university/hospital badge policy pages (NIH, Duke, Dartmouth, UTHealth), template galleries (Template.net), no practical guide on intern card fields, validity or issue routine."
-  },
-  {
-   "n": 43,
-   "status": "published",
-   "slug": "press-id-card",
-   "primary": "press id card",
-   "secondary": [
-    "media id card",
-    "journalist id card design",
-    "reporter id card",
-    "news agency id card"
-   ],
-   "intent": "how-to",
-   "angle": "A media house's own cards for its reporters: fields, designation, validity, verification QR; not government accreditation.",
-   "published": "2026-12-27"
-  },
-  {
-   "n": 44,
-   "status": "published",
-   "slug": "library-card-design",
-   "primary": "library card design",
-   "secondary": [
-    "library card template",
-    "library membership card",
-    "school library card",
-    "library card size"
-   ],
-   "intent": "how-to",
-   "angle": "Fields, barcode/QR member number, member categories, school vs public library, printing.",
-   "published": "2026-12-28"
-  },
-  {
-   "n": 45,
-   "status": "published",
-   "slug": "how-to-laminate-id-cards",
-   "primary": "how to laminate id card",
-   "secondary": [
-    "id card lamination",
-    "laminating pouch size for id card",
-    "laminate id card at home",
-    "hot vs cold lamination"
-   ],
-   "intent": "how-to",
-   "angle": "Pouch sizes (65×95 mm etc.), micron thickness, trimming margins, hot vs cold, BDT costs, common faults.",
-   "published": "2026-12-29"
-  },
-  {
-   "n": 46,
-   "status": "published",
-   "slug": "how-to-make-id-card-in-word",
-   "primary": "how to make id card in word",
-   "secondary": [
-    "make id card in ms word",
-    "id card word format",
-    "how to make id card in word step by step",
-    "create id card template in word"
-   ],
-   "intent": "how-to",
-   "angle": "Exact page and table settings for a CR80 card in Word, locking the photo box, mail merge from Excel and why photos do not merge by themselves, printing at 100%. Honest limit: when Word stops being practical and an ID card app is faster.",
-   "published": "2026-12-30",
-   "keyword_data": "not measured (built-in browser unavailable in cloud run, 2026-12-30); SERP checked with web search"
-  },
-  {
-   "n": 47,
-   "status": "todo",
-   "slug": "gym-membership-card-design",
-   "primary": "gym membership card design",
-   "secondary": [
-    "gym membership card",
-    "gym id card",
-    "gym membership card template",
-    "gym trainer id card"
-   ],
-   "intent": "how-to",
-   "angle": "Member card and trainer card side by side: member number, plan, start and expiry date, photo to stop card sharing, sweat-proof finish, rules for the back. Builds on the general membership card post, does not repeat it."
-  },
-  {
-   "n": 48,
-   "status": "todo",
-   "slug": "admit-card-design",
-   "primary": "admit card design",
-   "secondary": [
-    "exam admit card",
-    "admit card design for school",
-    "admit card format",
-    "admit card design in ms word"
-   ],
-   "intent": "how-to",
-   "angle": "A school's own exam admit card: fields, roll and seat number, exam schedule table, instructions, signature, how many fit on A4, checking against the student ID card at the door. Not for public board or government exam cards."
-  },
-  {
-   "n": 49,
-   "status": "todo",
-   "slug": "driver-id-card",
-   "primary": "driver id card",
-   "secondary": [
-    "driver id card format",
-    "driver id card design",
-    "school bus driver id card",
-    "bus driver id badge"
-   ],
-   "intent": "how-to",
-   "angle": "A company's or school's card for its own drivers: fields, vehicle type, emergency number, licence expiry kept in the register and not copied as a licence, bigger name for passengers. Clear line: this is not a driving licence and must not look like one."
-  },
-  {
-   "n": 50,
-   "status": "todo",
-   "slug": "id-card-background-design",
-   "primary": "id card background design",
-   "secondary": [
-    "id card background",
-    "id card background color",
-    "id card background png",
-    "id card background image"
-   ],
-   "intent": "how-to",
-   "angle": "How to choose a background that keeps text readable: contrast figures, light areas behind text, pattern strength in percent, image size in pixels at 300 DPI with bleed, five safe recipes and five that fail in print."
-  },
-  {
-   "n": 51,
-   "status": "todo",
-   "slug": "hotel-staff-id-card",
-   "primary": "hotel staff id card",
-   "secondary": [
-    "hotel id card",
-    "hotel employee id card format",
-    "hotel staff id card design",
-    "hotel name badge"
-   ],
-   "intent": "how-to",
-   "angle": "Two items for hotels: guest-facing name badge and back-of-house photo card. Fields by department (front desk, housekeeping, kitchen, security), first name only in front of guests, languages, lost cards and master keys kept apart."
-  },
-  {
-   "n": 52,
-   "status": "todo",
-   "slug": "employee-id-card-policy",
-   "primary": "employee id card policy",
-   "secondary": [
-    "id card policy for employees sample",
-    "employee id card rules and regulations",
-    "id card terms and conditions",
-    "id badge policy"
-   ],
-   "intent": "template",
-   "angle": "Ready-to-copy one-page policy: who gets a card, wearing it, lost card, forgotten card, sharing, return on leaving, privacy. Short and long version, plus what to print on the back. Links to the lost card and renewal posts; note to check local labour law."
-  },
-  {
-   "n": 53,
-   "status": "todo",
-   "slug": "barcode-on-id-card",
-   "primary": "barcode id card",
-   "secondary": [
-    "employee id card with barcode",
-    "employee id barcode",
-    "barcode size for id card",
-    "barcode vs qr code id card"
-   ],
-   "intent": "how-to",
-   "angle": "Which barcode for an ID number (Code 128 and Code 39 compared), width worked out for a 7-digit number, height, quiet zone, printing at 300 DPI, testing with a cheap USB scanner, where it fits on the card. QR has its own post: compare briefly and link."
-  },
-  {
-   "n": 54,
-   "status": "todo",
-   "slug": "delivery-man-id-card",
-   "primary": "delivery man id card",
-   "secondary": [
-    "delivery id card",
-    "courier id card",
-    "delivery id card template",
-    "delivery rider id card"
-   ],
-   "intent": "how-to",
-   "angle": "For small courier companies and shops with their own riders: fields a customer can check at the door, verification phone or QR, photo size, rain-proof card, when a rider leaves. Own company only, never another courier's brand."
-  },
-  {
-   "n": 55,
-   "status": "todo",
-   "slug": "sports-player-id-card",
-   "primary": "player id card",
-   "secondary": [
-    "player id card design",
-    "sports id card",
-    "player id card template",
-    "player identity card"
-   ],
-   "intent": "how-to",
-   "angle": "School and club tournaments: team, jersey number, age group, date of birth check, validity for one event, team-sheet match, printing a squad of 15 on two A4 sheets, holder rules during play."
-  },
-  {
-   "n": 56,
-   "status": "todo",
-   "slug": "id-card-hole-punch-guide",
-   "primary": "id card hole punch",
-   "secondary": [
-    "id card slot punch",
-    "id card hole punch size",
-    "id card hole punch machine",
-    "id card hole puncher"
-   ],
-   "intent": "buying guide",
-   "angle": "Slot size and distance from the edge from punch makers' data, drawn to scale, where the slot goes on portrait and landscape cards, keeping logo and photo clear, hand punch vs stapler punch vs desktop, laminated cards that split and how to avoid it."
-  },
-  {
-   "n": 57,
-   "status": "todo",
-   "slug": "restaurant-staff-id-card",
-   "primary": "restaurant id card",
-   "secondary": [
-    "restaurant staff id card design",
-    "restaurant employee id card",
-    "cafe staff id card",
-    "restaurant manager id card"
-   ],
-   "intent": "how-to",
-   "angle": "Dining room badge vs kitchen card: first name, role, what to do where lanyards are not allowed near food, washable finish, trainee label, small-cafe version with five people."
-  },
-  {
-   "n": 58,
-   "status": "todo",
-   "slug": "id-card-paper-type-and-gsm",
-   "primary": "id card paper type",
-   "secondary": [
-    "best paper for id card printing",
-    "id card paper gsm",
-    "id card paper name",
-    "id card paper size"
-   ],
-   "intent": "buying guide",
-   "angle": "Table of paper and sheet types (250 to 300 gsm card, glossy photo paper, synthetic, PVC and dragon sheets): thickness, printer type, laminating, water, price ranges checked on the day. Decision table by number of cards and budget."
-  },
-  {
-   "n": 59,
-   "status": "todo",
-   "slug": "construction-worker-id-card",
-   "primary": "construction worker id card",
-   "secondary": [
-    "construction id card",
-    "construction id card design",
-    "construction worker id card format",
-    "site id card"
-   ],
-   "intent": "how-to",
-   "angle": "A company's own site card: trade, blood group, emergency phone, safety training date, helmet or lanyard placement, dust-proof holder, daily labour. Differs from the contractor card post: own workers and site safety, not outside firms."
-  },
-  {
-   "n": 60,
-   "status": "todo",
-   "slug": "make-id-card-in-canva",
-   "primary": "how to make id card in canva",
-   "secondary": [
-    "make id card in canva",
-    "how to make bulk id card in canva",
-    "how to make student id card in canva",
-    "id card size in canva"
-   ],
-   "intent": "how-to",
-   "angle": "Exact custom size with bleed, safe zone guides, bulk create from a sheet and its current limits checked on the day, download settings for print, A4 layout problem and ways around it. Fair comparison with an app made for ID cards."
-  },
-  {
-   "n": 61,
-   "status": "todo",
-   "slug": "hostel-id-card",
-   "primary": "hostel id card",
-   "secondary": [
-    "hostel id card format",
-    "hostel id card design",
-    "hostel warden id card",
-    "student hostel id card"
-   ],
-   "intent": "how-to",
-   "angle": "Resident card and warden card: room and bed number kept changeable, meal plan, in and out times on the back, guardian phone, night gate check, separate colour from the college card, year-end return."
-  },
-  {
-   "n": 62,
-   "status": "todo",
-   "slug": "id-card-bleed-size",
-   "primary": "id card bleed size",
-   "secondary": [
-    "id card bleed",
-    "id card safe zone",
-    "cr80 bleed size",
-    "id card size with bleed in pixels"
-   ],
-   "intent": "reference",
-   "angle": "One table: trim, bleed and safe zone in mm, inches and pixels at 300 and 600 DPI for 1.6 mm and 3 mm bleed, with a drawing to scale, white-edge problem explained, how to check a file before printing."
-  },
-  {
-   "n": 63,
-   "status": "todo",
-   "slug": "photographer-id-card",
-   "primary": "photographer id card",
-   "secondary": [
-    "photographer id card design",
-    "photographer id card template",
-    "event photographer badge",
-    "freelance photographer id card"
-   ],
-   "intent": "how-to",
-   "angle": "A studio's or freelancer's own card: studio name, portfolio QR, event-day pass vs yearly card, what it does not give you (no press or official access), portrait layout that shows style."
-  },
-  {
-   "n": 64,
-   "status": "todo",
-   "slug": "id-card-printing-business",
-   "primary": "id card printing business",
-   "secondary": [
-    "id card printing business plan",
-    "pvc card printing business",
-    "pvc id card printing business",
-    "id card making business"
-   ],
-   "intent": "guide",
-   "angle": "Starting small from a print shop or home in Bangladesh or India: three setups with cost lists from current listings, cost per card worked out, pricing method, order form, delivery days, checking who orders, refusing fake and government IDs. No income promises."
-  },
-  {
-   "n": 65,
-   "status": "todo",
-   "slug": "student-pick-up-card",
-   "primary": "student pick up card",
-   "secondary": [
-    "parent pick up card",
-    "student pick up card template",
-    "school pickup authorization card",
-    "kindergarten pick up card"
-   ],
-   "intent": "how-to",
-   "angle": "A card for the adult who collects the child: child's code and class, adult's photo and relation, valid term, number of cards per family, gate routine, lost card, what not to print about the child."
-  },
-  {
-   "n": 66,
-   "status": "todo",
-   "slug": "event-staff-badge",
-   "primary": "event staff badge",
-   "secondary": [
-    "event staff badge design",
-    "event staff badge template",
-    "crew id card",
-    "event team badge"
-   ],
-   "intent": "how-to",
-   "angle": "Badges for the people who run the event: crew, stage, security, vendor, media; big role word, zone letters, day colours, readable at 3 metres (letter height worked out), back with radio channel and duty phone. Not the guest badge post."
-  },
-  {
-   "n": 67,
-   "status": "todo",
-   "slug": "pharmacy-id-card",
-   "primary": "pharmacy id card",
-   "secondary": [
-    "pharmacy id card design",
-    "pharmacy id card template",
-    "pharmacist id card",
-    "medical shop id card"
-   ],
-   "intent": "how-to",
-   "angle": "Shop staff card for a pharmacy: who is the pharmacist and who is an assistant, registration number only if real and current, first name for customers, clean layout, easy-to-wipe card. Not a licence."
-  },
-  {
-   "n": 68,
-   "status": "todo",
-   "slug": "id-card-logo-size-and-placement",
-   "primary": "id card logo",
-   "secondary": [
-    "id card logo size",
-    "id card logo png",
-    "id card logo design",
-    "school logo on id card"
-   ],
-   "intent": "how-to",
-   "angle": "How big a logo should be on a CR80 card in mm and pixels, file type and transparent PNG, light and dark versions, long horizontal logos, two logos (school and board or partner), keeping the slot hole away. Before and after drawings."
-  },
-  {
-   "n": 69,
-   "status": "todo",
-   "slug": "shop-staff-id-card",
-   "primary": "shop id card",
-   "secondary": [
-    "shop id card design",
-    "store id card",
-    "shop id card format",
-    "retail staff id card"
-   ],
-   "intent": "how-to",
-   "angle": "Showrooms, supermarkets and small shops: name and role customers can read, sales staff vs cashier vs store room, counter number, trainee, seasonal staff cards, one-page set for a shop of eight."
-  },
-  {
-   "n": 70,
-   "status": "todo",
-   "slug": "salon-membership-card",
-   "primary": "salon membership card",
-   "secondary": [
-    "salon membership card design",
-    "salon membership card ideas",
-    "salon membership card terms and conditions",
-    "beauty parlour membership card"
-   ],
-   "intent": "how-to",
-   "angle": "Member levels, visit stamps or number, validity, what benefits to print and what to keep off, ready-to-copy terms for the back, matching appointment card, small-batch printing."
-  },
-  {
-   "n": 71,
-   "status": "todo",
-   "slug": "id-card-request-form",
-   "primary": "id card request form",
-   "secondary": [
-    "id card request form template",
-    "id card application form",
-    "id card data collection form",
-    "id card information form"
-   ],
-   "intent": "template",
-   "angle": "Copy-ready form for staff and students: which fields to ask, photo rules, consent line, checking spelling with a signed proof, turning answers into an Excel list with the right column names, what not to collect."
-  },
-  {
-   "n": 72,
-   "status": "todo",
-   "slug": "alumni-id-card",
-   "primary": "alumni id card",
-   "secondary": [
-    "alumni card",
-    "alumni id card design",
-    "alumni association id card",
-    "university alumni card"
-   ],
-   "intent": "how-to",
-   "angle": "For associations and reunions: batch and department, lifetime or yearly validity, member number, photo then or now, benefits only if agreed, reunion-day badge on the same design."
-  },
-  {
-   "n": 73,
-   "status": "todo",
-   "slug": "sales-representative-id-card",
-   "primary": "sales representative id card",
-   "secondary": [
-    "sales executive id card",
-    "sales executive id card design",
-    "sales person id card",
-    "marketing executive id card"
-   ],
-   "intent": "how-to",
-   "angle": "For people who visit shops and homes: territory, verification phone, photo, validity of 6 to 12 months, no commission or cash rules on the card, what a customer should check, card back when they leave."
-  },
-  {
-   "n": 74,
-   "status": "todo",
-   "slug": "club-and-association-id-card",
-   "primary": "association id card",
-   "secondary": [
-    "club id card design",
-    "society id card format",
-    "association id card design",
-    "club id card template"
-   ],
-   "intent": "how-to",
-   "angle": "Clubs, societies, unions and housing committees: member vs committee card, post and term of office, member number, yearly renewal without a new design, who signs, member list. Own members only, no official-looking seals."
-  },
-  {
-   "n": 75,
-   "status": "todo",
-   "slug": "name-badge-vs-id-card",
-   "primary": "name badge vs id card",
-   "secondary": [
-    "name badge vs name tag",
-    "id vs badge",
-    "types of name badges",
-    "staff name badge size"
-   ],
-   "intent": "comparison",
-   "angle": "Clear difference in a table: purpose, fields, size, photo, material, cost, who sees it. Decision chart for office, shop, school, hospital and event, and when you need both. Common badge sizes in mm."
-  }
- ]
+  "_about": "Keyword plan for the shadinotatech.com blog (CardCraft – ID Card Maker cluster). Research: 2026-11-15. Head terms like 'id card maker' are dominated by big tool pages (Canva, Fotor, Kittl, Pixlr), so the plan targets long-tail, practical 'how to' and spec queries where real product experience (A4 print sheets, 300 DPI, bulk Excel import, Bangladesh print market) gives an edge. Publish in order; set status to 'published' with the date and slug when done. Pillar = how-to-make-id-cards-on-your-phone; every cluster post links to the pillar and to 1-2 siblings. Added posts 36-45 on 2026-12-20 (teacher, guard, volunteer, colour coding, temporary, contractor, intern, press, library, lamination). Added posts 46-75 on 2026-12-29: each primary keyword or a close variant appears in Google autocomplete; search volumes not measured, check them before writing.",
+  "posts": [
+    {
+      "n": 1,
+      "status": "published",
+      "slug": "how-to-print-id-cards-on-a4-paper",
+      "primary": "how to print id cards on a4 paper",
+      "secondary": [
+        "how many id cards on a4 sheet",
+        "print id card at home",
+        "id card a4 layout",
+        "duplex id card printing"
+      ],
+      "intent": "how-to",
+      "angle": "Exact A4 math for CR80 (10-up vs 8-up), margins, cut marks, 100% scale, front/back alignment, paper/PVC sheet choices, cutting. Diagram of A4 layout.",
+      "published": "2026-11-15"
+    },
+    {
+      "n": 2,
+      "status": "published",
+      "slug": "id-card-size-cr80-mm-inches-pixels",
+      "primary": "id card size in pixels",
+      "secondary": [
+        "cr80 card size",
+        "standard id card size in mm",
+        "id card size 300 dpi",
+        "cr79 cr100 size"
+      ],
+      "intent": "reference",
+      "angle": "One definitive size table (mm/in/px at 300 and 600 DPI), corner radius, thickness, bleed and safe zone, portrait vs landscape, badge sizes (4x3, 3R, 4R, A6).",
+      "published": "2026-11-16"
+    },
+    {
+      "n": 3,
+      "status": "published",
+      "slug": "how-to-make-id-cards-on-your-phone",
+      "primary": "how to make id card on mobile",
+      "secondary": [
+        "id card maker app",
+        "id card maker for android",
+        "make id card with photo on phone"
+      ],
+      "intent": "pillar how-to",
+      "angle": "PILLAR. End-to-end workflow on a phone: plan fields, photos, template, data import, print/export, quality checks. Links to every cluster post.",
+      "published": "2026-11-17"
+    },
+    {
+      "n": 4,
+      "status": "published",
+      "slug": "employee-id-card-design-what-to-include",
+      "primary": "employee id card design",
+      "secondary": [
+        "what to include on employee id card",
+        "staff id card format",
+        "office id card"
+      ],
+      "intent": "how-to",
+      "angle": "Front vs back field checklist, hierarchy, privacy (what NOT to print), examples by company size.",
+      "published": "2026-11-18"
+    },
+    {
+      "n": 5,
+      "status": "published",
+      "slug": "school-id-card-design-guide",
+      "primary": "school id card design",
+      "secondary": [
+        "student id card format",
+        "student id card template",
+        "madrasa id card"
+      ],
+      "intent": "how-to",
+      "angle": "Fields for students (class, section, roll, guardian phone, blood group), age-appropriate privacy, yearly renewal workflow for schools and madrasas.",
+      "published": "2026-11-19"
+    },
+    {
+      "n": 6,
+      "status": "published",
+      "slug": "how-to-take-id-card-photo-with-phone",
+      "primary": "how to take id card photo",
+      "secondary": [
+        "id card photo background",
+        "id photo tips",
+        "passport size photo for id card"
+      ],
+      "intent": "how-to",
+      "angle": "Lighting, plain background, framing, head size ratio, batch photo day for a whole school/office, common rejects.",
+      "published": "2026-11-20"
+    },
+    {
+      "n": 7,
+      "status": "published",
+      "slug": "what-to-put-on-the-back-of-an-id-card",
+      "primary": "back side of id card",
+      "secondary": [
+        "id card back design",
+        "id card back side text",
+        "if found return id card text",
+        "id card terms and conditions",
+        "id card back side in bangla"
+      ],
+      "intent": "how-to",
+      "angle": "Ready-to-copy back-side text blocks (if found, terms, emergency, validity), layout tips.",
+      "published": "2026-11-21"
+    },
+    {
+      "n": 8,
+      "status": "published",
+      "slug": "pvc-id-card-printing-at-home",
+      "primary": "pvc id card printing",
+      "secondary": [
+        "inkjet pvc card",
+        "a4 pvc sheet id card",
+        "pvc id card price in bangladesh",
+        "pvc id card printing at home",
+        "dragon sheet id card"
+      ],
+      "intent": "how-to/commercial",
+      "angle": "Inkjet PVC cards vs A4 PVC/'dragon' sheets vs laminated paper vs card printers; cost per card; Bangladesh price ranges.",
+      "published": "2026-11-22"
+    },
+    {
+      "n": 9,
+      "status": "published",
+      "slug": "make-id-cards-from-excel-list",
+      "primary": "id card from excel data",
+      "secondary": [
+        "bulk id card maker",
+        "id card csv import",
+        "mass id card printing"
+      ],
+      "intent": "how-to",
+      "angle": "Preparing a clean spreadsheet (column names, ID numbers, photo filenames), import, bulk photos, checking errors.",
+      "published": "2026-11-23"
+    },
+    {
+      "n": 10,
+      "status": "published",
+      "slug": "event-badge-design-and-sizes",
+      "primary": "event badge design",
+      "secondary": [
+        "name badge size",
+        "conference badge font size",
+        "4x3 badge",
+        "event badge template",
+        "qr code on event badge"
+      ],
+      "intent": "how-to",
+      "angle": "Name-first hierarchy, readable font sizes, badge sizes, color-coding attendee types, QR check-in.",
+      "published": "2026-11-24"
+    },
+    {
+      "n": 11,
+      "status": "published",
+      "slug": "visitor-pass-template-and-system",
+      "primary": "visitor pass",
+      "secondary": [
+        "visitor id card",
+        "visitor badge template",
+        "temporary id card",
+        "visitor pass system",
+        "visitor log book"
+      ],
+      "intent": "how-to",
+      "angle": "Reusable vs daily passes, numbering, color/date coding, return process, what to print.",
+      "published": "2026-11-25"
+    },
+    {
+      "n": 12,
+      "status": "published",
+      "slug": "id-card-design-ideas",
+      "primary": "id card design ideas",
+      "secondary": [
+        "id card color combination",
+        "modern id card design",
+        "id card background",
+        "id card layout"
+      ],
+      "intent": "inspiration",
+      "angle": "Practical design patterns (header band, side stripe, photo-left, full art background) with contrast/readability rules.",
+      "published": "2026-11-26"
+    },
+    {
+      "n": 13,
+      "status": "published",
+      "slug": "portrait-vs-landscape-id-card",
+      "primary": "portrait vs landscape id card",
+      "secondary": [
+        "vertical id card",
+        "horizontal id card",
+        "id card orientation"
+      ],
+      "intent": "comparison",
+      "angle": "When each works (lanyard vs clip vs wallet), layout implications, holders.",
+      "published": "2026-11-27"
+    },
+    {
+      "n": 14,
+      "status": "published",
+      "slug": "transparent-signature-for-id-card",
+      "primary": "transparent signature for id card",
+      "secondary": [
+        "how to make signature transparent",
+        "signature png for id card",
+        "authorized signature on id card"
+      ],
+      "intent": "how-to",
+      "angle": "Capture signature on paper with phone, remove background, size and placement on card.",
+      "published": "2026-11-28"
+    },
+    {
+      "n": 15,
+      "status": "published",
+      "slug": "qr-code-on-id-card",
+      "primary": "qr code on id card",
+      "secondary": [
+        "barcode on id card",
+        "id card with qr code",
+        "id card verification"
+      ],
+      "intent": "how-to",
+      "angle": "What to encode (and not), size for reliable scanning, placement, privacy.",
+      "published": "2026-11-29"
+    },
+    {
+      "n": 16,
+      "status": "published",
+      "slug": "factory-worker-id-card",
+      "primary": "factory worker id card",
+      "secondary": [
+        "garments id card format",
+        "worker id card bangladesh",
+        "industrial id card"
+      ],
+      "intent": "how-to",
+      "angle": "RMG/factory needs: worker ID numbering, section/line, blood group, large readable numbers, durable printing, turnover workflow.",
+      "published": "2026-11-30"
+    },
+    {
+      "n": 17,
+      "status": "published",
+      "slug": "hospital-staff-id-card",
+      "primary": "hospital id card",
+      "secondary": [
+        "doctor id card",
+        "nurse id badge",
+        "medical staff id card"
+      ],
+      "intent": "how-to",
+      "angle": "Role colors, large role labels, infection-control friendly holders, privacy.",
+      "published": "2026-12-01"
+    },
+    {
+      "n": 18,
+      "status": "published",
+      "slug": "university-id-card-design",
+      "primary": "university id card",
+      "secondary": [
+        "college id card",
+        "college id card format",
+        "student id card university"
+      ],
+      "intent": "how-to",
+      "angle": "Session/batch, department, validity per academic year, library/exam uses.",
+      "published": "2026-12-02"
+    },
+    {
+      "n": 19,
+      "status": "published",
+      "slug": "coaching-center-id-card",
+      "primary": "coaching center id card",
+      "secondary": [
+        "coaching student id card",
+        "tuition id card",
+        "batch id card",
+        "coaching institute id card"
+      ],
+      "intent": "how-to",
+      "angle": "Batch/course fields, cheap fast printing, fee-paid validity tricks.",
+      "published": "2026-12-03"
+    },
+    {
+      "n": 20,
+      "status": "published",
+      "slug": "id-card-number-format",
+      "primary": "employee id number format",
+      "secondary": [
+        "how to create employee id numbers",
+        "student roll number system",
+        "id card numbering"
+      ],
+      "intent": "how-to",
+      "angle": "Numbering schemes (year+dept+serial), check digits, avoiding personal data in IDs.",
+      "published": "2026-12-04"
+    },
+    {
+      "n": 21,
+      "status": "published",
+      "slug": "blood-group-on-id-card",
+      "primary": "blood group on id card",
+      "secondary": [
+        "emergency contact on id card",
+        "medical info id card"
+      ],
+      "intent": "how-to",
+      "angle": "Why it's common in Bangladesh/South Asia, accuracy, consent, placement.",
+      "published": "2026-12-05"
+    },
+    {
+      "n": 22,
+      "status": "published",
+      "slug": "membership-card-design",
+      "primary": "membership card design",
+      "secondary": [
+        "club membership card",
+        "membership card template",
+        "member id card"
+      ],
+      "intent": "how-to",
+      "angle": "Clubs, associations, gyms: member number, validity, renewal stickers vs reprint.",
+      "published": "2026-12-06",
+      "keyword_research": "2026-12-06: Keyword Planner/Ahrefs/Trends not measured (built-in browser unreachable from cloud run); SERP checked via web search: Canva/Template.net/Dribbble galleries and vendor blogs (WildApricot, Glue Up, Plastic Printers) with no specs, numbering or renewal guidance."
+    },
+    {
+      "n": 23,
+      "status": "published",
+      "published": "2026-12-07",
+      "slug": "id-card-font-size-and-readability",
+      "primary": "id card font size",
+      "secondary": [
+        "best font for id card",
+        "id card typography"
+      ],
+      "intent": "how-to",
+      "angle": "Minimum sizes in pt/mm at CR80, font choices, contrast, long names, Bangla script.",
+      "keyword_research": "2026-12-07: Keyword Planner/Ahrefs/Trends not measured (built-in browser unreachable from cloud run); SERP checked via web search: InstantCard, customlanyard.net and business-card guides (MOO, Vistaprint) plus scraped 'font for id card' pages; none give mm conversions, reading distance, contrast ratios or Bangla sizing."
+    },
+    {
+      "n": 24,
+      "status": "published",
+      "slug": "how-to-cut-id-cards-neatly",
+      "primary": "how to cut id cards",
+      "secondary": [
+        "id card corner cutter",
+        "paper trimmer for id cards",
+        "rounded corner id card"
+      ],
+      "intent": "how-to",
+      "angle": "Tools by budget, cut marks, corner rounding, lamination order.",
+      "published": "2026-12-08",
+      "keyword_research": "2026-12-08: Keyword Planner/Ahrefs/Trends not measured (built-in browser not reachable from cloud run); SERP checked via web search: mostly product listings, no full workflow guide."
+    },
+    {
+      "n": 25,
+      "status": "published",
+      "slug": "id-card-holder-and-lanyard-guide",
+      "primary": "id card holder size",
+      "secondary": [
+        "lanyard id card",
+        "id card holder types",
+        "badge reel"
+      ],
+      "intent": "buying guide",
+      "angle": "Holder sizes for CR80/badges, hole punch placement, lanyard safety (breakaway for schools).",
+      "published": "2026-12-09"
+    },
+    {
+      "n": 26,
+      "status": "published",
+      "slug": "id-card-printer-vs-a4-printing-cost",
+      "primary": "id card printer price",
+      "secondary": [
+        "id card printer price in bangladesh",
+        "cost per id card",
+        "id card printer vs inkjet",
+        "is an id card printer worth it"
+      ],
+      "intent": "commercial",
+      "angle": "Break-even math: card printer vs A4 inkjet vs print shop, by number of cards per year.",
+      "published": "2026-12-10"
+    },
+    {
+      "n": 27,
+      "status": "published",
+      "slug": "bilingual-id-card-bangla-english",
+      "primary": "bangla id card",
+      "secondary": [
+        "bilingual id card",
+        "id card in bangla",
+        "bangla font for id card",
+        "bangla and english id card",
+        "unicode bangla font"
+      ],
+      "intent": "how-to",
+      "angle": "Fonts, field order, mixing scripts cleanly, name spelling consistency.",
+      "published": "2026-12-11",
+      "research_note": "2026-12-11: volume/KD not measured (cloud run, no browser). SERP for 'bangla id card' is dominated by NID/government pages; article targets organisation cards and states it does not cover NID."
+    },
+    {
+      "n": 28,
+      "status": "published",
+      "slug": "id-card-expiry-and-renewal",
+      "primary": "id card validity date",
+      "secondary": [
+        "id card expiry",
+        "id card renewal process"
+      ],
+      "intent": "how-to",
+      "angle": "Choosing validity periods, tracking expiring cards, renewal day workflow.",
+      "published": "2026-12-12"
+    },
+    {
+      "n": 29,
+      "status": "published",
+      "slug": "id-card-security-features-small-organizations",
+      "primary": "id card security features",
+      "secondary": [
+        "prevent fake id cards",
+        "hologram id card"
+      ],
+      "intent": "how-to",
+      "angle": "Affordable anti-copy measures for schools/SMEs: hologram overlays, microtext, signatures, QR verification.",
+      "published": "2026-12-13"
+    },
+    {
+      "n": 30,
+      "status": "published",
+      "slug": "kids-id-card",
+      "primary": "kids id card",
+      "secondary": [
+        "kindergarten id card",
+        "child id card for school"
+      ],
+      "intent": "how-to",
+      "angle": "Safety-first fields (guardian contact, no home address), durable, breakaway lanyards.",
+      "published": "2026-12-14"
+    },
+    {
+      "n": 31,
+      "status": "published",
+      "slug": "ngo-id-card",
+      "primary": "ngo id card",
+      "secondary": [
+        "volunteer id card",
+        "field staff id card"
+      ],
+      "intent": "how-to",
+      "angle": "Field staff verification, project/donor branding, volunteers vs staff.",
+      "published": "2026-12-15"
+    },
+    {
+      "n": 32,
+      "status": "published",
+      "slug": "lost-id-card-replacement-policy",
+      "primary": "lost id card",
+      "secondary": [
+        "id card replacement",
+        "duplicate id card"
+      ],
+      "intent": "how-to",
+      "angle": "Simple policy template, deactivation, reprint marking, fees.",
+      "published": "2026-12-16"
+    },
+    {
+      "n": 33,
+      "status": "published",
+      "slug": "digital-vs-printed-id-cards",
+      "primary": "digital id card vs physical",
+      "secondary": [
+        "digital employee id",
+        "id card on phone"
+      ],
+      "intent": "comparison",
+      "angle": "When printed still wins (low connectivity, factories, schools), hybrid approach.",
+      "published": "2026-12-17"
+    },
+    {
+      "n": 34,
+      "status": "published",
+      "slug": "id-card-templates-what-makes-a-good-one",
+      "primary": "id card template",
+      "secondary": [
+        "free id card template",
+        "editable id card template"
+      ],
+      "intent": "commercial/inspiration",
+      "angle": "Checklist to judge a template (safe zones, field flexibility, both orientations), mistakes.",
+      "published": "2026-12-18"
+    },
+    {
+      "n": 35,
+      "status": "published",
+      "slug": "madrasa-id-card",
+      "primary": "madrasa id card",
+      "secondary": [
+        "madrasa student id card",
+        "madrasah id card",
+        "islamic school id card",
+        "qawmi madrasa id card",
+        "hifz student id card"
+      ],
+      "intent": "how-to",
+      "angle": "Fields (class/jamat, guardian), bilingual/Arabic names, modest photo guidance, low-cost printing.",
+      "published": "2026-12-19"
+    },
+    {
+      "n": 36,
+      "status": "published",
+      "slug": "teacher-id-card",
+      "primary": "teacher id card",
+      "secondary": [
+        "teacher id card design",
+        "school staff id card",
+        "faculty id card",
+        "teacher id card format",
+        "substitute teacher badge"
+      ],
+      "intent": "how-to",
+      "angle": "Staff fields, designation labels, role colours (teaching/support/temporary), substitutes and lost cards, A4 printing, Bangladesh school context.",
+      "published": "2026-12-20",
+      "keyword_research": "2026-12-20: Keyword Planner/Ahrefs/Trends not measured (no access to owner's computer in this cloud run); SERP checked via web search: top results are template galleries (template.net, Zazzle, Picsart), no field/role guide."
+    },
+    {
+      "n": 37,
+      "status": "published",
+      "slug": "security-guard-id-card",
+      "primary": "security guard id card",
+      "secondary": [
+        "security guard badge",
+        "security company id card",
+        "guard id card design",
+        "security staff id card"
+      ],
+      "intent": "how-to",
+      "angle": "Fields for security firms and in-house guards, shift/post labels, high-visibility layout, licence number placement, night readability.",
+      "published": "2026-12-21"
+    },
+    {
+      "n": 38,
+      "status": "published",
+      "slug": "volunteer-id-card",
+      "primary": "volunteer id card",
+      "secondary": [
+        "volunteer badge",
+        "volunteer id card design",
+        "ngo volunteer card",
+        "event volunteer badge"
+      ],
+      "intent": "how-to",
+      "angle": "Temporary vs long-term volunteers, role colours, validity, emergency contact, bulk printing for drives and events.",
+      "published": "2026-12-22",
+      "keyword_research": "2026-12-22: Keyword Planner/Ahrefs/Trends not measured (no access to owner's computer in this cloud run); SERP checked via web search: top results are template galleries (Visme, Zazzle, Template.net), single-organisation application pages (MND Association, Age UK, BC Emergency Management) and card-system vendors; no guide on badge vs card, role labels, validity or bulk printing."
+    },
+    {
+      "n": 39,
+      "status": "published",
+      "slug": "id-card-color-coding",
+      "primary": "id card color coding",
+      "secondary": [
+        "color coded id badges",
+        "id badge colors meaning",
+        "access level colors",
+        "department color id card"
+      ],
+      "intent": "guide",
+      "angle": "Simple colour systems by role/department/access, colour-blind safe palettes, band + word rule, examples for schools, factories, hospitals.",
+      "published": "2026-12-23"
+    },
+    {
+      "n": 40,
+      "status": "published",
+      "slug": "temporary-id-card",
+      "primary": "temporary id card",
+      "secondary": [
+        "temporary employee id card",
+        "temporary badge",
+        "temporary staff pass",
+        "new joiner id card"
+      ],
+      "intent": "how-to",
+      "angle": "Day passes vs short-term cards, large end dates, numbering, issuing log, collecting back.",
+      "published": "2026-12-24"
+    },
+    {
+      "n": 41,
+      "status": "published",
+      "slug": "contractor-id-card",
+      "primary": "contractor id card",
+      "secondary": [
+        "contractor badge",
+        "vendor id card",
+        "third party staff id card",
+        "construction worker id card"
+      ],
+      "intent": "how-to",
+      "angle": "Fields for contractors/vendors, company vs agency name, site access dates, safety induction mark, factory/construction context.",
+      "published": "2026-12-25",
+      "keyword_data": "not measured (built-in browser unavailable in cloud run, 2026-12-25)"
+    },
+    {
+      "n": 42,
+      "status": "published",
+      "slug": "intern-id-card",
+      "primary": "intern id card",
+      "secondary": [
+        "internship id card",
+        "intern badge",
+        "trainee id card",
+        "apprentice id card"
+      ],
+      "intent": "how-to",
+      "angle": "Intern-specific fields, supervisor name, internship dates, design differences from staff cards.",
+      "published": "2026-12-26",
+      "keyword_data": "not measured (built-in browser / owner's computer unavailable in cloud run, 2026-12-26); SERP via web search: university/hospital badge policy pages (NIH, Duke, Dartmouth, UTHealth), template galleries (Template.net), no practical guide on intern card fields, validity or issue routine."
+    },
+    {
+      "n": 43,
+      "status": "published",
+      "slug": "press-id-card",
+      "primary": "press id card",
+      "secondary": [
+        "media id card",
+        "journalist id card design",
+        "reporter id card",
+        "news agency id card"
+      ],
+      "intent": "how-to",
+      "angle": "A media house's own cards for its reporters: fields, designation, validity, verification QR; not government accreditation.",
+      "published": "2026-12-27"
+    },
+    {
+      "n": 44,
+      "status": "published",
+      "slug": "library-card-design",
+      "primary": "library card design",
+      "secondary": [
+        "library card template",
+        "library membership card",
+        "school library card",
+        "library card size"
+      ],
+      "intent": "how-to",
+      "angle": "Fields, barcode/QR member number, member categories, school vs public library, printing.",
+      "published": "2026-12-28"
+    },
+    {
+      "n": 45,
+      "status": "published",
+      "slug": "how-to-laminate-id-cards",
+      "primary": "how to laminate id card",
+      "secondary": [
+        "id card lamination",
+        "laminating pouch size for id card",
+        "laminate id card at home",
+        "hot vs cold lamination"
+      ],
+      "intent": "how-to",
+      "angle": "Pouch sizes (65×95 mm etc.), micron thickness, trimming margins, hot vs cold, BDT costs, common faults.",
+      "published": "2026-12-29"
+    },
+    {
+      "n": 46,
+      "status": "published",
+      "slug": "how-to-make-id-card-in-word",
+      "primary": "how to make id card in word",
+      "secondary": [
+        "make id card in ms word",
+        "id card word format",
+        "how to make id card in word step by step",
+        "create id card template in word"
+      ],
+      "intent": "how-to",
+      "angle": "Exact page and table settings for a CR80 card in Word, locking the photo box, mail merge from Excel and why photos do not merge by themselves, printing at 100%. Honest limit: when Word stops being practical and an ID card app is faster.",
+      "published": "2026-12-30",
+      "keyword_data": "not measured (built-in browser unavailable in cloud run, 2026-12-30); SERP checked with web search"
+    },
+    {
+      "n": 47,
+      "status": "todo",
+      "slug": "gym-membership-card-design",
+      "primary": "gym membership card design",
+      "secondary": [
+        "gym membership card",
+        "gym id card",
+        "gym membership card template",
+        "gym trainer id card"
+      ],
+      "intent": "how-to",
+      "angle": "Member card and trainer card side by side: member number, plan, start and expiry date, photo to stop card sharing, sweat-proof finish, rules for the back. Builds on the general membership card post, does not repeat it."
+    },
+    {
+      "n": 48,
+      "status": "todo",
+      "slug": "admit-card-design",
+      "primary": "admit card design",
+      "secondary": [
+        "exam admit card",
+        "admit card design for school",
+        "admit card format",
+        "admit card design in ms word"
+      ],
+      "intent": "how-to",
+      "angle": "A school's own exam admit card: fields, roll and seat number, exam schedule table, instructions, signature, how many fit on A4, checking against the student ID card at the door. Not for public board or government exam cards."
+    },
+    {
+      "n": 49,
+      "status": "todo",
+      "slug": "driver-id-card",
+      "primary": "driver id card",
+      "secondary": [
+        "driver id card format",
+        "driver id card design",
+        "school bus driver id card",
+        "bus driver id badge"
+      ],
+      "intent": "how-to",
+      "angle": "A company's or school's card for its own drivers: fields, vehicle type, emergency number, licence expiry kept in the register and not copied as a licence, bigger name for passengers. Clear line: this is not a driving licence and must not look like one."
+    },
+    {
+      "n": 50,
+      "status": "todo",
+      "slug": "id-card-background-design",
+      "primary": "id card background design",
+      "secondary": [
+        "id card background",
+        "id card background color",
+        "id card background png",
+        "id card background image"
+      ],
+      "intent": "how-to",
+      "angle": "How to choose a background that keeps text readable: contrast figures, light areas behind text, pattern strength in percent, image size in pixels at 300 DPI with bleed, five safe recipes and five that fail in print."
+    },
+    {
+      "n": 51,
+      "status": "todo",
+      "slug": "hotel-staff-id-card",
+      "primary": "hotel staff id card",
+      "secondary": [
+        "hotel id card",
+        "hotel employee id card format",
+        "hotel staff id card design",
+        "hotel name badge"
+      ],
+      "intent": "how-to",
+      "angle": "Two items for hotels: guest-facing name badge and back-of-house photo card. Fields by department (front desk, housekeeping, kitchen, security), first name only in front of guests, languages, lost cards and master keys kept apart."
+    },
+    {
+      "n": 52,
+      "status": "todo",
+      "slug": "employee-id-card-policy",
+      "primary": "employee id card policy",
+      "secondary": [
+        "id card policy for employees sample",
+        "employee id card rules and regulations",
+        "id card terms and conditions",
+        "id badge policy"
+      ],
+      "intent": "template",
+      "angle": "Ready-to-copy one-page policy: who gets a card, wearing it, lost card, forgotten card, sharing, return on leaving, privacy. Short and long version, plus what to print on the back. Links to the lost card and renewal posts; note to check local labour law."
+    },
+    {
+      "n": 53,
+      "status": "todo",
+      "slug": "barcode-on-id-card",
+      "primary": "barcode id card",
+      "secondary": [
+        "employee id card with barcode",
+        "employee id barcode",
+        "barcode size for id card",
+        "barcode vs qr code id card"
+      ],
+      "intent": "how-to",
+      "angle": "Which barcode for an ID number (Code 128 and Code 39 compared), width worked out for a 7-digit number, height, quiet zone, printing at 300 DPI, testing with a cheap USB scanner, where it fits on the card. QR has its own post: compare briefly and link."
+    },
+    {
+      "n": 54,
+      "status": "todo",
+      "slug": "delivery-man-id-card",
+      "primary": "delivery man id card",
+      "secondary": [
+        "delivery id card",
+        "courier id card",
+        "delivery id card template",
+        "delivery rider id card"
+      ],
+      "intent": "how-to",
+      "angle": "For small courier companies and shops with their own riders: fields a customer can check at the door, verification phone or QR, photo size, rain-proof card, when a rider leaves. Own company only, never another courier's brand."
+    },
+    {
+      "n": 55,
+      "status": "todo",
+      "slug": "sports-player-id-card",
+      "primary": "player id card",
+      "secondary": [
+        "player id card design",
+        "sports id card",
+        "player id card template",
+        "player identity card"
+      ],
+      "intent": "how-to",
+      "angle": "School and club tournaments: team, jersey number, age group, date of birth check, validity for one event, team-sheet match, printing a squad of 15 on two A4 sheets, holder rules during play."
+    },
+    {
+      "n": 56,
+      "status": "todo",
+      "slug": "id-card-hole-punch-guide",
+      "primary": "id card hole punch",
+      "secondary": [
+        "id card slot punch",
+        "id card hole punch size",
+        "id card hole punch machine",
+        "id card hole puncher"
+      ],
+      "intent": "buying guide",
+      "angle": "Slot size and distance from the edge from punch makers' data, drawn to scale, where the slot goes on portrait and landscape cards, keeping logo and photo clear, hand punch vs stapler punch vs desktop, laminated cards that split and how to avoid it."
+    },
+    {
+      "n": 57,
+      "status": "todo",
+      "slug": "restaurant-staff-id-card",
+      "primary": "restaurant id card",
+      "secondary": [
+        "restaurant staff id card design",
+        "restaurant employee id card",
+        "cafe staff id card",
+        "restaurant manager id card"
+      ],
+      "intent": "how-to",
+      "angle": "Dining room badge vs kitchen card: first name, role, what to do where lanyards are not allowed near food, washable finish, trainee label, small-cafe version with five people."
+    },
+    {
+      "n": 58,
+      "status": "todo",
+      "slug": "id-card-paper-type-and-gsm",
+      "primary": "id card paper type",
+      "secondary": [
+        "best paper for id card printing",
+        "id card paper gsm",
+        "id card paper name",
+        "id card paper size"
+      ],
+      "intent": "buying guide",
+      "angle": "Table of paper and sheet types (250 to 300 gsm card, glossy photo paper, synthetic, PVC and dragon sheets): thickness, printer type, laminating, water, price ranges checked on the day. Decision table by number of cards and budget."
+    },
+    {
+      "n": 59,
+      "status": "todo",
+      "slug": "construction-worker-id-card",
+      "primary": "construction worker id card",
+      "secondary": [
+        "construction id card",
+        "construction id card design",
+        "construction worker id card format",
+        "site id card"
+      ],
+      "intent": "how-to",
+      "angle": "A company's own site card: trade, blood group, emergency phone, safety training date, helmet or lanyard placement, dust-proof holder, daily labour. Differs from the contractor card post: own workers and site safety, not outside firms."
+    },
+    {
+      "n": 60,
+      "status": "todo",
+      "slug": "make-id-card-in-canva",
+      "primary": "how to make id card in canva",
+      "secondary": [
+        "make id card in canva",
+        "how to make bulk id card in canva",
+        "how to make student id card in canva",
+        "id card size in canva"
+      ],
+      "intent": "how-to",
+      "angle": "Exact custom size with bleed, safe zone guides, bulk create from a sheet and its current limits checked on the day, download settings for print, A4 layout problem and ways around it. Fair comparison with an app made for ID cards."
+    },
+    {
+      "n": 61,
+      "status": "todo",
+      "slug": "hostel-id-card",
+      "primary": "hostel id card",
+      "secondary": [
+        "hostel id card format",
+        "hostel id card design",
+        "hostel warden id card",
+        "student hostel id card"
+      ],
+      "intent": "how-to",
+      "angle": "Resident card and warden card: room and bed number kept changeable, meal plan, in and out times on the back, guardian phone, night gate check, separate colour from the college card, year-end return."
+    },
+    {
+      "n": 62,
+      "status": "todo",
+      "slug": "id-card-bleed-size",
+      "primary": "id card bleed size",
+      "secondary": [
+        "id card bleed",
+        "id card safe zone",
+        "cr80 bleed size",
+        "id card size with bleed in pixels"
+      ],
+      "intent": "reference",
+      "angle": "One table: trim, bleed and safe zone in mm, inches and pixels at 300 and 600 DPI for 1.6 mm and 3 mm bleed, with a drawing to scale, white-edge problem explained, how to check a file before printing."
+    },
+    {
+      "n": 63,
+      "status": "todo",
+      "slug": "photographer-id-card",
+      "primary": "photographer id card",
+      "secondary": [
+        "photographer id card design",
+        "photographer id card template",
+        "event photographer badge",
+        "freelance photographer id card"
+      ],
+      "intent": "how-to",
+      "angle": "A studio's or freelancer's own card: studio name, portfolio QR, event-day pass vs yearly card, what it does not give you (no press or official access), portrait layout that shows style."
+    },
+    {
+      "n": 64,
+      "status": "todo",
+      "slug": "id-card-printing-business",
+      "primary": "id card printing business",
+      "secondary": [
+        "id card printing business plan",
+        "pvc card printing business",
+        "pvc id card printing business",
+        "id card making business"
+      ],
+      "intent": "guide",
+      "angle": "Starting small from a print shop or home in Bangladesh or India: three setups with cost lists from current listings, cost per card worked out, pricing method, order form, delivery days, checking who orders, refusing fake and government IDs. No income promises."
+    },
+    {
+      "n": 65,
+      "status": "todo",
+      "slug": "student-pick-up-card",
+      "primary": "student pick up card",
+      "secondary": [
+        "parent pick up card",
+        "student pick up card template",
+        "school pickup authorization card",
+        "kindergarten pick up card"
+      ],
+      "intent": "how-to",
+      "angle": "A card for the adult who collects the child: child's code and class, adult's photo and relation, valid term, number of cards per family, gate routine, lost card, what not to print about the child."
+    },
+    {
+      "n": 66,
+      "status": "todo",
+      "slug": "event-staff-badge",
+      "primary": "event staff badge",
+      "secondary": [
+        "event staff badge design",
+        "event staff badge template",
+        "crew id card",
+        "event team badge"
+      ],
+      "intent": "how-to",
+      "angle": "Badges for the people who run the event: crew, stage, security, vendor, media; big role word, zone letters, day colours, readable at 3 metres (letter height worked out), back with radio channel and duty phone. Not the guest badge post."
+    },
+    {
+      "n": 67,
+      "status": "todo",
+      "slug": "pharmacy-id-card",
+      "primary": "pharmacy id card",
+      "secondary": [
+        "pharmacy id card design",
+        "pharmacy id card template",
+        "pharmacist id card",
+        "medical shop id card"
+      ],
+      "intent": "how-to",
+      "angle": "Shop staff card for a pharmacy: who is the pharmacist and who is an assistant, registration number only if real and current, first name for customers, clean layout, easy-to-wipe card. Not a licence."
+    },
+    {
+      "n": 68,
+      "status": "todo",
+      "slug": "id-card-logo-size-and-placement",
+      "primary": "id card logo",
+      "secondary": [
+        "id card logo size",
+        "id card logo png",
+        "id card logo design",
+        "school logo on id card"
+      ],
+      "intent": "how-to",
+      "angle": "How big a logo should be on a CR80 card in mm and pixels, file type and transparent PNG, light and dark versions, long horizontal logos, two logos (school and board or partner), keeping the slot hole away. Before and after drawings."
+    },
+    {
+      "n": 69,
+      "status": "todo",
+      "slug": "shop-staff-id-card",
+      "primary": "shop id card",
+      "secondary": [
+        "shop id card design",
+        "store id card",
+        "shop id card format",
+        "retail staff id card"
+      ],
+      "intent": "how-to",
+      "angle": "Showrooms, supermarkets and small shops: name and role customers can read, sales staff vs cashier vs store room, counter number, trainee, seasonal staff cards, one-page set for a shop of eight."
+    },
+    {
+      "n": 70,
+      "status": "todo",
+      "slug": "salon-membership-card",
+      "primary": "salon membership card",
+      "secondary": [
+        "salon membership card design",
+        "salon membership card ideas",
+        "salon membership card terms and conditions",
+        "beauty parlour membership card"
+      ],
+      "intent": "how-to",
+      "angle": "Member levels, visit stamps or number, validity, what benefits to print and what to keep off, ready-to-copy terms for the back, matching appointment card, small-batch printing."
+    },
+    {
+      "n": 71,
+      "status": "todo",
+      "slug": "id-card-request-form",
+      "primary": "id card request form",
+      "secondary": [
+        "id card request form template",
+        "id card application form",
+        "id card data collection form",
+        "id card information form"
+      ],
+      "intent": "template",
+      "angle": "Copy-ready form for staff and students: which fields to ask, photo rules, consent line, checking spelling with a signed proof, turning answers into an Excel list with the right column names, what not to collect."
+    },
+    {
+      "n": 72,
+      "status": "todo",
+      "slug": "alumni-id-card",
+      "primary": "alumni id card",
+      "secondary": [
+        "alumni card",
+        "alumni id card design",
+        "alumni association id card",
+        "university alumni card"
+      ],
+      "intent": "how-to",
+      "angle": "For associations and reunions: batch and department, lifetime or yearly validity, member number, photo then or now, benefits only if agreed, reunion-day badge on the same design."
+    },
+    {
+      "n": 73,
+      "status": "todo",
+      "slug": "sales-representative-id-card",
+      "primary": "sales representative id card",
+      "secondary": [
+        "sales executive id card",
+        "sales executive id card design",
+        "sales person id card",
+        "marketing executive id card"
+      ],
+      "intent": "how-to",
+      "angle": "For people who visit shops and homes: territory, verification phone, photo, validity of 6 to 12 months, no commission or cash rules on the card, what a customer should check, card back when they leave."
+    },
+    {
+      "n": 74,
+      "status": "todo",
+      "slug": "club-and-association-id-card",
+      "primary": "association id card",
+      "secondary": [
+        "club id card design",
+        "society id card format",
+        "association id card design",
+        "club id card template"
+      ],
+      "intent": "how-to",
+      "angle": "Clubs, societies, unions and housing committees: member vs committee card, post and term of office, member number, yearly renewal without a new design, who signs, member list. Own members only, no official-looking seals."
+    },
+    {
+      "n": 75,
+      "status": "todo",
+      "slug": "name-badge-vs-id-card",
+      "primary": "name badge vs id card",
+      "secondary": [
+        "name badge vs name tag",
+        "id vs badge",
+        "types of name badges",
+        "staff name badge size"
+      ],
+      "intent": "comparison",
+      "angle": "Clear difference in a table: purpose, fields, size, photo, material, cost, who sees it. Decision chart for office, shop, school, hospital and event, and when you need both. Common badge sizes in mm."
+    }
+  ]
 }

@@ -1,5 +1,5 @@
 {
-  "_about": "Keyword plan for the shadinotatech.com blog (CardCraft – ID Card Maker cluster). Research: 2026-11-15. Head terms like 'id card maker' are dominated by big tool pages (Canva, Fotor, Kittl, Pixlr), so the plan targets long-tail, practical 'how to' and spec queries where real product experience (A4 print sheets, 300 DPI, bulk Excel import, Bangladesh print market) gives an edge. Publish in order; set status to 'published' with the date and slug when done. Pillar = how-to-make-id-cards-on-your-phone; every cluster post links to the pillar and to 1-2 siblings. Added posts 36-45 on 2026-12-20 (teacher, guard, volunteer, colour coding, temporary, contractor, intern, press, library, lamination). Added posts 46-75 on 2026-12-29: each primary keyword or a close variant appears in Google autocomplete; search volumes not measured, check them before writing.",
+  "_about": "Keyword plan for the shadinotatech.com blog (CardCraft – ID Card Maker cluster). Research: 2026-11-15. Head terms like 'id card maker' are dominated by big tool pages (Canva, Fotor, Kittl, Pixlr), so the plan targets long-tail, practical 'how to' and spec queries where real product experience (A4 print sheets, 300 DPI, bulk Excel import, Bangladesh print market) gives an edge. Publish in order; set status to 'published' with the date and slug when done. Pillar = how-to-make-id-cards-on-your-phone; every cluster post links to the pillar and to 1-2 siblings. Added posts 36-45 on 2026-12-20 (teacher, guard, volunteer, colour coding, temporary, contractor, intern, press, library, lamination). Added posts 46-75 on 2026-12-29: each primary keyword or a close variant appears in Google autocomplete; search volumes not measured, check them before writing. Added 15 posts on 2026-12-31 with cluster 'services' (categories Websites, Apps, AI-built apps): the owner asked for topics about making websites and apps. Keywords come from Google autocomplete, volumes not measured. They are mixed in, 3 of every 7 posts, and follow 'Website and app articles' in WRITING.md. The todo posts were renumbered in publishing order. When the list runs out, add new topics in the same mix.",
   "posts": [
     {
       "n": 1,
@@ -692,6 +692,22 @@
     {
       "n": 48,
       "status": "todo",
+      "slug": "google-play-12-testers-closed-testing",
+      "category": "Apps",
+      "cluster": "services",
+      "primary": "google play closed testing 12 testers",
+      "secondary": [
+        "google play 12 testers 14 days",
+        "google play 12 testers requirement",
+        "google play closed testing vs internal testing",
+        "google play 20 testers"
+      ],
+      "intent": "how-to",
+      "angle": "Who the rule applies to and who is exempt, the 14 continuous days, a day-by-day plan, how to invite real testers with an email list or Google Group, what to write in the production access form. Read the current rule on support.google.com the same day. Never recommend paid or fake testers."
+    },
+    {
+      "n": 49,
+      "status": "todo",
       "slug": "admit-card-design",
       "primary": "admit card design",
       "secondary": [
@@ -704,7 +720,23 @@
       "angle": "A school's own exam admit card: fields, roll and seat number, exam schedule table, instructions, signature, how many fit on A4, checking against the student ID card at the door. Not for public board or government exam cards."
     },
     {
-      "n": 49,
+      "n": 50,
+      "status": "todo",
+      "slug": "how-to-connect-domain-to-cloudflare-pages",
+      "category": "Websites",
+      "cluster": "services",
+      "primary": "how to connect domain to cloudflare pages",
+      "secondary": [
+        "cloudflare pages custom domain",
+        "cloudflare pages custom domain not working",
+        "how to host website on cloudflare pages",
+        "cloudflare pages custom domain verifying"
+      ],
+      "intent": "how-to",
+      "angle": "From a bought domain to a live HTTPS site: nameservers or CNAME, root domain and www, redirecting www, what 'verifying' means, a table of errors and fixes. This website itself runs on Cloudflare Pages, so describe the real order of steps."
+    },
+    {
+      "n": 51,
       "status": "todo",
       "slug": "driver-id-card",
       "primary": "driver id card",
@@ -718,7 +750,23 @@
       "angle": "A company's or school's card for its own drivers: fields, vehicle type, emergency number, licence expiry kept in the register and not copied as a licence, bigger name for passengers. Clear line: this is not a driving licence and must not look like one."
     },
     {
-      "n": 50,
+      "n": 52,
+      "status": "todo",
+      "slug": "website-not-showing-on-google",
+      "category": "Websites",
+      "cluster": "services",
+      "primary": "website not showing on google",
+      "secondary": [
+        "my website not showing on google search",
+        "submit website to google",
+        "google search console setup",
+        "submit website to google for indexing"
+      ],
+      "intent": "how-to",
+      "angle": "A decision tree: is it indexed (site: search, URL Inspection), blocked (noindex, robots.txt), too new, or only ranking low. Search Console set-up and sitemap in short steps. Honest: indexing can take days to weeks and nobody can guarantee a position."
+    },
+    {
+      "n": 53,
       "status": "todo",
       "slug": "id-card-background-design",
       "primary": "id card background design",
@@ -732,7 +780,7 @@
       "angle": "How to choose a background that keeps text readable: contrast figures, light areas behind text, pattern strength in percent, image size in pixels at 300 DPI with bleed, five safe recipes and five that fail in print."
     },
     {
-      "n": 51,
+      "n": 54,
       "status": "todo",
       "slug": "hotel-staff-id-card",
       "primary": "hotel staff id card",
@@ -746,7 +794,23 @@
       "angle": "Two items for hotels: guest-facing name badge and back-of-house photo card. Fields by department (front desk, housekeeping, kitchen, security), first name only in front of guests, languages, lost cards and master keys kept apart."
     },
     {
-      "n": 52,
+      "n": 55,
+      "status": "todo",
+      "slug": "deploy-lovable-app-to-your-own-domain",
+      "category": "AI-built apps",
+      "cluster": "services",
+      "primary": "lovable custom domain",
+      "secondary": [
+        "deploy lovable app to cloudflare",
+        "deploy lovable app on vercel",
+        "lovable custom domain not working",
+        "lovable to github"
+      ],
+      "intent": "how-to",
+      "angle": "Two routes: a custom domain inside Lovable, or GitHub plus your own host. Environment variables with the VITE_ prefix, sign-in redirect URLs after the move, routes that give 404 on refresh, a before-launch checklist. Check plans and steps in the official Lovable docs that day."
+    },
+    {
+      "n": 56,
       "status": "todo",
       "slug": "employee-id-card-policy",
       "primary": "employee id card policy",
@@ -760,7 +824,23 @@
       "angle": "Ready-to-copy one-page policy: who gets a card, wearing it, lost card, forgotten card, sharing, return on leaving, privacy. Short and long version, plus what to print on the back. Links to the lost card and renewal posts; note to check local labour law."
     },
     {
-      "n": 53,
+      "n": 57,
+      "status": "todo",
+      "slug": "play-store-screenshot-size",
+      "category": "Apps",
+      "cluster": "services",
+      "primary": "play store screenshot size",
+      "secondary": [
+        "play store screenshot size in pixels",
+        "play store screenshot size for tablet",
+        "play store listing image size",
+        "play store screenshot size requirements"
+      ],
+      "intent": "informational",
+      "angle": "One table with every store listing image: phone, 7 and 10 inch tablet, icon, feature graphic, with size, ratio, format and file limit, all from the official help page. What to show in the first three screenshots, a to-scale SVG, common upload errors."
+    },
+    {
+      "n": 58,
       "status": "todo",
       "slug": "barcode-on-id-card",
       "primary": "barcode id card",
@@ -774,7 +854,23 @@
       "angle": "Which barcode for an ID number (Code 128 and Code 39 compared), width worked out for a 7-digit number, height, quiet zone, printing at 300 DPI, testing with a cheap USB scanner, where it fits on the card. QR has its own post: compare briefly and link."
     },
     {
-      "n": 54,
+      "n": 59,
+      "status": "todo",
+      "slug": "website-maintenance-checklist",
+      "category": "Websites",
+      "cluster": "services",
+      "primary": "website maintenance checklist",
+      "secondary": [
+        "website maintenance checklist template",
+        "monthly website maintenance checklist",
+        "website maintenance cost per month",
+        "maintenance schedule website"
+      ],
+      "intent": "how-to",
+      "angle": "Weekly, monthly and yearly tables with minutes per task, separate for a static site and for WordPress: backups, domain expiry, forms, broken links, updates, phone speed. Who should do what. Costs only as sourced ranges, never our own price."
+    },
+    {
+      "n": 60,
       "status": "todo",
       "slug": "delivery-man-id-card",
       "primary": "delivery man id card",
@@ -788,7 +884,7 @@
       "angle": "For small courier companies and shops with their own riders: fields a customer can check at the door, verification phone or QR, photo size, rain-proof card, when a rider leaves. Own company only, never another courier's brand."
     },
     {
-      "n": 55,
+      "n": 61,
       "status": "todo",
       "slug": "sports-player-id-card",
       "primary": "player id card",
@@ -802,7 +898,23 @@
       "angle": "School and club tournaments: team, jersey number, age group, date of birth check, validity for one event, team-sheet match, printing a squad of 15 on two A4 sheets, holder rules during play."
     },
     {
-      "n": 56,
+      "n": 62,
+      "status": "todo",
+      "slug": "vibe-coding-security-checklist",
+      "category": "AI-built apps",
+      "cluster": "services",
+      "primary": "vibe coding security checklist",
+      "secondary": [
+        "vibe coding security risks",
+        "vibe coding security issues",
+        "supabase row level security",
+        "api key exposed"
+      ],
+      "intent": "how-to",
+      "angle": "For owners of an app made with AI who cannot read all the code: 12 checks in order of danger, each with how to test it on your own app and what a fix looks like. Keys in the browser, open database tables, missing sign-in checks on the server, uploads, test data. Defensive only: check your own app."
+    },
+    {
+      "n": 63,
       "status": "todo",
       "slug": "id-card-hole-punch-guide",
       "primary": "id card hole punch",
@@ -816,7 +928,23 @@
       "angle": "Slot size and distance from the edge from punch makers' data, drawn to scale, where the slot goes on portrait and landscape cards, keeping logo and photo clear, hand punch vs stapler punch vs desktop, laminated cards that split and how to avoid it."
     },
     {
-      "n": 57,
+      "n": 64,
+      "status": "todo",
+      "slug": "privacy-policy-for-android-app",
+      "category": "Apps",
+      "cluster": "services",
+      "primary": "privacy policy for android app",
+      "secondary": [
+        "privacy policy url for android app",
+        "play store privacy policy requirements",
+        "create privacy policy for android app",
+        "privacy policy for android app example"
+      ],
+      "intent": "how-to",
+      "angle": "What Google Play asks a policy to contain, an inventory table (data, why, SDK, shared with), a simple outline to fill in, where to host it and where to link it, and how it must match the Data safety form. Not legal advice; say so."
+    },
+    {
+      "n": 65,
       "status": "todo",
       "slug": "restaurant-staff-id-card",
       "primary": "restaurant id card",
@@ -830,7 +958,23 @@
       "angle": "Dining room badge vs kitchen card: first name, role, what to do where lanyards are not allowed near food, washable finish, trainee label, small-cafe version with five people."
     },
     {
-      "n": 58,
+      "n": 66,
+      "status": "todo",
+      "slug": "what-should-a-school-website-contain",
+      "category": "Websites",
+      "cluster": "services",
+      "primary": "school website content",
+      "secondary": [
+        "what should a school website contain",
+        "school website design ideas",
+        "school website features",
+        "school website examples"
+      ],
+      "intent": "informational",
+      "angle": "A page-by-page plan for a school or madrasa: admission, notices, results, fees, contact, teachers, gallery with consent for children's photos. What parents look for first on a phone, what to leave out, a sitemap SVG, a content collection checklist. Bangladesh context."
+    },
+    {
+      "n": 67,
       "status": "todo",
       "slug": "id-card-paper-type-and-gsm",
       "primary": "id card paper type",
@@ -844,7 +988,7 @@
       "angle": "Table of paper and sheet types (250 to 300 gsm card, glossy photo paper, synthetic, PVC and dragon sheets): thickness, printer type, laminating, water, price ranges checked on the day. Decision table by number of cards and budget."
     },
     {
-      "n": 59,
+      "n": 68,
       "status": "todo",
       "slug": "construction-worker-id-card",
       "primary": "construction worker id card",
@@ -858,7 +1002,23 @@
       "angle": "A company's own site card: trade, blood group, emergency phone, safety training date, helmet or lanyard placement, dust-proof holder, daily labour. Differs from the contractor card post: own workers and site safety, not outside firms."
     },
     {
-      "n": 60,
+      "n": 69,
+      "status": "todo",
+      "slug": "google-play-data-safety-form",
+      "category": "Apps",
+      "cluster": "services",
+      "primary": "google play data safety form",
+      "secondary": [
+        "google play console data safety form",
+        "invalid data safety form google play",
+        "update data safety form google play",
+        "data safety form example"
+      ],
+      "intent": "how-to",
+      "angle": "Question by question with plain meanings: collected, shared, processed only on the device, encrypted, deletion. Worked examples for an offline app with no account, an app with ads, an app with sign-in. SDK check table. Follow the current official help page."
+    },
+    {
+      "n": 70,
       "status": "todo",
       "slug": "make-id-card-in-canva",
       "primary": "how to make id card in canva",
@@ -872,7 +1032,23 @@
       "angle": "Exact custom size with bleed, safe zone guides, bulk create from a sheet and its current limits checked on the day, download settings for print, A4 layout problem and ways around it. Fair comparison with an app made for ID cards."
     },
     {
-      "n": 61,
+      "n": 71,
+      "status": "todo",
+      "slug": "website-vs-app-for-business",
+      "category": "Websites",
+      "cluster": "services",
+      "primary": "website vs app for business",
+      "secondary": [
+        "app vs website which is better",
+        "app vs website pros and cons",
+        "is an app better than a website",
+        "app vs website"
+      ],
+      "intent": "comparison",
+      "angle": "Decision table by real need: found on Google, daily repeat use, offline work, camera or printing, notifications, budget. Three worked cases (shop, coaching center, factory). Honest answer: most small businesses should start with a website."
+    },
+    {
+      "n": 72,
       "status": "todo",
       "slug": "hostel-id-card",
       "primary": "hostel id card",
@@ -886,7 +1062,23 @@
       "angle": "Resident card and warden card: room and bed number kept changeable, meal plan, in and out times on the back, guardian phone, night gate check, separate colour from the college card, year-end return."
     },
     {
-      "n": 62,
+      "n": 73,
+      "status": "todo",
+      "slug": "hide-api-key-in-frontend-and-android-app",
+      "category": "AI-built apps",
+      "cluster": "services",
+      "primary": "hide api key in frontend",
+      "secondary": [
+        "hide api key in javascript",
+        "hide api key in android app",
+        "hiding api keys with environment variables",
+        "api key exposed github"
+      ],
+      "intent": "how-to",
+      "angle": "Why a key in browser code or an APK can always be read, which keys are meant to be public, a small server function as a middle layer with a short example, limits and restrictions on the key, and what to do first when a key has leaked. Check with official docs."
+    },
+    {
+      "n": 74,
       "status": "todo",
       "slug": "id-card-bleed-size",
       "primary": "id card bleed size",
@@ -900,7 +1092,7 @@
       "angle": "One table: trim, bleed and safe zone in mm, inches and pixels at 300 and 600 DPI for 1.6 mm and 3 mm bleed, with a drawing to scale, white-edge problem explained, how to check a file before printing."
     },
     {
-      "n": 63,
+      "n": 75,
       "status": "todo",
       "slug": "photographer-id-card",
       "primary": "photographer id card",
@@ -914,7 +1106,22 @@
       "angle": "A studio's or freelancer's own card: studio name, portfolio QR, event-day pass vs yearly card, what it does not give you (no press or official access), portrait layout that shows style."
     },
     {
-      "n": 64,
+      "n": 76,
+      "status": "todo",
+      "slug": "questions-to-ask-a-web-developer-before-hiring",
+      "category": "Websites",
+      "cluster": "services",
+      "primary": "questions to ask a web developer before hiring",
+      "secondary": [
+        "questions to ask web developer",
+        "questions to ask web designer",
+        "questions to ask your website developer"
+      ],
+      "intent": "how-to",
+      "angle": "15 questions with a good answer and a warning sign for each: who owns the domain and the code, what happens after launch, backups, phone speed, content, handover list. A copy-ready message. Fair to every developer, no hard selling of our own service."
+    },
+    {
+      "n": 77,
       "status": "todo",
       "slug": "id-card-printing-business",
       "primary": "id card printing business",
@@ -928,7 +1135,23 @@
       "angle": "Starting small from a print shop or home in Bangladesh or India: three setups with cost lists from current listings, cost per card worked out, pricing method, order form, delivery days, checking who orders, refusing fake and government IDs. No income promises."
     },
     {
-      "n": 65,
+      "n": 78,
+      "status": "todo",
+      "slug": "mobile-app-requirements-document",
+      "category": "Apps",
+      "cluster": "services",
+      "primary": "mobile app requirements document",
+      "secondary": [
+        "app requirements document template",
+        "how to write a mobile app requirements document",
+        "mobile app requirements document example",
+        "app requirements template"
+      ],
+      "intent": "template",
+      "angle": "A two-page document a non-technical owner can fill in: problem, users, must-have and later lists, screens, data, offline, languages, roles, what is finished. A complete example for a small school app and a copy-ready template."
+    },
+    {
+      "n": 79,
       "status": "todo",
       "slug": "student-pick-up-card",
       "primary": "student pick up card",
@@ -942,7 +1165,23 @@
       "angle": "A card for the adult who collects the child: child's code and class, adult's photo and relation, valid term, number of cards per family, gate routine, lost card, what not to print about the child."
     },
     {
-      "n": 66,
+      "n": 80,
+      "status": "todo",
+      "slug": "publish-google-ai-studio-app-on-play-store",
+      "category": "AI-built apps",
+      "cluster": "services",
+      "primary": "how to publish app on play store from google ai studio",
+      "secondary": [
+        "how to publish an app made in google ai studio",
+        "how to publish app on play store step by step",
+        "how to publish app on play store 2026",
+        "publish app on google play cost"
+      ],
+      "intent": "how-to",
+      "angle": "The gap between a preview in the browser and an Android app on Google Play: what kind of project AI Studio gives today, keys, testing on a real phone, signed AAB, developer account, listing, policy forms, closed testing. Check every step in the official docs that day; the tool changes often."
+    },
+    {
+      "n": 81,
       "status": "todo",
       "slug": "event-staff-badge",
       "primary": "event staff badge",
@@ -956,7 +1195,7 @@
       "angle": "Badges for the people who run the event: crew, stage, security, vendor, media; big role word, zone letters, day colours, readable at 3 metres (letter height worked out), back with radio channel and duty phone. Not the guest badge post."
     },
     {
-      "n": 67,
+      "n": 82,
       "status": "todo",
       "slug": "pharmacy-id-card",
       "primary": "pharmacy id card",
@@ -970,7 +1209,7 @@
       "angle": "Shop staff card for a pharmacy: who is the pharmacist and who is an assistant, registration number only if real and current, first name for customers, clean layout, easy-to-wipe card. Not a licence."
     },
     {
-      "n": 68,
+      "n": 83,
       "status": "todo",
       "slug": "id-card-logo-size-and-placement",
       "primary": "id card logo",
@@ -984,7 +1223,7 @@
       "angle": "How big a logo should be on a CR80 card in mm and pixels, file type and transparent PNG, light and dark versions, long horizontal logos, two logos (school and board or partner), keeping the slot hole away. Before and after drawings."
     },
     {
-      "n": 69,
+      "n": 84,
       "status": "todo",
       "slug": "shop-staff-id-card",
       "primary": "shop id card",
@@ -998,7 +1237,7 @@
       "angle": "Showrooms, supermarkets and small shops: name and role customers can read, sales staff vs cashier vs store room, counter number, trainee, seasonal staff cards, one-page set for a shop of eight."
     },
     {
-      "n": 70,
+      "n": 85,
       "status": "todo",
       "slug": "salon-membership-card",
       "primary": "salon membership card",
@@ -1012,7 +1251,7 @@
       "angle": "Member levels, visit stamps or number, validity, what benefits to print and what to keep off, ready-to-copy terms for the back, matching appointment card, small-batch printing."
     },
     {
-      "n": 71,
+      "n": 86,
       "status": "todo",
       "slug": "id-card-request-form",
       "primary": "id card request form",
@@ -1026,7 +1265,7 @@
       "angle": "Copy-ready form for staff and students: which fields to ask, photo rules, consent line, checking spelling with a signed proof, turning answers into an Excel list with the right column names, what not to collect."
     },
     {
-      "n": 72,
+      "n": 87,
       "status": "todo",
       "slug": "alumni-id-card",
       "primary": "alumni id card",
@@ -1040,7 +1279,7 @@
       "angle": "For associations and reunions: batch and department, lifetime or yearly validity, member number, photo then or now, benefits only if agreed, reunion-day badge on the same design."
     },
     {
-      "n": 73,
+      "n": 88,
       "status": "todo",
       "slug": "sales-representative-id-card",
       "primary": "sales representative id card",
@@ -1054,7 +1293,7 @@
       "angle": "For people who visit shops and homes: territory, verification phone, photo, validity of 6 to 12 months, no commission or cash rules on the card, what a customer should check, card back when they leave."
     },
     {
-      "n": 74,
+      "n": 89,
       "status": "todo",
       "slug": "club-and-association-id-card",
       "primary": "association id card",
@@ -1068,7 +1307,7 @@
       "angle": "Clubs, societies, unions and housing committees: member vs committee card, post and term of office, member number, yearly renewal without a new design, who signs, member list. Own members only, no official-looking seals."
     },
     {
-      "n": 75,
+      "n": 90,
       "status": "todo",
       "slug": "name-badge-vs-id-card",
       "primary": "name badge vs id card",

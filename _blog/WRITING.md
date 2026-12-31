@@ -14,6 +14,18 @@ Admins, teachers, HR/office staff, print-shop owners and event organisers — in
 - **Honest product mentions**: CardCraft is mentioned where it genuinely helps (1–3 times + the automatic CTA box). Only claim features listed on /cardcraft/ (185 templates, 24 colour schemes, Employee/Student/Badge/Event/Visitor/Membership/Photo ID types, several institutes, CR80/4×3 badge/3R/4R/A6/custom mm sizes, portrait & landscape, front & back, Excel/CSV import & export, bulk photos, in-app camera with crop/light/plain background, transparent signature from a photo, dashboard for missing photos/expiring cards, A4 sheets with cut marks, 300 DPI PDF/PNG/ZIP, offline, English & Bangla, free up to 10 people; Pro ৳129/month, ৳799/year, ৳1,999 lifetime). Never say it makes government IDs.
 - **Never** help with fake/forged/government identity documents. Our topic is an organisation's own cards.
 
+## Website and app articles (posts with "cluster": "services" in plan.json)
+Everything in this guide applies, with these differences:
+- **Reader**: a shop, school or small business owner, or someone who made an app with an AI tool and is stuck. Usually not a programmer. Explain a technical word the first time.
+- **Category**: copy `category` from plan.json exactly (`Websites`, `Apps` or `AI-built apps`). The build then shows our services box instead of the CardCraft box; still put `<!-- cta -->` before the FAQ.
+- **Facts**: rules, sizes, menus and prices of Google Play, Search Console, Cloudflare, Lovable, Supabase and similar change often. Read the official help page on the day of writing, link it, and say "as of <month year>" for anything that can change. If the official page and a blog disagree, follow the official page.
+- **Our services**: at most one plain sentence in the text, linking to `/#services`. Never state a price, a delivery or reply time, a number of clients, a review or a result for our work. Prices of others only as sourced ranges.
+- **Experience**: we may say that we run this site on Cloudflare Pages and publish our own Android apps on Google Play. Never invent a project, client, figure or story.
+- **CardCraft**: mention it only when it is a real example for the point. No forced mention.
+- **Safety**: only how to check and protect your own site or app. No paid or fake testers, reviews or installs. Never print a real key or password in an example.
+- **Links**: to other website and app articles first. For the first few there may be no fitting older post: then skip the link from an older post instead of forcing one into an ID card article.
+- **Diagram**: a simple flow, decision tree or screen sketch in the usual SVG style.
+
 ## Structure (Markdown in `_blog/posts/YYYY-MM-DD-slug.md`)
 ```
 ---
@@ -21,7 +33,7 @@ title: <50–65 chars, primary keyword near the start, natural>
 description: <140–160 chars, the promise of the article, includes primary keyword>
 slug: <from plan.json>
 date: YYYY-MM-DD
-category: <Printing | Design | Guides | Photos | Workflows | Industries | Buying guides>
+category: <Printing | Design | Guides | Photos | Workflows | Industries | Buying guides; website and app articles: the category given in plan.json>
 keywords: <primary>, <3–6 secondary>
 ---
 ```

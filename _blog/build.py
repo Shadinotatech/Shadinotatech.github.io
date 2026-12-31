@@ -34,6 +34,8 @@ SITE = "https://shadinotatech.com"
 PLAY = "https://play.google.com/store/apps/details?id=com.shadinota.smartid&referrer=utm_source%3Dblog%26utm_medium%3Darticle"
 AUTHOR = "Md. Ruhul Amin"
 AUTHOR_ROLE = "Founder of Shadinota Tech and developer of CardCraft – ID Card Maker"
+# posts in these categories are about making websites and apps: they get the services box, not the CardCraft box
+SERVICE_CATEGORIES = {"Websites", "Apps", "AI-built apps"}
 
 STATIC_PAGES = [
     ("/", "weekly", "1.0"),
@@ -281,6 +283,17 @@ CTA_HTML = f"""<aside class="cta" aria-label="CardCraft app">
 <a class="btn pri" href="{PLAY}" target="_blank" rel="noopener">Get CardCraft on Google Play</a></div></aside>"""
 
 
+SERVICE_CTA_HTML = """<aside class="cta" aria-label="Shadinota Tech services">
+<img src="/assets/logo-white-256.webp" alt="Shadinota Tech logo" width="72" height="72" loading="lazy">
+<div><h3 class="h">Need a hand with your website or app?</h3>
+<p>Shadinota Tech builds Android apps and websites, and gets AI-built apps fixed and live. Tell us what you have and what you need.</p>
+<a class="btn pri" href="/#services">See what we do</a></div></aside>"""
+
+
+def is_service(p):
+    return p["category"] in SERVICE_CATEGORIES
+
+
 def card(p):
     return f"""<a class="pcard" href="/blog/{p['slug']}/">
 <img src="/blog/{p['slug']}/{image_name(p)}" alt="{image_alt(p)}" loading="lazy" width="1200" height="630">
@@ -294,13 +307,21 @@ def post_page(p, related):
     hero = f"""
 <figure style="margin:32px 0 0"><img src="/blog/{p['slug']}/{image_name(p)}" alt="{image_alt(p)}" width="1200" height="630" fetchpriority="high" style="display:block;width:100%;border-radius:20px;border:1px solid var(--line)"></figure>""" if has_feature(p) else ""
     body = p["html"]
+    service = is_service(p)
+    cta = SERVICE_CTA_HTML if service else CTA_HTML
+    bio = ("Founder of Shadinota Tech in Khulna, Bangladesh. He builds Android apps and websites, including CardCraft – ID Card Maker and this site."
+           if service else
+           "Founder of Shadinota Tech and developer of CardCraft – ID Card Maker. He builds tools in Khulna, Bangladesh, that help schools, offices and print shops make and print ID cards every day.")
+    side = ('<p>Android apps, websites and AI-built apps, made and fixed.</p><a class="btn pri" style="width:100%;min-height:40px;font-size:14px" href="/#services">Our services</a>'
+            if service else
+            f'<p>Make and print ID cards from your phone.</p><a class="btn pri" style="width:100%;min-height:40px;font-size:14px" href="{PLAY}" target="_blank" rel="noopener">Get CardCraft</a>')
     # inline CTA marker or after the 3rd h2
     if "<!-- cta -->" in body:
-        body = body.replace("<!-- cta -->", CTA_HTML, 1)
+        body = body.replace("<!-- cta -->", cta, 1)
     else:
         parts = re.split(r"(?=<h2 )", body)
         if len(parts) > 4:
-            parts.insert(4, CTA_HTML)
+            parts.insert(4, cta)
             body = "".join(parts)
     ld = [{
         "@context": "https://schema.org", "@type": "BlogPosting",
@@ -332,11 +353,11 @@ def post_page(p, related):
 <div class="meta"><span>By {AUTHOR}</span><span><time datetime="{p['date']}">{fmt_date(p['date'])}</time>{upd}</span><span>{p['minutes']} min read</span></div></header>{hero}
 <div class="layout">
 <article class="prose">{body}
-{CTA_HTML if '<aside class="cta"' not in body else ''}
-<div class="author"><img src="/assets/logo-white-256.webp" alt="" width="52" height="52"><div><b>{AUTHOR}</b>Founder of Shadinota Tech and developer of CardCraft – ID Card Maker. He builds tools in Khulna, Bangladesh, that help schools, offices and print shops make and print ID cards every day.</div></div>
+{cta if '<aside class="cta"' not in body else ''}
+<div class="author"><img src="/assets/logo-white-256.webp" alt="" width="52" height="52"><div><b>{AUTHOR}</b>{bio}</div></div>
 </article>
 <aside class="toc" aria-label="On this page"><b>On this page</b>{toc}
-<div class="side-cta"><p>Make and print ID cards from your phone.</p><a class="btn pri" style="width:100%;min-height:40px;font-size:14px" href="{PLAY}" target="_blank" rel="noopener">Get CardCraft</a></div></aside>
+<div class="side-cta">{side}</div></aside>
 </div>
 {'<section class="related"><h2 class="h">Keep reading</h2><div class="grid">' + rel + '</div></section>' if rel else ''}
 </main>
@@ -347,11 +368,11 @@ def index_page(posts):
     cards = "".join(card(p) for p in posts) or "<p>First article coming soon.</p>"
     ld = {"@context": "https://schema.org", "@type": "Blog", "name": "Shadinota Tech Blog", "url": SITE + "/blog/",
           "blogPost": [{"@type": "BlogPosting", "headline": p["title"], "url": f"{SITE}/blog/{p['slug']}/", "datePublished": p["date"]} for p in posts[:20]]}
-    return head("ID Card Guides & Tips – Shadinota Tech Blog", "Practical guides on designing, printing and managing ID cards for schools, offices, factories and events — from the team behind CardCraft.", SITE + "/blog/", SITE + "/assets/og-v2.jpg",
+    return head("Shadinota Tech Blog: ID Card, Website and App Guides", "Practical guides on designing and printing ID cards, making a website and publishing an Android app, from the team that builds CardCraft.", SITE + "/blog/", SITE + "/assets/og-v2.jpg",
                 f'<script type="application/ld+json">{json.dumps(ld)}</script>', og_type="website") + nav() + f"""
 <main class="wrap">
-<section class="bloghero"><span class="cat">Blog</span><h1 class="h">ID card guides that actually help.</h1>
-<p>Sizes, layouts, printing, photos and workflows for schools, offices, factories and events — written by the team that builds CardCraft.</p></section>
+<section class="bloghero"><span class="cat">Blog</span><h1 class="h">Guides that actually help.</h1>
+<p>ID cards, websites and apps for schools, offices, shops and small teams, written by the people who build CardCraft.</p></section>
 <div class="grid">{cards}</div>
 </main>
 """ + FOOT.format(y=dt.date.today().year)
@@ -363,7 +384,7 @@ def rss(posts):
 """ for p in posts[:30])
     return f"""<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>Shadinota Tech Blog</title><link>{SITE}/blog/</link>
-<description>ID card guides and tips from the team behind CardCraft.</description><language>en</language>
+<description>ID card, website and app guides from the team behind CardCraft.</description><language>en</language>
 {items}</channel></rss>
 """
 
@@ -390,7 +411,7 @@ def home_block(posts):
     block = f"""{start}
   <section class="sec" id="blog" style="padding-top:0">
     <div class="wrap">
-      <div class="sec-head rv"><div><p class="eyebrow">From the blog</p><h2 class="h">Guides for better ID cards</h2></div><a class="btn" href="/blog/">All articles</a></div>
+      <div class="sec-head rv"><div><p class="eyebrow">From the blog</p><h2 class="h">Guides on ID cards, websites and apps</h2></div><a class="btn" href="/blog/">All articles</a></div>
       <div class="bgrid">{cards}</div>
     </div>
   </section>
@@ -418,7 +439,7 @@ def main():
         sys.exit("duplicate slugs")
     for p in posts:
         others = [o for o in posts if o["slug"] != p["slug"]]
-        others.sort(key=lambda o: (o["category"] != p["category"], o["date"] < p["date"]))
+        others.sort(key=lambda o: (is_service(o) != is_service(p), o["category"] != p["category"], o["date"] < p["date"]))
         d = OUT / p["slug"]
         d.mkdir(parents=True, exist_ok=True)
         if not has_feature(p) and (not (d / "og.png").exists() or os.environ.get("REBUILD_OG")):

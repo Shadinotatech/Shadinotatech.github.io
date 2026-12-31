@@ -735,7 +735,8 @@
         "cloudflare pages custom domain verifying"
       ],
       "intent": "how-to",
-      "angle": "From a bought domain to a live HTTPS site: nameservers or CNAME, root domain and www, redirecting www, what 'verifying' means, a table of errors and fixes. This website itself runs on Cloudflare Pages, so describe the real order of steps."
+      "angle": "From a bought domain to a live HTTPS site: nameservers or CNAME, root domain and www, redirecting www, what 'verifying' means, a table of errors and fixes. This website itself runs on Cloudflare Pages, so describe the real order of steps.",
+      "image_alt": "A tiny electrician rides a giant plug towards a wall socket above the clouds at dusk with sparks between them, beside the words Plug In Your Domain"
     },
     {
       "n": 51,

@@ -55,6 +55,9 @@ keywords: <primary>, <3–6 secondary>
 - Link to 1–3 **already published** posts (check `_blog/posts/`) where it helps the reader, using descriptive anchor text, plus `/cardcraft/` once if relevant. Never link to posts that do not exist yet.
 - After publishing, add one contextual link **from** the most related older post **to** the new post (edit that older post's Markdown and bump its `updated:` date).
 
+## Feature image
+The feature image is made separately and is usually ready before the article: `blog/<slug>/<slug>.jpg`. If that file exists, look at it and add an `image_alt:` line to the front matter: copy `image_alt` from the post's entry in plan.json, or describe the picture in one plain sentence. If the file does not exist, publish without it; it is added later. Never create, change, move or delete that file.
+
 ## Publish checklist
 1. `python3 _blog/build.py` runs without errors.
 2. Open the generated `blog/<slug>/index.html` text and re-read it once for facts, typos and broken links.

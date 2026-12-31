@@ -676,7 +676,7 @@
     },
     {
       "n": 47,
-      "status": "todo",
+      "status": "published",
       "slug": "gym-membership-card-design",
       "primary": "gym membership card design",
       "secondary": [
@@ -686,7 +686,8 @@
         "gym trainer id card"
       ],
       "intent": "how-to",
-      "angle": "Member card and trainer card side by side: member number, plan, start and expiry date, photo to stop card sharing, sweat-proof finish, rules for the back. Builds on the general membership card post, does not repeat it."
+      "angle": "Member card and trainer card side by side: member number, plan, start and expiry date, photo to stop card sharing, sweat-proof finish, rules for the back. Builds on the general membership card post, does not repeat it.",
+      "published": "2026-12-31"
     },
     {
       "n": 48,

@@ -3,7 +3,7 @@ title: Membership Card Design: Layout, Fields and Renewals That Work
 description: Membership card design for clubs, gyms and associations: the fields to print, a to-scale CR80 layout, member numbers, tiers, and renewal stickers vs reprints.
 slug: membership-card-design
 date: 2026-12-06
-updated: 2026-12-28
+updated: 2026-12-31
 category: Design
 keywords: membership card design, club membership card, membership card template, member id card, membership card renewal, membership card size
 image_alt: A doorman bows to a black and gold membership card rising from a velvet envelope, beside the words Join the Club
@@ -148,7 +148,7 @@ The core fields stay the same, but each kind of organisation has one or two extr
 
 | Organisation | Extra field or design choice | Notes |
 |---|---|---|
-| Gym or fitness centre | Photo is essential; plan type (monthly, quarterly, yearly) | Reprint or QR check; validity changes too often for stickers |
+| Gym or fitness centre | Photo is essential; plan type (monthly, quarterly, yearly) | Reprint or QR check; validity changes too often for stickers. See our [gym membership card design](/blog/gym-membership-card-design/) guide |
 | Sports club | Tier chip, "member since", guest rule on the back | Year colour works well for seasons |
 | Professional or trade association | Membership category, designation, registration number of the association | Often a "Life Member" design |
 | Library | Barcode for the borrowing system, borrowing limit on the back | Validity by sticker is common; see our [library card design](/blog/library-card-design/) guide |

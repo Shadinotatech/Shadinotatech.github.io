@@ -750,7 +750,8 @@
         "bus driver id badge"
       ],
       "intent": "how-to",
-      "angle": "A company's or school's card for its own drivers: fields, vehicle type, emergency number, licence expiry kept in the register and not copied as a licence, bigger name for passengers. Clear line: this is not a driving licence and must not look like one."
+      "angle": "A company's or school's card for its own drivers: fields, vehicle type, emergency number, licence expiry kept in the register and not copied as a licence, bigger name for passengers. Clear line: this is not a driving licence and must not look like one.",
+      "image_alt": "A giant school bus driver ID card stands in desert sand while a small yellow minibus drives down a looping road next to it, beside the words Trust the Driver."
     },
     {
       "n": 52,

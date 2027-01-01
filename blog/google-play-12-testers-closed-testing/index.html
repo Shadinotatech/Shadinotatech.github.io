@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Google Play Closed Testing 12 Testers: A 14-Day Plan That Works | Shadinota Tech</title>
+<meta name="description" content="Google Play closed testing with 12 testers for 14 days: who must do it, how to invite real testers, a day-by-day plan and what to write in the production form.">
+<link rel="canonical" href="https://shadinotatech.com/blog/google-play-12-testers-closed-testing/">
+<link rel="icon" href="/favicon.ico?v=2" sizes="any">
+<link rel="apple-touch-icon" href="/assets/icon-v2-180.png">
+<link rel="alternate" type="application/rss+xml" title="Shadinota Tech Blog" href="https://shadinotatech.com/blog/feed.xml">
+<meta name="theme-color" content="#09090b">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Shadinota Tech">
+<meta property="og:title" content="Google Play Closed Testing 12 Testers: A 14-Day Plan That Works | Shadinota Tech">
+<meta property="og:description" content="Google Play closed testing with 12 testers for 14 days: who must do it, how to invite real testers, a day-by-day plan and what to write in the production form.">
+<meta property="og:url" content="https://shadinotatech.com/blog/google-play-12-testers-closed-testing/">
+<meta property="og:image" content="https://shadinotatech.com/blog/google-play-12-testers-closed-testing/google-play-12-testers-closed-testing.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Google Play Closed Testing 12 Testers: A 14-Day Plan That Works", "description": "Google Play closed testing with 12 testers for 14 days: who must do it, how to invite real testers, a day-by-day plan and what to write in the production form.", "image": "https://shadinotatech.com/blog/google-play-12-testers-closed-testing/google-play-12-testers-closed-testing.jpg", "datePublished": "2027-01-01", "dateModified": "2027-01-01", "author": {"@type": "Person", "name": "Md. Ruhul Amin", "jobTitle": "Founder of Shadinota Tech and developer of CardCraft – ID Card Maker", "url": "https://shadinotatech.com/", "worksFor": {"@type": "Organization", "name": "Shadinota Tech", "url": "https://shadinotatech.com/"}}, "publisher": {"@type": "Organization", "name": "Shadinota Tech", "logo": {"@type": "ImageObject", "url": "https://shadinotatech.com/assets/icon-v2-512.png"}}, "mainEntityOfPage": "https://shadinotatech.com/blog/google-play-12-testers-closed-testing/", "keywords": "google play closed testing 12 testers, google play 12 testers 14 days, google play 12 testers requirement, google play closed testing vs internal testing, google play 20 testers, apply for production access google play", "wordCount": 2738, "inLanguage": "en"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://shadinotatech.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://shadinotatech.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "Google Play Closed Testing 12 Testers: A 14-Day Plan That Works", "item": "https://shadinotatech.com/blog/google-play-12-testers-closed-testing/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I still need 20 testers on Google Play?", "acceptedAnswer": {"@type": "Answer", "text": "No. Google lowered the requirement from 20 to 12 testers in December 2024. The 14 continuous days did not change. Older videos and guides that say 20 are out of date."}}, {"@type": "Question", "name": "Does internal testing count towards the 12 testers?", "acceptedAnswer": {"@type": "Answer", "text": "No. Only a closed test counts. Internal testing is useful for checking your own builds first, but Google's help page says a person who joins your internal test is no longer eligible for your closed test, so keep your real testers off the internal track."}}, {"@type": "Question", "name": "Does uploading a new version reset the 14 days?", "acceptedAnswer": {"@type": "Answer", "text": "The 14 days are tied to each tester staying opted in, and Google expects you to improve the app during the test. Updating the closed-test release is normal. What restarts a tester's count is that tester opting out and opting back in."}}, {"@type": "Question", "name": "Do organisation developer accounts need 12 testers?", "acceptedAnswer": {"@type": "Answer", "text": "Google's requirement is written for personal accounts created after 13 November 2023, and it does not name organisation accounts. An organisation account needs a registered business and a D-U-N-S number, so it only makes sense if your business already has one."}}, {"@type": "Question", "name": "How long does production access review take?", "acceptedAnswer": {"@type": "Answer", "text": "Google says review usually takes seven days or less, but can take longer. You get an email when it is done. Counting the closed-test review, the 14 days and this review, plan for about three to four weeks from first upload."}}, {"@type": "Question", "name": "Is it safe to buy 12 testers?", "acceptedAnswer": {"@type": "Answer", "text": "We do not recommend it. Paid testers rarely use the app, which is the low engagement Google checks for, and you then have to describe feedback you never really got."}}]}</script>
+
+<style>
+:root{--bg:#09090b;--bg2:#0f0f12;--card:#131317;--line:rgba(255,255,255,.08);--line2:rgba(255,255,255,.14);--fg:#f4f4f5;--muted:#a1a1aa;--dim:#71717a;--acc:#4fe3c1;--acc2:#8b9cff}
+*{box-sizing:border-box}html{scroll-behavior:smooth;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.75 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}img{max-width:100%;height:auto}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.h{font-family:Sora,Inter,sans-serif;letter-spacing:-.03em;line-height:1.15}
+.bgfx{position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(800px 500px at 85% -10%,rgba(79,227,193,.10),transparent 60%),radial-gradient(700px 500px at -10% 30%,rgba(139,156,255,.07),transparent 60%),var(--bg)}
+header.top{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:rgba(9,9,11,.72);border-bottom:1px solid var(--line)}
+nav.main{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;font:700 18px Sora,sans-serif;letter-spacing:-.02em}.brand img{width:36px;height:36px}
+.links{display:flex;gap:4px}.links a{padding:8px 14px;border-radius:999px;font-size:14.5px;color:var(--muted)}.links a:hover,.links a.on{color:var(--fg);background:rgba(255,255,255,.06)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:46px;padding:11px 20px;border-radius:14px;font-weight:600;font-size:15px;border:1px solid var(--line2);background:rgba(255,255,255,.03);transition:.2s;color:var(--fg)}
+.btn:hover{transform:translateY(-2px);border-color:rgba(255,255,255,.3)}.btn.pri{background:var(--fg);color:#09090b;border-color:var(--fg)}
+@media(max-width:720px){.links{display:none}}
+/* article */
+.crumbs{font-size:14px;color:var(--dim);margin:40px 0 18px}.crumbs a:hover{color:var(--fg)}
+.post-head{max-width:820px}
+.cat{display:inline-block;font-size:12.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--acc);margin-bottom:14px}
+.post-head h1{font-size:clamp(32px,4.6vw,54px);margin:0 0 18px}
+.lede{font-size:clamp(18px,1.6vw,20px);color:var(--muted);margin:0 0 22px}
+.meta{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;color:var(--dim);padding-bottom:28px;border-bottom:1px solid var(--line)}
+.layout{display:grid;grid-template-columns:minmax(0,720px) 260px;gap:64px;justify-content:space-between;padding:40px 0 40px}
+.toc{position:sticky;top:96px;align-self:start;font-size:14px;border-left:1px solid var(--line);padding-left:18px}
+.toc b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);margin-bottom:10px}
+.toc a{display:block;color:var(--muted);padding:5px 0;line-height:1.4}.toc a:hover{color:var(--fg)}
+.toc a.btn{display:flex;color:#09090b;padding:8px 14px}
+.toc .side-cta{margin-top:26px;padding:18px;border:1px solid var(--line2);border-radius:16px;background:var(--card)}
+.toc .side-cta p{margin:0 0 12px;color:var(--muted);font-size:13.5px;line-height:1.5}
+@media(max-width:1000px){.layout{grid-template-columns:minmax(0,1fr)}.toc{display:none}}
+.prose h2{font-family:Sora,Inter,sans-serif;letter-spacing:-.025em;font-size:clamp(25px,2.6vw,32px);line-height:1.2;margin:56px 0 16px;scroll-margin-top:90px}
+.prose h3{font-family:Sora,Inter,sans-serif;font-size:21px;letter-spacing:-.02em;margin:34px 0 10px;scroll-margin-top:90px}
+.prose p,.prose li{color:#d4d4d8}.prose strong{color:var(--fg)}
+.prose a{color:var(--acc);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+.prose ul,.prose ol{padding-left:24px}.prose li{margin:6px 0}
+.prose blockquote{margin:28px 0;padding:18px 22px;border:1px solid rgba(79,227,193,.25);background:rgba(79,227,193,.06);border-radius:16px}
+.prose blockquote p{margin:0;color:var(--fg)}
+.prose table{width:100%;border-collapse:collapse;margin:24px 0;font-size:15px;display:block;overflow-x:auto}
+.prose th,.prose td{border-bottom:1px solid var(--line2);padding:11px 12px;text-align:left;vertical-align:top;white-space:nowrap}
+.prose td{white-space:normal}.prose th{color:var(--fg);font-weight:600;background:rgba(255,255,255,.03)}
+.prose code{font-size:.9em;background:rgba(255,255,255,.07);padding:2px 6px;border-radius:6px}
+.prose figure{margin:32px 0}.prose figure img,.prose figure svg{display:block;width:100%;border-radius:18px;border:1px solid var(--line)}
+.prose figcaption{font-size:14px;color:var(--dim);margin-top:10px;text-align:center}
+.prose hr{border:0;border-top:1px solid var(--line);margin:48px 0}
+.keytakeaways{border:1px solid var(--line2);background:var(--card);border-radius:20px;padding:22px 26px;margin:0 0 32px}
+.keytakeaways b{display:block;font-family:Sora,sans-serif;margin-bottom:6px}
+.keytakeaways>p:first-child{margin-top:0}
+.keytakeaways ul{margin:0}
+.cta{margin:48px 0;border:1px solid var(--line2);border-radius:24px;padding:30px;background:linear-gradient(135deg,#15151a,#0d0d10);display:grid;grid-template-columns:72px 1fr;gap:20px;align-items:center}
+.cta img{width:72px;height:72px;border-radius:18px}
+.cta h3{margin:0 0 6px!important;font-size:21px}.cta p{margin:0 0 16px!important;color:var(--muted)!important;font-size:15.5px}
+@media(max-width:600px){.cta{grid-template-columns:1fr}}
+.author{display:flex;gap:16px;align-items:center;border-top:1px solid var(--line);margin-top:48px;padding-top:28px;font-size:15px;color:var(--muted)}
+.author img{width:52px;height:52px}.author b{color:var(--fg);display:block}
+.related{border-top:1px solid var(--line);padding:56px 0 24px}
+.related h2{font-size:28px;margin:0 0 24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px}
+.pcard{border:1px solid var(--line);border-radius:22px;overflow:hidden;background:var(--card);transition:border-color .25s,transform .25s;display:flex;flex-direction:column}
+.pcard:hover{border-color:var(--line2);transform:translateY(-3px)}
+.pcard img{aspect-ratio:1200/630;object-fit:cover;width:100%;display:block;border-bottom:1px solid var(--line)}
+.pcard .pb{padding:20px 22px 24px;display:flex;flex-direction:column;gap:8px}
+.pcard .c{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--acc)}
+.pcard h3{margin:0;font-size:20px}.pcard p{margin:0;color:var(--muted);font-size:15px;line-height:1.6}
+.pcard .d{font-size:13px;color:var(--dim)}
+.bloghero{padding:72px 0 40px;max-width:760px}
+.bloghero h1{font-size:clamp(40px,6vw,72px);margin:12px 0 16px}.bloghero p{color:var(--muted);font-size:19px;margin:0}
+footer{border-top:1px solid var(--line);margin-top:80px;padding:32px 0 40px;font-size:14px;color:var(--dim)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between}footer a:hover{color:var(--fg)}
+</style>
+</head><body>
+<div class="bgfx" aria-hidden="true"></div>
+<header class="top"><nav class="main wrap" aria-label="Main">
+<a class="brand" href="/"><img src="/assets/logo-white-256.webp" alt="" width="36" height="36">Shadinota Tech</a>
+<div class="links"><a href="/#apps">Apps</a><a href="/cardcraft/">CardCraft</a><a href="/blog/" class="on">Blog</a><a href="/#contact">Contact</a></div>
+<a class="btn" style="min-height:40px;padding:8px 16px;font-size:14px" href="https://play.google.com/store/apps/details?id=com.shadinota.smartid&referrer=utm_source%3Dblog%26utm_medium%3Darticle" target="_blank" rel="noopener">Get CardCraft</a>
+</nav></header>
+<main class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/blog/">Blog</a> / Apps</nav>
+<header class="post-head"><span class="cat">Apps</span>
+<h1 class="h">Google Play Closed Testing 12 Testers: A 14-Day Plan That Works</h1>
+<p class="lede">Google Play closed testing with 12 testers for 14 days: who must do it, how to invite real testers, a day-by-day plan and what to write in the production form.</p>
+<div class="meta"><span>By Md. Ruhul Amin</span><span><time datetime="2027-01-01">1 January 2027</time></span><span>13 min read</span></div></header>
+<figure style="margin:32px 0 0"><img src="/blog/google-play-12-testers-closed-testing/google-play-12-testers-closed-testing.jpg" alt="Twelve tiny people in colourful jackets pull a giant phone up a grassy hill with ropes at sunrise, beside the words 12 Testers, 14 Days" width="1200" height="630" fetchpriority="high" style="display:block;width:100%;border-radius:20px;border:1px solid var(--line)"></figure>
+<div class="layout">
+<article class="prose"><div class="keytakeaways">
+<p><b>Key takeaways</b></p>
+<ul>
+<li>The rule applies to <strong>personal</strong> Google Play developer accounts created <strong>after 13 November 2023</strong>. Organisation accounts are not covered by it.</li>
+<li>You need a <strong>closed test</strong> (not internal testing) with <strong>at least 12 testers</strong> who stay <strong>opted in for 14 days in a row</strong>. Before December 2024 the number was 20; it is now 12.</li>
+<li>Invite <strong>15–20 real people</strong> so that one or two dropping out does not reset your count. A tester who leaves and rejoins starts a new 14-day run.</li>
+<li>Days count from each tester's opt-in, and the opt-in link only works after Google has reviewed and published your closed-test release. Plan for <strong>about 3–4 weeks</strong> from first upload to production, not 14 days.</li>
+<li>The production access form asks about your testers, their feedback and what you changed. Keep a simple log from day one so you can answer it honestly.</li>
+</ul>
+</div>
+<p>If you opened a personal Google Play developer account recently, the "Production" button stays locked until you pass a closed test. This guide explains the Google Play closed testing 12 testers rule as it stands in January 2027, how to find and keep real testers without paying anyone, a day-by-day plan, and what to write in the production access form so you are not sent back for "more testing".</p>
+<p>The rules come from Google's help pages as of January 2027; check the linked pages before you start, as they do change.</p>
+<h2 id="who-has-to-do-the-12-tester-closed-test">Who has to do the 12-tester closed test?</h2>
+<p>Google's help page says the requirement is for <strong>personal developer accounts created after 13 November 2023</strong>. If that describes your account, every new app must pass a closed test before it can be released to production. It does not matter whether the app is free, paid, a game or a simple utility.</p>
+<p>Two groups are not covered:</p>
+<ul>
+<li><strong>Personal accounts created on or before 13 November 2023.</strong> They can publish to production directly.</li>
+<li><strong>Organisation accounts.</strong> The help page only names personal accounts. An organisation account needs a registered business and a D-U-N-S number, so it is not a quick workaround, but if your company is already registered (for example as a trade-licensed firm in Bangladesh), it is worth knowing.</li>
+</ul>
+<p>The requirement is per app, not once per account. Your second and third apps also need their own closed test.</p>
+<p>Source: <a href="https://support.google.com/googleplay/android-developer/answer/14151465">App testing requirements for new personal developer accounts</a> (Play Console Help).</p>
+<h2 id="the-rule-in-plain-words-12-testers-14-continuous-days">The rule in plain words: 12 testers, 14 continuous days</h2>
+<p>Google's wording is that you must run a closed test with <strong>a minimum of 12 testers who have been opted in continuously for at least 14 days</strong>, and at least 12 must still be opted in when you apply for production.</p>
+<p>Three details trip people up:</p>
+<ol>
+<li><strong>Opted in is not the same as invited.</strong> Adding an email address to your list does nothing until that person taps the opt-in link and accepts. Day one for that tester is the day they opt in.</li>
+<li><strong>Continuous means continuous.</strong> If a tester opts out and opts back in, their 14 days start again from the new opt-in. Someone who tests for ten days and leaves does not count at all.</li>
+<li><strong>Twelve is the floor, not the target.</strong> If even one of your 12 leaves on day 13, you are at 11 and cannot apply. This is why you should recruit more.</li>
+</ol>
+<p>Google also looks at <strong>engagement</strong>. The help page lists "insufficient tester engagement" as a reason you may be asked to keep testing. Testers who opt in but never open the app are the most common way to fail, even with the numbers right.</p>
+<p>In December 2024 Google lowered the number from 20 to 12, as <a href="https://www.androidauthority.com/google-play-app-testing-requirement-3510580">Android Authority reported at the time</a>. Many older guides and videos still say 20. The 14-day rule did not change.</p>
+<h2 id="closed-testing-vs-internal-testing-which-one-counts">Closed testing vs internal testing: which one counts?</h2>
+<p>Play Console has three test tracks. Only closed testing meets the requirement.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Internal testing</th>
+<th>Closed testing</th>
+<th>Open testing</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Counts for the 12-tester rule</td>
+<td>No</td>
+<td><strong>Yes</strong></td>
+<td>Not available until you have production access</td>
+</tr>
+<tr>
+<td>Who can join</td>
+<td>Up to 100 testers you add by email</td>
+<td>Only people on your email lists or in your Google Group</td>
+<td>Anyone who finds the listing</td>
+</tr>
+<tr>
+<td>Google review before testers get it</td>
+<td>May skip standard policy review</td>
+<td>Yes, the release is reviewed</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Shows in Play Store search</td>
+<td>No</td>
+<td>No, share the link</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Typical use</td>
+<td>Your own devices, quick checks</td>
+<td>The required 14-day test with real users</td>
+<td>Larger public beta after launch</td>
+</tr>
+<tr>
+<td>How testers are added</td>
+<td>Email list</td>
+<td>Email lists (up to 2,000 addresses each) or a Google Group (no size limit)</td>
+<td>Public opt-in</td>
+</tr>
+</tbody>
+</table>
+<p>Use internal testing for yourself first, to catch crashes before Google reviews your closed-test release. One thing to watch: Google's help page says a person who joins your <strong>internal</strong> test is no longer eligible to receive your open or closed test. Do not put the same friends on both tracks; keep internal testing for your own accounts.</p>
+<p>Source: <a href="https://support.google.com/googleplay/android-developer/answer/9845334">Set up an open, closed or internal test</a> (Play Console Help).</p>
+<h2 id="the-real-timeline-why-14-days-becomes-about-4-weeks">The real timeline: why 14 days becomes about 4 weeks</h2>
+<p>The clock does not start when you upload. It starts for each tester only when they opt in, and they can only opt in once your closed-test release has been reviewed and published. After day 14 you still have to wait for Google to review your production application, which the help page says usually takes <strong>seven days or less</strong>.</p>
+<figure>
+<svg viewBox="0 0 960 330" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Timeline from first upload to production on Google Play. Step one, set up the store listing and upload to the closed track, about day 0. Step two, Google reviews the closed-test release, a few hours to a few days. Step three, testers opt in and install, the 14-day clock starts for each tester. Step four, 14 continuous days of testing. Step five, apply for production access. Step six, Google reviews the application, usually seven days or less. Total about three to four weeks.">
+<rect width="960" height="330" fill="#0f0f12"/>
+<g font-family="Inter,sans-serif">
+<text x="480" y="30" fill="#a1a1aa" font-size="13" text-anchor="middle">From first upload to production: a realistic timeline (bar lengths roughly to scale)</text>
+<line x1="40" y1="150" x2="920" y2="150" stroke="#3f3f46" stroke-width="2"/>
+<rect x="40" y="130" width="60" height="40" rx="6" fill="#26262e" stroke="#8b9cff" stroke-width="1.5"/>
+<text x="70" y="155" fill="#f4f4f5" font-size="11" text-anchor="middle">Upload</text>
+<rect x="104" y="130" width="96" height="40" rx="6" fill="#26262e" stroke="#8b9cff" stroke-width="1.5"/>
+<text x="152" y="155" fill="#f4f4f5" font-size="11" text-anchor="middle">Review</text>
+<rect x="204" y="130" width="470" height="40" rx="6" fill="#4fe3c1"/>
+<text x="439" y="155" fill="#0f0f12" font-size="13" font-weight="700" text-anchor="middle">14 continuous days with 12+ opted-in testers</text>
+<rect x="678" y="130" width="40" height="40" rx="6" fill="#8b9cff"/>
+<text x="698" y="155" fill="#0f0f12" font-size="10" font-weight="700" text-anchor="middle">Apply</text>
+<rect x="722" y="130" width="198" height="40" rx="6" fill="#26262e" stroke="#8b9cff" stroke-width="1.5"/>
+<text x="821" y="155" fill="#f4f4f5" font-size="11" text-anchor="middle">Production review (≤ 7 days usually)</text>
+<text x="70" y="200" fill="#a1a1aa" font-size="11" text-anchor="middle">Day 0</text>
+<text x="152" y="200" fill="#a1a1aa" font-size="11" text-anchor="middle">Hours to days</text>
+<text x="204" y="200" fill="#4fe3c1" font-size="11">Clock starts at each opt-in</text>
+<text x="674" y="200" fill="#4fe3c1" font-size="11" text-anchor="end">Day 14 of the last tester</text>
+<text x="821" y="200" fill="#a1a1aa" font-size="11" text-anchor="middle">Email when done</text>
+<line x1="40" y1="240" x2="920" y2="240" stroke="#52525b" stroke-dasharray="4 4"/>
+<text x="480" y="268" fill="#f4f4f5" font-size="14" font-weight="700" text-anchor="middle">Plan for about 3–4 weeks in total, not 14 days</text>
+<text x="480" y="292" fill="#a1a1aa" font-size="12" text-anchor="middle">A tester who leaves and rejoins restarts their own 14 days, so recruit 15–20 people</text>
+</g>
+</svg>
+<figcaption>The 14 days sit in the middle of the process. Reviews before and after them usually add one to two weeks.</figcaption>
+</figure>
+
+<h2 id="how-to-find-12-real-testers-without-paying-anyone">How to find 12 real testers without paying anyone</h2>
+<p>Sites selling "12 testers" packages are best avoided: testers who tap around once and never return are exactly what Google's engagement check looks for. Good sources, in order of how likely they are to actually use the app:</p>
+<ul>
+<li><strong>People who will use the finished app.</strong> For a school app: teachers and a few parents. For a shop app: staff and regular customers. For a game: friends who play similar games.</li>
+<li><strong>Family and close friends</strong> with Android phones. iPhone users cannot help; the test needs an Android device and a Google account.</li>
+<li><strong>An existing audience</strong>: your Facebook page, a WhatsApp group, a university club. Ask for people who would genuinely try it, not for "help with a Google requirement".</li>
+</ul>
+<p>Aim for <strong>15 to 20</strong> opted-in testers. Over two weeks, someone nearly always changes phone, forgets, or leaves the test by accident.</p>
+<h3 id="email-list-or-google-group">Email list or Google Group?</h3>
+<p>For a first closed test, an <strong>email list</strong> in Play Console is simplest: paste each tester's Gmail address (the one signed in to Play Store on their phone). A <strong>Google Group</strong> is better when testers come and go, because you manage members in the group rather than in Play Console, and the group has no size limit. With a group, testers must join the group first and then opt in to the test.</p>
+<blockquote>
+<p><strong>Tip:</strong> Ask each tester which Google account is signed in to the Play Store on their phone. Many people have two Gmail addresses, and an invite to the wrong one is the most common reason someone "cannot find the app".</p>
+</blockquote>
+<h2 id="setting-up-the-closed-test-step-by-step">Setting up the closed test, step by step</h2>
+<ol>
+<li><strong>Finish the basics in Play Console</strong>: app content declarations (privacy policy, data safety, ads, target audience, content rating) and a store listing with icon, screenshots and a short description. The closed-test release is reviewed like any other.</li>
+<li><strong>Go to Test and release → Testing → Closed testing</strong> and open the default track (often called "Alpha"), or create a new one.</li>
+<li><strong>Choose countries</strong> where the test is available. Include every country your testers live in.</li>
+<li><strong>Add testers</strong>: create an email list, or add your Google Group address. Save.</li>
+<li><strong>Set a feedback channel.</strong> Google asks for one: an email address, a WhatsApp or Telegram group, or a simple form. Testers can also send private feedback through the Play Store.</li>
+<li><strong>Create a release</strong>, upload your signed app bundle (.aab), write short release notes, and send it for review.</li>
+<li><strong>Wait for the release to be published.</strong> The opt-in link only appears once the status is "Published", and Google says it can take several hours to start working after that.</li>
+<li><strong>Send the opt-in link</strong> (and the Play Store link) to every tester with clear instructions: open it on your Android phone, tap "Become a tester", then install from the Play Store. Ask them to reply when done.</li>
+<li><strong>Note each tester's opt-in date</strong> in a sheet. That is their day one.</li>
+<li><strong>If the app needs a login</strong>, create working test credentials and add them in the app access section, so Google's reviewers can get in.</li>
+</ol>
+<h2 id="a-day-by-day-plan-for-the-14-days">A day-by-day plan for the 14 days</h2>
+<p>The goal is not to keep people tapping for the sake of it. It is to collect real feedback and act on it, because that is what the production form asks about.</p>
+<table>
+<thead>
+<tr>
+<th>Day</th>
+<th>What you do</th>
+<th>What testers do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>Send opt-in link and a short message explaining what the app does</td>
+<td>Opt in, install, reply "done"</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Check the opt-in count; chase anyone who has not joined</td>
+<td>Open the app and try the main feature</td>
+</tr>
+<tr>
+<td>2–3</td>
+<td>Ask one specific question (for example "Was sign-up clear?")</td>
+<td>Use the app once a day, report anything odd</td>
+</tr>
+<tr>
+<td>4–5</td>
+<td>Fix the first bugs and upload an update to the closed track</td>
+<td>Update from the Play Store, keep using it</td>
+</tr>
+<tr>
+<td>6–7</td>
+<td>Ask testers to try a second feature you name</td>
+<td>Try it and reply in the group</td>
+</tr>
+<tr>
+<td>8–10</td>
+<td>Review crashes and the pre-launch report in Play Console</td>
+<td>Normal use; a few short replies</td>
+</tr>
+<tr>
+<td>11–12</td>
+<td>Upload a second improved build if needed</td>
+<td>Update, check that their issue is fixed</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Confirm everyone is still opted in; remind them not to leave</td>
+<td>Stay opted in</td>
+</tr>
+<tr>
+<td>14+</td>
+<td>Check every tester has 14 full days; then apply for production</td>
+<td>Keep the app installed until you are approved</td>
+</tr>
+</tbody>
+</table>
+<p>Updating your closed-test release during the 14 days is normal and expected. Google's help page ties the count to testers staying opted in, not to a single build, and it even asks what you changed based on the test. What breaks the count is testers opting out, not you shipping fixes.</p>
+<h3 id="tester-message-you-can-copy">Tester message you can copy</h3>
+<blockquote>
+<p>Hi! I am testing my new Android app, <em>[app name]</em>, before it goes on Google Play. It [one line on what it does]. Could you help for two weeks?
+1. Open this link on your Android phone: [opt-in link]
+2. Tap "Become a tester", then install the app from the Play Store.
+3. Use it for a minute or two most days and tell me anything confusing or broken in [group or email].
+Please do not leave the test until I tell you it is done. Thank you!</p>
+</blockquote>
+<h2 id="what-to-write-in-the-production-access-form">What to write in the production access form</h2>
+<p>After 14 days, an <strong>Apply for production</strong> option appears on your Dashboard. The form has three parts, and Google says the answers about your app are not shown publicly.</p>
+<table>
+<thead>
+<tr>
+<th>Part</th>
+<th>What Google asks</th>
+<th>What a good answer includes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>About your closed test</td>
+<td>How easy it was to recruit testers; how engaged they were and whether they used all features; whether their use matched what you expect from real users; a summary of feedback and how you collected it</td>
+<td>Who your testers were (e.g. "8 teachers and 6 parents from our school"), how you collected feedback (WhatsApp group, email), 3–5 concrete issues they raised</td>
+</tr>
+<tr>
+<td>About your app or game</td>
+<td>Who the app is for, as specifically as possible; the value it gives (or what makes a game unique); expected installs in the first year</td>
+<td>A real audience ("secondary-school teachers in Bangladesh who record attendance"), one clear benefit, an honest install range</td>
+</tr>
+<tr>
+<td>About production readiness</td>
+<td>What you changed because of the test; how you decided it is ready</td>
+<td>The fixes you shipped, with build numbers if you have them; crash-free results; features testers confirmed work</td>
+</tr>
+</tbody>
+</table>
+<p>Write in plain, specific sentences. "Testers reported the photo upload failed on Android 10; fixed in version 1.0.3" is far stronger than "We fixed many bugs and improved the app". Vague answers and tester groups that clearly do not match the app are common reasons people are asked to test again.</p>
+<h3 id="checklist-before-you-press-apply">Checklist before you press Apply</h3>
+<ul>
+<li>At least 12 testers show as opted in today (aim for 15+).</li>
+<li>Each of those testers opted in at least 14 full days ago and never left.</li>
+<li>Most testers actually opened the app several times, not just on day one.</li>
+<li>You have a written summary of feedback with real examples.</li>
+<li>You shipped at least one update based on that feedback.</li>
+<li>The pre-launch report shows no serious crashes.</li>
+<li>Test login details are in the app access section, if the app needs them.</li>
+<li>Your store listing, privacy policy and data safety answers match what the app really does.</li>
+</ul>
+<h2 id="if-google-says-more-testing-is-needed">If Google says "more testing is needed"</h2>
+<p>This is not a ban. It means Google wants a longer or better test. The help page names fewer than 12 opted-in testers and weak engagement as typical reasons.</p>
+<ul>
+<li><strong>Do not delete the closed track or remove testers.</strong> Keep the existing test running.</li>
+<li><strong>Find out which part was weak.</strong> Usually it is engagement or vague answers, not the count.</li>
+<li><strong>Bring in a few more real users</strong>, ideally people who match your target audience, and give everyone a specific task to try.</li>
+<li><strong>Ship another improvement</strong> and reapply with a more specific answer.</li>
+</ul>
+<p>If you are stuck on a Play Console step for a client or school project, we help small businesses and schools build and publish Android apps; you can <a href="/#services">see what we do</a>. We publish our own Android apps on Google Play too, such as <a href="/cardcraft/">CardCraft – ID Card Maker</a>.</p>
+<aside class="cta" aria-label="Shadinota Tech services">
+<img src="/assets/logo-white-256.webp" alt="Shadinota Tech logo" width="72" height="72" loading="lazy">
+<div><h3 class="h">Need a hand with your website or app?</h3>
+<p>Shadinota Tech builds Android apps and websites, and gets AI-built apps fixed and live. Tell us what you have and what you need.</p>
+<a class="btn pri" href="/#services">See what we do</a></div></aside>
+
+<h2 id="frequently-asked-questions">Frequently asked questions</h2>
+<h3 id="do-i-still-need-20-testers-on-google-play">Do I still need 20 testers on Google Play?</h3>
+<p>No. Google lowered the requirement from 20 to 12 testers in December 2024. The 14 continuous days did not change. Older videos and guides that say 20 are out of date.</p>
+<h3 id="does-internal-testing-count-towards-the-12-testers">Does internal testing count towards the 12 testers?</h3>
+<p>No. Only a closed test counts. Internal testing is useful for checking your own builds first, but Google's help page says a person who joins your internal test is no longer eligible for your closed test, so keep your real testers off the internal track.</p>
+<h3 id="does-uploading-a-new-version-reset-the-14-days">Does uploading a new version reset the 14 days?</h3>
+<p>The 14 days are tied to each tester staying opted in, and Google expects you to improve the app during the test. Updating the closed-test release is normal. What restarts a tester's count is that tester opting out and opting back in.</p>
+<h3 id="do-organisation-developer-accounts-need-12-testers">Do organisation developer accounts need 12 testers?</h3>
+<p>Google's requirement is written for personal accounts created after 13 November 2023, and it does not name organisation accounts. An organisation account needs a registered business and a D-U-N-S number, so it only makes sense if your business already has one.</p>
+<h3 id="how-long-does-production-access-review-take">How long does production access review take?</h3>
+<p>Google says review usually takes seven days or less, but can take longer. You get an email when it is done. Counting the closed-test review, the 14 days and this review, plan for about three to four weeks from first upload.</p>
+<h3 id="is-it-safe-to-buy-12-testers">Is it safe to buy 12 testers?</h3>
+<p>We do not recommend it. Paid testers rarely use the app, which is the low engagement Google checks for, and you then have to describe feedback you never really got.</p>
+
+<div class="author"><img src="/assets/logo-white-256.webp" alt="" width="52" height="52"><div><b>Md. Ruhul Amin</b>Founder of Shadinota Tech in Khulna, Bangladesh. He builds Android apps and websites, including CardCraft – ID Card Maker and this site.</div></div>
+</article>
+<aside class="toc" aria-label="On this page"><b>On this page</b><a href="#who-has-to-do-the-12-tester-closed-test">Who has to do the 12-tester closed test?</a><a href="#the-rule-in-plain-words-12-testers-14-continuous-days">The rule in plain words: 12 testers, 14 continuous days</a><a href="#closed-testing-vs-internal-testing-which-one-counts">Closed testing vs internal testing: which one counts?</a><a href="#the-real-timeline-why-14-days-becomes-about-4-weeks">The real timeline: why 14 days becomes about 4 weeks</a><a href="#how-to-find-12-real-testers-without-paying-anyone">How to find 12 real testers without paying anyone</a><a href="#setting-up-the-closed-test-step-by-step">Setting up the closed test, step by step</a><a href="#a-day-by-day-plan-for-the-14-days">A day-by-day plan for the 14 days</a><a href="#what-to-write-in-the-production-access-form">What to write in the production access form</a><a href="#if-google-says-more-testing-is-needed">If Google says &quot;more testing is needed&quot;</a><a href="#frequently-asked-questions">Frequently asked questions</a>
+<div class="side-cta"><p>Android apps, websites and AI-built apps, made and fixed.</p><a class="btn pri" style="width:100%;min-height:40px;font-size:14px" href="/#services">Our services</a></div></aside>
+</div>
+<section class="related"><h2 class="h">Keep reading</h2><div class="grid"><a class="pcard" href="/blog/gym-membership-card-design/">
+<img src="/blog/gym-membership-card-design/gym-membership-card-design.jpg" alt="A weightlifter in a smoky gym raises a barbell holding a giant gold member card above his head, beside the words Lift Your Card" loading="lazy" width="1200" height="630">
+<div class="pb"><span class="c">Design</span><h3 class="h">Gym Membership Card Design: Member and Trainer Cards That Work</h3>
+<p>Gym membership card design for member and trainer cards: fields to print, a to-scale layout, plan and expiry rules, stopping card sharing, and a sweat-proof finish.</p><span class="d">31 December 2026 · 11 min read</span></div></a><a class="pcard" href="/blog/how-to-make-id-card-in-word/">
+<img src="/blog/how-to-make-id-card-in-word/how-to-make-id-card-in-word.jpg" alt="A finished ID card springs out of an open key on a giant keyboard while an office worker jumps, beside the words Word to Card" loading="lazy" width="1200" height="630">
+<div class="pb"><span class="c">Guides</span><h3 class="h">How to Make an ID Card in Word: Exact Sizes, Merge and Print</h3>
+<p>How to make an ID card in Word step by step: a true 85.6 × 54 mm card, a 10-up A4 label layout, a locked photo box, mail merge from Excel with photos, and printing at 100%.</p><span class="d">30 December 2026 · 14 min read</span></div></a><a class="pcard" href="/blog/how-to-laminate-id-cards/">
+<img src="/blog/how-to-laminate-id-cards/how-to-laminate-id-cards.jpg" alt="Two tiny workers on a hanging platform push a red roller up a giant ID card, sealing it under clear glossy film" loading="lazy" width="1200" height="630">
+<div class="pb"><span class="c">Printing</span><h3 class="h">How to Laminate ID Cards: Pouch Sizes, Microns and Steps</h3>
+<p>How to laminate ID cards with a pouch laminator: which pouch size and micron to buy, hot vs cold, step-by-step method, costs in BDT and fixes for bubbles and peeling.</p><span class="d">29 December 2026 · 12 min read</span></div></a></div></section>
+</main>
+<footer><div class="wrap"><span>© 2027 Shadinota Tech, Khulna, Bangladesh</span>
+<span><a href="/">Home</a> · <a href="/blog/">Blog</a> · <a href="/cardcraft/">CardCraft</a> · <a href="/privacy.html">Privacy</a> · <a href="/blog/feed.xml">RSS</a></span></div></footer>
+</body></html>

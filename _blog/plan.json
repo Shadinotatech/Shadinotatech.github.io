@@ -768,7 +768,8 @@
         "submit website to google for indexing"
       ],
       "intent": "how-to",
-      "angle": "A decision tree: is it indexed (site: search, URL Inspection), blocked (noindex, robots.txt), too new, or only ranking low. Search Console set-up and sitemap in short steps. Honest: indexing can take days to weeks and nobody can guarantee a position."
+      "angle": "A decision tree: is it indexed (site: search, URL Inspection), blocked (noindex, robots.txt), too new, or only ranking low. Search Console set-up and sitemap in short steps. Honest: indexing can take days to weeks and nobody can guarantee a position.",
+      "image_alt": "An explorer with a lantern finds a giant glowing browser window overgrown with vines in a dark jungle, beside the words Where is my site?"
     },
     {
       "n": 53,

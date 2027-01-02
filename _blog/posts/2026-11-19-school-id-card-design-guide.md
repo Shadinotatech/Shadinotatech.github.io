@@ -4,7 +4,7 @@ description: School ID card design for schools and madrasas: exact student field
 slug: school-id-card-design-guide
 date: 2026-11-19
 category: Design
-updated: 2026-12-20
+updated: 2027-01-02
 keywords: school id card design, student id card format, student id card template, madrasa id card, school id card back side, student id card fields
 image_alt: School children run to a giant student ID card between two gate pillars, beside the words Ready for School
 ---
@@ -167,6 +167,8 @@ Most schools in Bangladesh run the academic year from January to December, so th
 5. **Print a proof of one class first.** Check spelling with the class teacher, measure a card at 100% scale (85.6 × 54 mm) and check that the back lines up with the front.
 6. **Print the rest on A4 sheets.** Nine portrait CR80 cards fit on one A4 sheet (3 × 3), so a class of 45 needs five sheets per side; our guide to [printing ID cards on A4 paper](/blog/how-to-print-id-cards-on-a4-paper/) covers the margins, cut marks and duplex alignment.
 7. **Hand out by class with a signed list.** Keep a few blank holders for lost cards and record replacements.
+
+The same master spreadsheet and photos also feed your exam admit cards each term, so the photo and student ID match on both; our [admit card design guide](/blog/admit-card-design/) shows the fields, A6 layout and Word merge.
 
 If you do this on a phone, CardCraft's Student ID card type already has class and section fields, imports a student list from Excel or CSV, and adds photos in bulk. Its dashboard shows which students still need a photo, which is usually the last thing holding up a batch. You can keep several institutes in one app if you make cards for a school and its madrasa or college section. The full step-by-step is in our guide to [making ID cards on your phone](/blog/how-to-make-id-cards-on-your-phone/).
 

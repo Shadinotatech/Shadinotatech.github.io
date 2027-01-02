@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>Shadinota Tech Blog</title><link>https://shadinotatech.com/blog/</link>
 <description>ID card, website and app guides from the team behind CardCraft.</description><language>en</language>
+<item><title>Admit Card Design for School Exams: Fields, Sizes and Layout</title><link>https://shadinotatech.com/blog/admit-card-design/</link><guid>https://shadinotatech.com/blog/admit-card-design/</guid>
+<pubDate>Sat, 02 Jan 2027 06:00:00 +0600</pubDate><description>Admit card design for a school&#x27;s own exams: the fields to print, a seat number the invigilator can read, A6 and half-A4 sizes, a schedule table and a Word merge.</description></item>
 <item><title>Google Play Closed Testing 12 Testers: A 14-Day Plan That Works</title><link>https://shadinotatech.com/blog/google-play-12-testers-closed-testing/</link><guid>https://shadinotatech.com/blog/google-play-12-testers-closed-testing/</guid>
 <pubDate>Fri, 01 Jan 2027 06:00:00 +0600</pubDate><description>Google Play closed testing with 12 testers for 14 days: who must do it, how to invite real testers, a day-by-day plan and what to write in the production form.</description></item>
 <item><title>Gym Membership Card Design: Member and Trainer Cards That Work</title><link>https://shadinotatech.com/blog/gym-membership-card-design/</link><guid>https://shadinotatech.com/blog/gym-membership-card-design/</guid>
@@ -59,6 +61,4 @@
 <pubDate>Sat, 05 Dec 2026 06:00:00 +0600</pubDate><description>Should you print blood group on ID cards? Where it goes, the 8 correct formats, Bangla wording, consent, and a checklist to collect verified blood groups.</description></item>
 <item><title>Employee ID Number Format: Examples, Rules and Check Digits</title><link>https://shadinotatech.com/blog/id-card-number-format/</link><guid>https://shadinotatech.com/blog/id-card-number-format/</guid>
 <pubDate>Fri, 04 Dec 2026 06:00:00 +0600</pubDate><description>Employee ID number format explained: proven patterns with examples, how many digits you need, a check digit you can add in Excel, and mistakes to avoid on cards.</description></item>
-<item><title>Coaching Center ID Card: Fields, Batch Codes and Cheap Printing</title><link>https://shadinotatech.com/blog/coaching-center-id-card/</link><guid>https://shadinotatech.com/blog/coaching-center-id-card/</guid>
-<pubDate>Thu, 03 Dec 2026 06:00:00 +0600</pubDate><description>Coaching center ID card guide: what to print for each batch, a to-scale card layout, fee-period validity options, student numbering and low-cost A4 printing.</description></item>
 </channel></rss>

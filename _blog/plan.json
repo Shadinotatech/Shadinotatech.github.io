@@ -709,7 +709,7 @@
     },
     {
       "n": 49,
-      "status": "todo",
+      "status": "published",
       "slug": "admit-card-design",
       "primary": "admit card design",
       "secondary": [
@@ -720,7 +720,8 @@
       ],
       "intent": "how-to",
       "angle": "A school's own exam admit card: fields, roll and seat number, exam schedule table, instructions, signature, how many fit on A4, checking against the student ID card at the door. Not for public board or government exam cards.",
-      "image_alt": "A tiny student rides a giant pencil towards a steel sharpener on a wooden desk, with a school ID card standing on the right, beside the words Ready for the Exam"
+      "image_alt": "A tiny student rides a giant pencil towards a steel sharpener on a wooden desk, with a school ID card standing on the right, beside the words Ready for the Exam",
+      "published": "2027-01-02"
     },
     {
       "n": 50,
